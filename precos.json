@@ -1,0 +1,38 @@
+{
+ "GRU-MCZ": {
+  "preco": 2811.0,
+  "quando": "2026-12-29T13:36:00-03:00",
+  "companhias": [],
+  "link": null
+ },
+ "GRU-REC": {
+  "preco": 2918.0,
+  "quando": "2026-12-29T13:36:00-03:00",
+  "companhias": [],
+  "link": null
+ },
+ "GRU-POA": {
+  "preco": 2511.0,
+  "quando": "2026-12-29T13:36:00-03:00",
+  "companhias": [],
+  "link": null
+ },
+ "GRU-JPA": {
+  "preco": 2065.0,
+  "quando": "2026-12-29T13:36:00-03:00",
+  "companhias": [],
+  "link": null
+ },
+ "GRU-NAT": {
+  "preco": 2980.0,
+  "quando": "2026-12-29T13:36:00-03:00",
+  "companhias": [],
+  "link": null
+ },
+ "GRU-BPS": {
+  "preco": 1844.0,
+  "quando": "2026-12-29T13:36:00-03:00",
+  "companhias": [],
+  "link": null
+ }
+}

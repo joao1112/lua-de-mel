@@ -1,0 +1,21 @@
+{
+ "ida": "2027-10-24",
+ "volta": "2027-10-30",
+ "adultos": 2,
+ "orcamento": 4000,
+ "cidade_origem": "Taubaté",
+ "ida_ao_aeroporto": 260,
+ "janelas": [
+  [
+   "10:00",
+   "11:00"
+  ],
+  [
+   "16:00",
+   "17:00"
+  ]
+ ],
+ "buscas_por_janela": 2,
+ "endereco_do_site": "",
+ "limite_total_de_consultas": 900
+}
