@@ -266,14 +266,17 @@ def pesquisar(rotas, precos, config, automatico):
     for _, rota, codigo in sorted(novos)[:MAX_LINKS if automatico else len(novos)]:
         print(f"Buscando o link oficial de {rota}...")
         resposta = consultar("booking-links", {"ignav_id": codigo}, chave, config, automatico)
+        achados = {}
         for grupo in (resposta or {}).get("booking_options") or []:
             for k in grupo.get("links") or []:
                 nome = site_oficial(k.get("url"))
                 if nome:
                     exato = k.get("specificity") == "exact_flight"
-                    atual = precos[rota].get("link")
-                    if not atual or atual.get("codigo") != codigo or (exato and not atual["exato"]):
-                        precos[rota]["link"] = {"site": nome, "url": k["url"], "exato": exato, "codigo": codigo}
+                    if nome not in achados or (exato and not achados[nome]["exato"]):
+                        achados[nome] = {"site": nome, "url": k["url"], "exato": exato, "codigo": codigo}
+        if achados:
+            precos[rota]["links"] = list(achados.values())
+            precos[rota]["link"] = max(achados.values(), key=lambda k: k["exato"])
         salvar(PRECOS, precos)
         time.sleep(1)
 
@@ -320,12 +323,13 @@ def montar_site(destinos, precos, config):
         link = p.get("link")
         ok = link if link and site_oficial(link.get("url")) else None
         limpos[rota] = {"preco": p["preco"], "quando": p["quando"], "companhias": p.get("companhias", []),
-                        "link": ok, "trajeto": p.get("trajeto") or {}, "antes": [x[1] for x in historico.get(rota, [])][-6:-1]}
+                        "link": ok if ok and not so_ida(ok["url"]) else None,
+                        "dois": [k["site"] for k in dois_trechos(p) or []], "trajeto": p.get("trajeto") or {}, "antes": [x[1] for x in historico.get(rota, [])][-6:-1]}
     dados = {"config": publico, "destinos": destinos, "precos": limpos, "atualizado": agora().isoformat()}
     texto = json.dumps(dados, ensure_ascii=False).replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
     (SITE / "dados.js").write_text("window.DADOS = " + texto + ";\n", encoding="utf-8")
     paginas_das_ofertas(destinos, publico["endereco"])
-    links_curtos(destinos, limpos, config)
+    links_curtos(destinos, precos, config)
 
 
 def paginas_das_ofertas(destinos, endereco):
@@ -347,12 +351,34 @@ def paginas_das_ofertas(destinos, endereco):
             '<script src="dados.js"></script><script src="app.js"></script></body></html>', encoding="utf-8")
 
 
+COMPANHIAS = {"LA": "LATAM", "JJ": "LATAM", "G3": "GOL", "AD": "Azul", "AR": "Aerolíneas Argentinas", "JA": "JetSMART",
+              "WJ": "JetSMART", "H2": "SKY", "AV": "Avianca", "CM": "Copa", "AM": "Aeroméxico"}
+
+
+def so_ida(url):
+    return "%22OW%22" in url
+
+
+def falta_trecho(p):
+    """O link guardado compra apenas a ida, e a volta ficou sem link."""
+    return bool(p.get("link")) and so_ida(p["link"]["url"]) and "links" not in p
+
+
+def dois_trechos(p):
+    """Ida por uma companhia e volta por outra: devolve os dois links, ou None."""
+    achados = {k["site"]: k for k in p.get("links") or [] if site_oficial(k.get("url"))}
+    lados = [COMPANHIAS.get((((p.get("trajeto") or {}).get(n) or {}).get("voos") or [""])[0][:2]) for n in ("ida", "volta")]
+    if lados[0] != lados[1] and all(k in achados for k in lados):
+        return [achados[k] for k in lados]
+    return None
+
+
 def link_da_passagem(d, precos, config):
     """Site oficial da companhia. Sem ele, a mesma rota e datas no Google Flights."""
     com_preco = [r for r in d["aeroportos"] if r in precos]
     rota = min(com_preco, key=lambda r: precos[r]["preco"]) if com_preco else d["aeroportos"][0]
     link = (precos.get(rota) or {}).get("link")
-    if link:
+    if link and not so_ida(link["url"]):
         return link["url"], link["site"]
     a, b = rota.split("-")
     busca = f"Flights from {a} to {b} on {config['ida']} through {config['volta']} for 2 adults"
@@ -374,6 +400,19 @@ def links_curtos(destinos, precos, config):
                           ("hotel", lambda d: (link_do_hotel(d, config), "Booking.com"))):
         (SITE / pasta).mkdir(exist_ok=True)
         for d in destinos:
+            com_preco = [r for r in d["aeroportos"] if r in precos]
+            dois = dois_trechos(precos[min(com_preco, key=lambda r: precos[r]["preco"])]) if pasta == "voo" and com_preco else None
+            if dois:
+                botoes = "".join(f'<p><a class="botao" href="{e(k["url"])}">{n}. Comprar a {lado} na {e(k["site"])}</a></p>'
+                                 for n, (lado, k) in enumerate(zip(("ida", "volta"), dois), 1))
+                (SITE / pasta / (d["slug"] + ".html")).write_text(
+                    '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+                    '<meta name="viewport" content="width=device-width,initial-scale=1">'
+                    f'<title>Passagem de ida e volta para {e(d["nome"])}</title><link rel="stylesheet" href="../estilo.css"></head>'
+                    f'<body><main class="miolo envio"><h1>Passagem para {e(d["nome"])}</h1><p>O menor preço usa duas companhias. '
+                    f'São duas compras: a ida e a volta.</p>{botoes}<p><a href="../ofertas/{e(d["slug"])}.html">Voltar para a viagem</a></p>'
+                    '</main></body></html>', encoding="utf-8")
+                continue
             url, site = montar(d)
             titulo = f"Passagem de ida e volta para {d['nome']}" if pasta == "voo" else f"{d['hotel']['nome']}, {d['nome']}"
             (SITE / pasta / (d["slug"] + ".html")).write_text(
@@ -454,7 +493,7 @@ def executar(automatico, so_site=False, abrir=True):
         rotas = [] if not janela else sorted((r for r in todas if idade(precos, r) > timedelta(hours=20)),
                        key=lambda r: idade(precos, r), reverse=True)[:config["buscas_por_janela"]]
     else:
-        rotas = [r for r in todas if idade(precos, r) > timedelta(days=7) or "trajeto" not in (precos.get(r) or {})]
+        rotas = [r for r in todas if idade(precos, r) > timedelta(days=7) or "trajeto" not in (precos.get(r) or {}) or falta_trecho(precos[r])]
     aviso = None
     if rotas:
         try:
