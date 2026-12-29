@@ -36,6 +36,7 @@ jobs:
       - name: Pesquisar e montar o site
         env:
           IGNAV_KEY: ${{ secrets.IGNAV_KEY }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           SITE_URL: ${{ steps.pages.outputs.base_url }}
         run: python central.py ${{ github.event_name == 'schedule' && '--auto' || github.event_name == 'workflow_dispatch' && '--agora' || '--site' }}
       - name: Guardar precos e historico
