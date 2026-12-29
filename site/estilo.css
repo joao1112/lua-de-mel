@@ -43,17 +43,4 @@ footer{background:var(--areia);padding:30px 0;font-size:.93rem;color:var(--suave
 .msg pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;background:#e6f6e4;border-radius:4px 16px 16px 16px;padding:16px 18px;margin:0 0 14px}
 
 .previa{width:min(340px,100%);border-radius:14px;margin:0 0 14px;box-shadow:0 0 0 1px var(--linha)}
-.cartaz{width:1080px;height:1350px;display:flex;flex-direction:column;background:#fff;overflow:hidden}
-.cartaz header{position:relative;height:430px;flex:none;color:#fff;display:flex;align-items:flex-end}.cartaz header>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.cartaz header::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,34,42,.05) 20%,rgba(6,34,42,.85))}.cartaz header div{position:relative;z-index:1;padding:0 56px 34px}
-.cartaz h1{font-size:76px;font-weight:780;max-width:14ch}.cartaz header p{font-size:32px;margin:14px 0 0}
-.cartaz ol{list-style:none;margin:0;padding:10px 56px 0;flex:1;display:flex;flex-direction:column;justify-content:space-around}
-.cartaz li{display:flex;align-items:center;gap:26px}.cartaz li>b{width:58px;height:58px;border-radius:50%;background:var(--sol);display:grid;place-items:center;font:780 32px/1 Titulo;flex:none}
-.cartaz .mini{width:158px;height:112px;object-fit:cover;border-radius:14px;flex:none}.cartaz li div{flex:1;min-width:0}.cartaz h2{font-size:36px}.cartaz li p{display:flex;align-items:center;gap:12px;margin:8px 0 0;font-size:25px;color:var(--suave)}
-.cartaz li strong{font:780 42px/1 Titulo;letter-spacing:-.02em;white-space:nowrap}
-.cartaz footer{background:var(--tinta);color:#fff;padding:24px 56px 26px;margin-top:14px}.cartaz footer p{font:750 38px/1.1 Titulo;margin:0 0 10px;color:var(--sol)}.cartaz footer small{font-size:17px;line-height:1.4;display:block;opacity:.85}
-
-.viagem header{height:700px}.viagem .onde{display:flex;align-items:center;gap:16px;font-weight:600;margin:0 0 14px}.viagem .onde .bandeira{width:56px;height:42px}.viagem h1{max-width:none;font-size:84px}
-.viagem section{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:0 56px}.viagem h2{font-size:32px}.viagem ul{list-style:none;padding:0;margin:12px 0 26px}.viagem .lado{font-size:27px;line-height:1.3}.viagem .lado li{padding:7px 0}.viagem .lado p{margin:10px 0 0}
-.viagem table{width:100%;border-collapse:collapse;font-size:27px}.viagem td{padding:13px 0;border-bottom:2px solid var(--linha)}.viagem td+td{text-align:right;font-weight:700;white-space:nowrap}.viagem tr:last-child td{border:0}
-.viagem footer{margin:0;display:flex;align-items:center;gap:48px;padding:28px 56px}.viagem footer p{color:#fff;font-size:28px;margin:0 0 6px}.viagem footer strong{font:780 76px/1 Titulo;color:var(--sol);white-space:nowrap;letter-spacing:-.02em}
+.voo{width:100%;border-collapse:collapse;margin:0 0 14px}.voo th{text-align:left;width:74px;vertical-align:top;padding:8px 0}.voo td{padding:8px 0;font-weight:600}.voo small{display:block;font-weight:400;color:var(--suave);font-size:.95rem}
