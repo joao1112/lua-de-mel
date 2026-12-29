@@ -1,184 +1,754 @@
 {
  "GRU-MCZ": {
   "preco": 2811.0,
-  "quando": "2026-12-29T13:36:00-03:00",
-  "companhias": [],
-  "link": null
+  "quando": "2026-12-29T14:52:36.152128-03:00",
+  "companhias": [
+   "Gol Transportes Aéreos"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "MCZ",
+    "sai": "2027-10-24T09:00",
+    "chega": "2027-10-24T11:50",
+    "paradas": 0,
+    "voos": [
+     "G31668"
+    ]
+   },
+   "volta": {
+    "de": "MCZ",
+    "para": "GRU",
+    "sai": "2027-10-30T12:35",
+    "chega": "2027-10-30T15:35",
+    "paradas": 0,
+    "voos": [
+     "G31669"
+    ]
+   }
+  },
+  "link": {
+   "site": "GOL",
+   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=GRU&para=MCZ&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G31668%7C281074BRL&vooSelecionado2=G31669%7C281074BRL",
+   "exato": false,
+   "codigo": "c39fb8a063bfabbd5d3184b5b55b292b"
+  }
  },
  "GRU-REC": {
   "preco": 2918.0,
-  "quando": "2026-12-29T13:36:00-03:00",
-  "companhias": [],
-  "link": null
+  "quando": "2026-12-29T14:52:56.533404-03:00",
+  "companhias": [
+   "Gol Transportes Aéreos"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "REC",
+    "sai": "2027-10-24T08:45",
+    "chega": "2027-10-24T11:50",
+    "paradas": 0,
+    "voos": [
+     "G31586"
+    ]
+   },
+   "volta": {
+    "de": "REC",
+    "para": "GRU",
+    "sai": "2027-10-30T17:55",
+    "chega": "2027-10-30T21:20",
+    "paradas": 0,
+    "voos": [
+     "G31589"
+    ]
+   }
+  },
+  "link": {
+   "site": "GOL",
+   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=GRU&para=REC&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G31586%7C291778BRL&vooSelecionado2=G31589%7C291778BRL",
+   "exato": false,
+   "codigo": "020a2bb0b3fdee7ce8fd033a0cd939ee"
+  }
  },
  "GRU-POA": {
-  "preco": 2511.0,
-  "quando": "2026-12-29T13:36:00-03:00",
-  "companhias": [],
-  "link": null
- },
- "GRU-JPA": {
-  "preco": 2065.0,
-  "quando": "2026-12-29T13:36:00-03:00",
-  "companhias": [],
-  "link": null
- },
- "GRU-NAT": {
-  "preco": 2980.0,
-  "quando": "2026-12-29T13:36:00-03:00",
-  "companhias": [],
-  "link": null
- },
- "GRU-BPS": {
-  "preco": 1844.0,
-  "quando": "2026-12-29T13:36:00-03:00",
-  "companhias": [],
-  "link": null
- },
- "VCP-MCZ": {
-  "preco": 3371.0,
-  "quando": "2026-12-29T14:20:24.785927-03:00",
+  "preco": 1997.0,
+  "quando": "2026-12-29T14:53:31.294359-03:00",
   "companhias": [
    "LATAM Chile"
   ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "POA",
+    "sai": "2027-10-24T06:45",
+    "chega": "2027-10-24T08:30",
+    "paradas": 0,
+    "voos": [
+     "LA4524"
+    ]
+   },
+   "volta": {
+    "de": "POA",
+    "para": "GRU",
+    "sai": "2027-10-30T10:25",
+    "chega": "2027-10-30T12:10",
+    "paradas": 0,
+    "voos": [
+     "LA3417"
+    ]
+   }
+  },
+  "link": {
+   "site": "LATAM",
+   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22%3A%7B%22value%22%3A%22RT%22%7D%2C%22cabinSelected%22%3A%7B%22value%22%3A%22Economy%22%7D%2C%22passengerSelected%22%3A%7B%22adultQuantity%22%3A2%2C%22infantQuantity%22%3A0%2C%22childrenQuantity%22%3A0%7D%2C%22originSelected%22%3A%7B%22airportIataCode%22%3A%22GRU%22%7D%2C%22destinationSelected%22%3A%7B%22airportIataCode%22%3A%22POA%22%7D%2C%22dateGoSelected%22%3A%222027-10-24T15%3A00%3A00.000Z%22%2C%22dateReturnSelected%22%3A%222027-10-30T15%3A00%3A00.000Z%22%2C%22redemption%22%3Afalse%7D",
+   "exato": false,
+   "codigo": "81cb7559a9802fab4f71d64c453cf407"
+  }
+ },
+ "GRU-JPA": {
+  "preco": 2065.0,
+  "quando": "2026-12-29T14:53:02.044134-03:00",
+  "companhias": [
+   "Gol Transportes Aéreos"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "JPA",
+    "sai": "2027-10-24T08:45",
+    "chega": "2027-10-24T11:55",
+    "paradas": 0,
+    "voos": [
+     "G31646"
+    ]
+   },
+   "volta": {
+    "de": "JPA",
+    "para": "GRU",
+    "sai": "2027-10-30T17:55",
+    "chega": "2027-10-30T21:30",
+    "paradas": 0,
+    "voos": [
+     "G31643"
+    ]
+   }
+  },
+  "link": {
+   "site": "GOL",
+   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=GRU&para=JPA&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G31646%7C206428BRL&vooSelecionado2=G31643%7C206428BRL",
+   "exato": false,
+   "codigo": "3fe8f193fc42de99d3bffbdaf666d3b5"
+  }
+ },
+ "GRU-NAT": {
+  "preco": 2980.0,
+  "quando": "2026-12-29T14:53:10.703831-03:00",
+  "companhias": [
+   "Gol Transportes Aéreos"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "NAT",
+    "sai": "2027-10-24T13:45",
+    "chega": "2027-10-24T17:05",
+    "paradas": 0,
+    "voos": [
+     "G31678"
+    ]
+   },
+   "volta": {
+    "de": "NAT",
+    "para": "GRU",
+    "sai": "2027-10-30T12:50",
+    "chega": "2027-10-30T16:20",
+    "paradas": 0,
+    "voos": [
+     "G31677"
+    ]
+   }
+  },
+  "link": {
+   "site": "GOL",
+   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=GRU&para=NAT&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G31678%7C297962BRL&vooSelecionado2=G31677%7C297962BRL",
+   "exato": false,
+   "codigo": "af1ffcaa571ccb34864029d03943e044"
+  }
+ },
+ "GRU-BPS": {
+  "preco": 1844.0,
+  "quando": "2026-12-29T14:53:20.963912-03:00",
+  "companhias": [
+   "Gol Transportes Aéreos",
+   "LATAM Chile"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "BPS",
+    "sai": "2027-10-24T07:45",
+    "chega": "2027-10-24T09:35",
+    "paradas": 0,
+    "voos": [
+     "LA3240"
+    ]
+   },
+   "volta": {
+    "de": "BPS",
+    "para": "GRU",
+    "sai": "2027-10-30T15:05",
+    "chega": "2027-10-30T17:10",
+    "paradas": 0,
+    "voos": [
+     "G31515"
+    ]
+   }
+  },
+  "link": {
+   "site": "LATAM",
+   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:2,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22GRU_BR_AIRPORT%22,%22iata%22:%22GRU%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22GRU%22%7D,%22destinationSelected%22:%7B%22id%22:%22BPS_BR_AIRPORT%22,%22iata%22:%22BPS%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22BPS%22%7D,%22dateGoSelected%22:%222027-10-24%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc",
+   "exato": false,
+   "codigo": "e0a0a0d8fc848d86764667d1a9432b4c"
+  }
+ },
+ "VCP-MCZ": {
+  "preco": 3371.0,
+  "quando": "2026-12-29T14:52:46.718865-03:00",
+  "companhias": [
+   "LATAM Chile"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "VCP",
+    "para": "MCZ",
+    "sai": "2027-10-24T04:40",
+    "chega": "2027-10-24T10:55",
+    "paradas": 1,
+    "voos": [
+     "LA3237",
+     "LA3362"
+    ]
+   },
+   "volta": {
+    "de": "MCZ",
+    "para": "VCP",
+    "sai": "2027-10-30T04:40",
+    "chega": "2027-10-30T10:40",
+    "paradas": 1,
+    "voos": [
+     "LA3763",
+     "LA3280"
+    ]
+   }
+  },
   "link": {
    "site": "LATAM",
    "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22%3A%7B%22value%22%3A%22RT%22%7D%2C%22cabinSelected%22%3A%7B%22value%22%3A%22Economy%22%7D%2C%22passengerSelected%22%3A%7B%22adultQuantity%22%3A2%2C%22infantQuantity%22%3A0%2C%22childrenQuantity%22%3A0%7D%2C%22originSelected%22%3A%7B%22airportIataCode%22%3A%22VCP%22%7D%2C%22destinationSelected%22%3A%7B%22airportIataCode%22%3A%22MCZ%22%7D%2C%22dateGoSelected%22%3A%222027-10-24T15%3A00%3A00.000Z%22%2C%22dateReturnSelected%22%3A%222027-10-30T15%3A00%3A00.000Z%22%2C%22redemption%22%3Afalse%7D",
    "exato": false,
-   "codigo": "ca5772064a02c9a6e733bad2b21b9a80"
+   "codigo": "4d16f1fde190bba8c9e78797933dbea0"
   }
  },
  "CGH-POA": {
   "preco": 1422.0,
-  "quando": "2026-12-29T14:20:35.447670-03:00",
+  "quando": "2026-12-29T14:53:42.057572-03:00",
   "companhias": [
    "Gol Transportes Aéreos"
   ],
+  "trajeto": {
+   "ida": {
+    "de": "CGH",
+    "para": "POA",
+    "sai": "2027-10-24T08:05",
+    "chega": "2027-10-24T09:45",
+    "paradas": 0,
+    "voos": [
+     "G31272"
+    ]
+   },
+   "volta": {
+    "de": "POA",
+    "para": "CGH",
+    "sai": "2027-10-30T10:20",
+    "chega": "2027-10-30T16:35",
+    "paradas": 1,
+    "voos": [
+     "G32132",
+     "G31123"
+    ]
+   }
+  },
   "link": {
    "site": "GOL",
    "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CGH&para=POA&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G31272%7C142148BRL&vooSelecionado2=G32132-G31123%7C142148BRL",
    "exato": false,
-   "codigo": "7f591fdea70693100f89c97a6927df0b"
+   "codigo": "8fd5dd38f115aa44237dc8f57b5aba04"
   }
  },
  "GRU-AEP": {
   "preco": 4439.0,
-  "quando": "2026-12-29T14:20:42.306395-03:00",
+  "quando": "2026-12-29T14:53:47.796979-03:00",
   "companhias": [
    "Aerolíneas Argentinas"
   ],
-  "link": null
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "AEP",
+    "sai": "2027-10-24T10:40",
+    "chega": "2027-10-24T13:40",
+    "paradas": 0,
+    "voos": [
+     "AR1243"
+    ]
+   },
+   "volta": {
+    "de": "AEP",
+    "para": "GRU",
+    "sai": "2027-10-30T19:40",
+    "chega": "2027-10-30T22:25",
+    "paradas": 0,
+    "voos": [
+     "AR1240"
+    ]
+   }
+  },
+  "link": {
+   "site": "Aerolíneas Argentinas",
+   "url": "https://www.aerolineas.com.ar/pt-br/flights-offers?adt=2&chd=0&inf=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=GRU-AEP-20271024&leg=AEP-GRU-20271030",
+   "exato": false,
+   "codigo": "76e76d21c05c2c1f6713639b9beda8aa"
+  }
  },
  "GRU-EZE": {
   "preco": 4485.0,
-  "quando": "2026-12-29T14:20:47.893335-03:00",
+  "quando": "2026-12-29T14:53:53.662096-03:00",
   "companhias": [
    "Ethiopian Airlines"
   ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "EZE",
+    "sai": "2027-10-24T17:30",
+    "chega": "2027-10-24T20:25",
+    "paradas": 0,
+    "voos": [
+     "ET506"
+    ]
+   },
+   "volta": {
+    "de": "EZE",
+    "para": "GRU",
+    "sai": "2027-10-30T21:55",
+    "chega": "2027-10-31T00:30",
+    "paradas": 0,
+    "voos": [
+     "ET507"
+    ]
+   }
+  },
   "link": null
  },
  "GRU-MDZ": {
   "preco": 5188.0,
-  "quando": "2026-12-29T14:20:53.599431-03:00",
+  "quando": "2026-12-29T14:54:00.250631-03:00",
   "companhias": [
    "Aerolíneas Argentinas",
    "Gol Transportes Aéreos"
   ],
-  "link": null
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "MDZ",
+    "sai": "2027-10-24T09:05",
+    "chega": "2027-10-24T13:05",
+    "paradas": 0,
+    "voos": [
+     "G37486"
+    ]
+   },
+   "volta": {
+    "de": "MDZ",
+    "para": "GRU",
+    "sai": "2027-10-30T16:55",
+    "chega": "2027-10-30T22:25",
+    "paradas": 1,
+    "voos": [
+     "AR1427",
+     "AR1240"
+    ]
+   }
+  },
+  "link": {
+   "site": "GOL",
+   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=GRU&para=MDZ&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G37486%7C518768BRL&vooSelecionado2=G33171-G33002%7C518768BRL",
+   "exato": false,
+   "codigo": "6c323f7addc7dcd0ea0c2830f7696d2a"
+  }
  },
  "GRU-IGU": {
   "preco": 2750.0,
-  "quando": "2026-12-29T14:20:59.454989-03:00",
+  "quando": "2026-12-29T14:54:03.252219-03:00",
   "companhias": [
    "Gol Transportes Aéreos"
   ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "IGU",
+    "sai": "2027-10-24T17:15",
+    "chega": "2027-10-24T19:05",
+    "paradas": 0,
+    "voos": [
+     "G31180"
+    ]
+   },
+   "volta": {
+    "de": "IGU",
+    "para": "GRU",
+    "sai": "2027-10-30T11:25",
+    "chega": "2027-10-30T13:05",
+    "paradas": 0,
+    "voos": [
+     "G31179"
+    ]
+   }
+  },
   "link": {
    "site": "GOL",
    "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=GRU&para=IGU&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G31180%7C274946BRL&vooSelecionado2=G31179%7C274946BRL",
    "exato": false,
-   "codigo": "e94d84ba2e7f82e6a6a8356d00eeeaf6"
+   "codigo": "9af7dedb77b23fcbd92203aa9de5a799"
   }
  },
  "GRU-SCL": {
   "preco": 3854.0,
-  "quando": "2026-12-29T14:21:09.709754-03:00",
+  "quando": "2026-12-29T14:54:09.366273-03:00",
   "companhias": [
    "Aerolíneas Argentinas"
   ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "SCL",
+    "sai": "2027-10-24T10:40",
+    "chega": "2027-10-24T21:00",
+    "paradas": 1,
+    "voos": [
+     "AR1243",
+     "AR1286"
+    ]
+   },
+   "volta": {
+    "de": "SCL",
+    "para": "GRU",
+    "sai": "2027-10-30T15:35",
+    "chega": "2027-10-30T22:25",
+    "paradas": 1,
+    "voos": [
+     "AR1283",
+     "AR1240"
+    ]
+   }
+  },
   "link": {
-   "site": "Aerolíneas Argentinas",
-   "url": "https://www.aerolineas.com.ar/pt-br/flights-offers?adt=2&chd=0&inf=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=GRU-SCL-20271024&leg=SCL-GRU-20271030",
+   "site": "GOL",
+   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=GRU&para=SCL&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G33005-G33056%7C385384BRL&vooSelecionado2=G33055-G33002%7C385384BRL",
    "exato": false,
-   "codigo": "c7da75383464197af4d89e9f53ab04f4"
+   "codigo": "eb93930131a1db038bfa95b9e96d5aec"
   }
  },
  "GRU-LIM": {
   "preco": 5395.0,
-  "quando": "2026-12-29T14:21:16.984176-03:00",
+  "quando": "2026-12-29T14:54:14.193437-03:00",
   "companhias": [
    "LATAM Chile"
   ],
-  "link": null
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "LIM",
+    "sai": "2027-10-24T21:40",
+    "chega": "2027-10-25T00:45",
+    "paradas": 0,
+    "voos": [
+     "LA8122"
+    ]
+   },
+   "volta": {
+    "de": "LIM",
+    "para": "GRU",
+    "sai": "2027-10-30T21:10",
+    "chega": "2027-10-31T05:40",
+    "paradas": 1,
+    "voos": [
+     "LA2200",
+     "LA2438"
+    ]
+   }
+  },
+  "link": {
+   "site": "LATAM",
+   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22RT%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:2,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22GRU_BR_AIRPORT%22,%22iata%22:%22GRU%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22GRU%22%7D,%22destinationSelected%22:%7B%22id%22:%22LIM_PE_AIRPORT%22,%22iata%22:%22LIM%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22LIM%22%7D,%22dateGoSelected%22:%222027-10-24%22,%22dateReturnSelected%22:%222027-10-30%22%7D&sort=PRICE,asc",
+   "exato": false,
+   "codigo": "6fc49a47eee2e64dc462c0ef9c8708a7"
+  }
  },
  "GRU-CUZ": {
   "preco": 5593.0,
-  "quando": "2026-12-29T14:21:23.887907-03:00",
+  "quando": "2026-12-29T14:54:19.548706-03:00",
   "companhias": [
    "Avianca"
   ],
-  "link": null
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "CUZ",
+    "sai": "2027-10-24T02:20",
+    "chega": "2027-10-24T11:20",
+    "paradas": 1,
+    "voos": [
+     "AV160",
+     "AV105"
+    ]
+   },
+   "volta": {
+    "de": "CUZ",
+    "para": "GRU",
+    "sai": "2027-10-30T17:10",
+    "chega": "2027-10-31T05:25",
+    "paradas": 1,
+    "voos": [
+     "AV104",
+     "AV85"
+    ]
+   }
+  },
+  "link": {
+   "site": "Avianca",
+   "url": "https://controller.avianca.com/api/redirectMetasearch?fi=202710240220&cco=GRU&ccd=CUZ&na=2&nn=0&ni=0&fromFlights=AV160,AV105&lan=PT&backend=PRD&Pais=BR&fr=202710301710&toFlights=AV104,AV85",
+   "exato": false,
+   "codigo": "b78a7475a89c6ea75d5f41891d78d304"
+  }
  },
  "GRU-BOG": {
-  "preco": 7426.0,
-  "quando": "2026-12-29T14:21:34.938344-03:00",
+  "preco": 9224.0,
+  "quando": "2026-12-29T14:54:30.156866-03:00",
   "companhias": [
-   "Aerolíneas Argentinas"
+   "Avianca"
   ],
-  "link": null
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "BOG",
+    "sai": "2027-10-24T13:45",
+    "chega": "2027-10-24T21:05",
+    "paradas": 1,
+    "voos": [
+     "AV2686",
+     "AV146"
+    ]
+   },
+   "volta": {
+    "de": "BOG",
+    "para": "GRU",
+    "sai": "2027-10-30T21:45",
+    "chega": "2027-10-31T05:25",
+    "paradas": 0,
+    "voos": [
+     "AV85"
+    ]
+   }
+  },
+  "link": {
+   "site": "Avianca",
+   "url": "https://controller.avianca.com/api/redirectMetasearch?fi=202710241345&toFlights=AV85&fr=202710302145&cco=GRU&ccd=BOG&na=2&nn=0&ni=0&nj=0&fromFlights=AV2686%2CAV146&FriendlyID=&FriendlyIDNegoF=&lan=PT&backend=PRD&Pais=BR",
+   "exato": false,
+   "codigo": "e62470eb868e0436a7e760e174c26e9e"
+  }
  },
  "GRU-CTG": {
   "preco": 5561.0,
-  "quando": "2026-12-29T14:21:43.428476-03:00",
+  "quando": "2026-12-29T14:54:36.106799-03:00",
   "companhias": [
    "Avianca"
   ],
-  "link": null
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "CTG",
+    "sai": "2027-10-24T02:20",
+    "chega": "2027-10-24T09:50",
+    "paradas": 1,
+    "voos": [
+     "AV160",
+     "AV9530"
+    ]
+   },
+   "volta": {
+    "de": "CTG",
+    "para": "GRU",
+    "sai": "2027-10-30T18:25",
+    "chega": "2027-10-31T05:25",
+    "paradas": 1,
+    "voos": [
+     "AV9743",
+     "AV85"
+    ]
+   }
+  },
+  "link": {
+   "site": "Avianca",
+   "url": "https://controller.avianca.com/api/redirectMetasearch?fi=202710240220&toFlights=AV9743%2CAV85&fr=202710301825&cco=GRU&ccd=CTG&na=2&nn=0&ni=0&nj=0&fromFlights=AV160%2CAV9530&FriendlyID=&FriendlyIDNegoF=&lan=PT&backend=PRD&Pais=BR",
+   "exato": false,
+   "codigo": "19021e94107f091e8cab1f905cb16d94"
+  }
  },
  "GRU-MDE": {
   "preco": 5629.0,
-  "quando": "2026-12-29T14:21:50.794921-03:00",
+  "quando": "2026-12-29T14:54:40.932476-03:00",
   "companhias": [
    "Avianca"
   ],
-  "link": null
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "MDE",
+    "sai": "2027-10-24T01:20",
+    "chega": "2027-10-24T08:45",
+    "paradas": 1,
+    "voos": [
+     "AV248",
+     "AV9354"
+    ]
+   },
+   "volta": {
+    "de": "MDE",
+    "para": "GRU",
+    "sai": "2027-10-30T18:55",
+    "chega": "2027-10-31T05:25",
+    "paradas": 1,
+    "voos": [
+     "AV9325",
+     "AV85"
+    ]
+   }
+  },
+  "link": {
+   "site": "Avianca",
+   "url": "https://controller.avianca.com/api/redirectMetasearch?fi=202710240120&toFlights=AV9325%2CAV85&fr=202710301855&cco=GRU&ccd=MDE&na=2&nn=0&ni=0&nj=0&fromFlights=AV248%2CAV9354&FriendlyID=&FriendlyIDNegoF=&lan=PT&backend=PRD&Pais=BR",
+   "exato": false,
+   "codigo": "574cd9b3a60f2fc9f9d251f44a9c602e"
+  }
  },
  "GRU-ASU": {
-  "preco": 5498.0,
-  "quando": "2026-12-29T14:22:01.769935-03:00",
-  "companhias": [
-   "LATAM Chile"
-  ],
-  "link": null
- },
- "GRU-MVD": {
-  "preco": 3815.0,
-  "quando": "2026-12-29T14:22:08.181048-03:00",
+  "preco": 3648.0,
+  "quando": "2026-12-29T14:54:46.230931-03:00",
   "companhias": [
    "Aerolíneas Argentinas"
   ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "ASU",
+    "sai": "2027-10-24T20:20",
+    "chega": "2027-10-25T08:35",
+    "paradas": 1,
+    "voos": [
+     "AR1251",
+     "AR1340"
+    ]
+   },
+   "volta": {
+    "de": "ASU",
+    "para": "GRU",
+    "sai": "2027-10-30T20:45",
+    "chega": "2027-10-31T09:05",
+    "paradas": 1,
+    "voos": [
+     "AR1347",
+     "AR1242"
+    ]
+   }
+  },
+  "link": {
+   "site": "Aerolíneas Argentinas",
+   "url": "https://www.aerolineas.com.ar/pt-br/flights-offers?adt=2&chd=0&inf=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=GRU-ASU-20271024&leg=ASU-GRU-20271030",
+   "exato": false,
+   "codigo": "98525ad607ceff619e50c53fe2e67145"
+  }
+ },
+ "GRU-MVD": {
+  "preco": 3815.0,
+  "quando": "2026-12-29T14:54:51.905264-03:00",
+  "companhias": [
+   "Aerolíneas Argentinas"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "MVD",
+    "sai": "2027-10-24T20:20",
+    "chega": "2027-10-25T12:30",
+    "paradas": 1,
+    "voos": [
+     "AR1251",
+     "AR1384"
+    ]
+   },
+   "volta": {
+    "de": "MVD",
+    "para": "GRU",
+    "sai": "2027-10-30T21:25",
+    "chega": "2027-10-31T09:05",
+    "paradas": 1,
+    "voos": [
+     "AR1391",
+     "AR1242"
+    ]
+   }
+  },
   "link": {
    "site": "Aerolíneas Argentinas",
    "url": "https://www.aerolineas.com.ar/pt-br/flights-offers?adt=2&chd=0&inf=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=GRU-MVD-20271024&leg=MVD-GRU-20271030",
    "exato": false,
-   "codigo": "c188a920eb9413cd39100adbfc1dc493"
+   "codigo": "ec790e2de90cd5be6567e9cda84d193b"
   }
  },
  "GRU-CUN": {
-  "preco": 5678.0,
-  "quando": "2026-12-29T14:22:16.381887-03:00",
+  "preco": 6649.0,
+  "quando": "2026-12-29T14:55:00.681979-03:00",
   "companhias": [
-   "Arajet"
+   "Avianca"
   ],
-  "link": null
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "CUN",
+    "sai": "2027-10-24T07:35",
+    "chega": "2027-10-24T17:20",
+    "paradas": 1,
+    "voos": [
+     "AV86",
+     "AV264"
+    ]
+   },
+   "volta": {
+    "de": "CUN",
+    "para": "GRU",
+    "sai": "2027-10-30T12:35",
+    "chega": "2027-10-31T01:10",
+    "paradas": 1,
+    "voos": [
+     "AV257",
+     "AV161"
+    ]
+   }
+  },
+  "link": {
+   "site": "Avianca",
+   "url": "https://controller.avianca.com/api/redirectMetasearch?fi=202710240735&toFlights=AV257%2CAV161&fr=202710301235&cco=GRU&ccd=CUN&na=2&nn=0&ni=0&nj=0&fromFlights=AV86%2CAV264&FriendlyID=&FriendlyIDNegoF=&lan=PT&backend=PRD&Pais=BR",
+   "exato": false,
+   "codigo": "acd6e7119b1117f3531c1c7fbc5b70c2"
+  }
  }
 }
