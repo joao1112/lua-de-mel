@@ -149,20 +149,15 @@
 
   function enviar() {
     document.title = "Enviar ao grupo";
-    var m = melhores(), itens = m.itens, top = m.top, quando = periodo(), padrao = est.noites === noitesVoo && !est.estilo;
+    var m = melhores(), itens = m.itens;
     var versao = "?" + encodeURIComponent(D.atualizado);
-    var nota = est.noites !== noitesVoo ? "\n_Passagens cotadas para " + dia(ida) + " a " + dia(data(C.volta)) + "._" : "";
-    var casa = C.endereco + "/" + (padrao ? "" : "?n=" + est.noites + "&e=" + est.estilo);
     function uma(k) { return mensagem(k.d, k.c); }
-    var resumo = "💍 *Para onde vai a nossa lua de mel?*\n📅 " + quando + ", " + est.noites + " noites\n\n" +
-      top.map(function (k, n) { return (n + 1) + "️⃣ " + emoji(k.d) + " *" + k.d.nome + "*\n💰 " + rs(k.c.itens.total) + " o casal"; }).join("\n\n") +
-      (C.endereco ? "\n\n📸 *Veja fotos, roteiro e valores:*\n" + casa : "") + "\n\n🗳️ *Vote respondendo com o número!*\n_Valores estimados, com passagem, hotel, comida e passeios._" + nota;
     function cartao(titulo, texto, capa) {
       return '<section class="msg"><h2>' + titulo + "</h2>" + (capa ? '<img class="previa" src="' + capa + '" alt="Foto da mensagem" loading="lazy" onerror="this.remove()">' : "") + '<pre>' + x(texto) + '</pre><a class="botao zap" target="_blank" rel="noopener noreferrer"' + ' href="https://wa.me/?text=' + encodeURIComponent(texto) + '">Enviar no WhatsApp</a></section>';
     }
-    app.innerHTML = ajustes(false) + '<main class="miolo envio"><h1>Enviar ao grupo</h1><p>Toque em enviar, escolha o WhatsApp e o grupo. No celular, cada mensagem vai com a foto do lugar.</p>' +
+    app.innerHTML = ajustes(false) + '<main class="miolo envio"><h1>Enviar ao grupo</h1><p>Uma proposta por viagem. Toque em enviar e escolha o grupo. No celular, cada mensagem vai com a foto do lugar.</p>' +
       (C.endereco ? "" : '<p class="aviso"><b>O site ainda não está na internet.</b> As mensagens saem sem link até você publicar.</p>') +
-      (itens.length ? cartao("As " + top.length + " melhores, para votar", resumo, fotoUrl(top[0].d) + versao) + itens.map(function (k) { return cartao(band(k.d) + x(k.d.nome), uma(k), fotoUrl(k.d) + versao); }).join("") : '<p class="aviso">Ainda não há preços recentes. Rode a pesquisa.</p>') +
+      (itens.length ? itens.map(function (k) { return cartao(band(k.d) + x(k.d.nome), uma(k), fotoUrl(k.d) + versao); }).join("") : '<p class="aviso">Ainda não há preços recentes. Rode a pesquisa.</p>') +
       '<p><a href="index.html">Ver o site como o grupo vê</a></p></main>';
     // No celular, compartilha a imagem com o texto. Sem suporte, segue o link so com texto.
     if (!navigator.canShare || !window.fetch || !matchMedia("(pointer:coarse)").matches) return;
