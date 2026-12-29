@@ -315,17 +315,24 @@ def google(motor, dados):
     return {}
 
 
+RUINS = re.compile(r"host[ae]l|albergue|motel|co-?living|backpack|mochil|camping|caf[eé]|dorm", re.I)
+
+
 def escolher_hotel(resposta, noites):
-    """O mais barato entre os bem avaliados: nota 4 de 5 ou mais e pelo menos 100 avaliacoes."""
+    """O mais barato entre os bem avaliados: nota 4,5 de 5 ou mais, 100 avaliacoes ou mais, sem hostel."""
     bons = []
     for h in resposta.get("properties") or []:
         total = (h.get("total_rate") or {}).get("extracted_lowest")
-        if (h.get("type") == "hotel" and isinstance(total, (int, float)) and total >= 60 * noites
-                and (h.get("overall_rating") or 0) >= 4 and (h.get("reviews") or 0) >= 100
-                and not re.search("hostel|albergue|motel", str(h.get("name")), re.I)):
+        if (h.get("type") == "hotel" and isinstance(total, (int, float)) and total >= 100 * noites
+                and (h.get("overall_rating") or 0) >= 4.5 and (h.get("reviews") or 0) >= 100
+                and not RUINS.search(str(h.get("name")))):
             sites = [str(k.get("source")) for k in h.get("prices") or [] if k.get("source")]
             bons.append((total, str(h["name"]), h["overall_rating"], h["reviews"], sites[:4]))
     return min(bons) if bons else None
+
+
+def nota_boa(h):
+    return bool(h) and float(h["nota"].split(" ")[0].replace(",", ".")) >= 4.5 and h["total"] >= 600 and not RUINS.search(h["nome"])
 
 
 def pesquisar_no_google(destinos, precos, config, automatico):
@@ -340,13 +347,15 @@ def pesquisar_no_google(destinos, precos, config, automatico):
         d = next(x for x in destinos if "hotel " + x["slug"] == chave)
         achado = escolher_hotel(google("google_hotels", {
             "q": f"hotéis em {d['nome'].split(' e ')[0]}, {d['pais']}", "check_in_date": config["ida"],
-            "check_out_date": config["volta"], "sort_by": 3, "rating": 8}), noites)
+            "check_out_date": config["volta"], "sort_by": 3, "rating": 9}), noites)
         marca[chave] = f"{agora():%Y-%m-%d}"
         if achado:
             total, nome, nota, avaliacoes, sites = achado
             hoteis[d["slug"]] = {"nome": nome, "nota": f"{nota:.1f} de 5".replace(".", ","), "avaliacoes": avaliacoes, "total": total,
                                  "quarto": "", "fonte": "Google Hotéis" + (f" ({', '.join(sites)})" if sites else ""),
                                  "visto": f"{agora():%d/%m/%Y}", "dia": f"{agora():%Y-%m-%d}"}
+        elif not nota_boa(hoteis.get(d["slug"])):
+            hoteis.pop(d["slug"], None)
         salvar(HOTEIS, hoteis)
         salvar(VISTOS_GOOGLE, marca)
     rotas = list(dict.fromkeys(r for d in destinos for r in d["aeroportos"] if r in precos))
@@ -372,7 +381,7 @@ def com_hotel_atual(destinos, config):
     noites = (datetime.fromisoformat(config["volta"]) - datetime.fromisoformat(config["ida"])).days
     for d in destinos:
         novo, base = hoteis.get(d["slug"]), d["hotel"]
-        if novo and agora().date() - datetime.fromisoformat(novo["dia"]).date() <= timedelta(days=15):
+        if nota_boa(novo) and agora().date() - datetime.fromisoformat(novo["dia"]).date() <= timedelta(days=15):
             visto = datetime.strptime(base["visto"], "%d/%m/%Y").date()
             if novo["total"] < base["total"] or agora().date() - visto > timedelta(days=15):
                 diaria = novo["total"] / noites
@@ -580,7 +589,10 @@ def proposta(d, p, config, endereco):
         f"{bandeira} *{d['nome']}*", f"_{d['frase']}_", "",
         "✈️ *Passagem de ida e volta*", f"Ida {ida:%d/%m}: {lado('ida')}", f"Volta {volta:%d/%m}: {lado('volta')}",
         f"{reais(p['preco'])} o casal" + (", " + " e ".join(cias) if cias else ""),
-        f"🎫 Comprar: {endereco}/voo/{d['slug']}.html", "",
+        f"🎫 Comprar: {endereco}/voo/{d['slug']}.html",
+        *[f"🔎 No Google Voos vimos por {reais(o['preco'])} (link na página da viagem)" for o in p.get("outros", [])
+          if o.get("url") and o["preco"] < p["preco"] - 20
+          and agora() - datetime.fromisoformat(o["quando"]) < timedelta(days=3)][:1], "",
         f"🏨 *{h['nome']}* (nota {h['nota']}{avaliacoes})", f"{reais(hotel)} por {noites} noites",
         f"🛏️ Reservar: {endereco}/hotel/{d['slug']}.html", "",
         "🌴 *O que fazer lá*", *["• " + k for k in d["fazer"][:3]], "",
