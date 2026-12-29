@@ -5,9 +5,7 @@
   "regiao": "Alagoas",
   "pais": "Brasil",
   "aeroportos": [
-   "GRU-MCZ",
-   "VCP-MCZ",
-   "SJK-MCZ"
+   "SAO-MCZ"
   ],
   "foto": {
    "arquivo": "Ponta Verde Lighthouse landscape - Maceió, Brazil (edited).jpg",
@@ -17,14 +15,17 @@
   "frase": "Orla urbana de mar claro, com praias de cartão-postal a uma hora de carro.",
   "clima": "Outubro é seco e ensolarado, perto de 28 °C.",
   "hotel": {
-   "nome": "Ibis Maceió Pajuçara",
-   "nota": null,
-   "preco": 258,
-   "fonte": "momondo",
-   "url": "https://www.momondo.com.br/hoteis/maceio/Ibis-Maceio-Pajucara.mhd184920.ksp"
+   "nome": "Pousada Pérola dos Corais",
+   "nota": "8,3",
+   "avaliacoes": 680,
+   "total": 719,
+   "quarto": "Quarto de casal com café da manhã",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/br/pousada-praia-dos-corais-maceio.pt-br.html"
   },
   "diaria": [
-   258,
+   119.83,
    330
   ],
   "comida": [
@@ -63,9 +64,7 @@
   "regiao": "Alagoas",
   "pais": "Brasil",
   "aeroportos": [
-   "GRU-MCZ",
-   "VCP-MCZ",
-   "SJK-MCZ"
+   "SAO-MCZ"
   ],
   "foto": {
    "arquivo": "Porto da Rua, São Miguel dos Milagres.jpg",
@@ -75,15 +74,18 @@
   "frase": "Rota Ecológica: praias quase vazias, coqueiros e pousadas pequenas para casal.",
   "clima": "Outubro é seco e ensolarado, perto de 28 °C.",
   "hotel": {
-   "nome": "Pousada Recanto dos Milagres",
-   "nota": null,
-   "preco": 280,
-   "fonte": "KAYAK",
-   "url": "https://www.kayak.com.br/Hoteis-Pousada-Recanto-dos-Milagres-Sao-Miguel-dos-Milagres.667165.ksp"
+   "nome": "Pousada Maresia",
+   "nota": "9,1",
+   "avaliacoes": 655,
+   "total": 2088,
+   "quarto": "Quarto de casal com café da manhã",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/br/chales-maresia.pt-br.html"
   },
   "diaria": [
-   245,
-   280
+   348.0,
+   522
   ],
   "comida": [
    180,
@@ -121,10 +123,8 @@
   "regiao": "Alagoas",
   "pais": "Brasil",
   "aeroportos": [
-   "GRU-MCZ",
-   "GRU-REC",
-   "VCP-MCZ",
-   "SJK-MCZ"
+   "SAO-MCZ",
+   "SAO-REC"
   ],
   "foto": {
    "arquivo": "Maragogi, Alagoas, Brazil (51383254672).jpg",
@@ -134,14 +134,17 @@
   "frase": "Mar verde-claro e as famosas galés, piscinas naturais no meio do mar.",
   "clima": "Outubro é seco e ensolarado, perto de 28 °C.",
   "hotel": {
-   "nome": "Pousada Maragolfinho",
-   "nota": null,
-   "preco": 241,
-   "fonte": "KAYAK",
-   "url": "https://www.kayak.com.br/Hoteis-Pousada-Maragolfinho-Maragogi.665859.ksp"
+   "nome": "Pousada La Belle",
+   "nota": "9,4",
+   "avaliacoes": 432,
+   "total": 1140,
+   "quarto": "Quarto de casal com café da manhã",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/br/pousada-la-belle-maragogi1.pt-br.html"
   },
   "diaria": [
-   185,
+   190.0,
    300
   ],
   "comida": [
@@ -180,7 +183,7 @@
   "regiao": "Pernambuco",
   "pais": "Brasil",
   "aeroportos": [
-   "GRU-REC"
+   "SAO-REC"
   ],
   "foto": {
    "arquivo": "Porto de Galinhas piscinas naturais.jpg",
@@ -190,14 +193,17 @@
   "frase": "Piscinas naturais a poucos metros da areia e uma vila gostosa para andar à noite.",
   "clima": "Outubro é seco e ensolarado, perto de 28 °C.",
   "hotel": {
-   "nome": "Pousada das Galinhas",
-   "nota": null,
-   "preco": 343,
-   "fonte": "KAYAK",
-   "url": "https://www.kayak.com.br/Hoteis-Pousada-das-Galinhas-Porto-de-Galinhas.360943.ksp"
+   "nome": "Pousada Santo Aleixo",
+   "nota": "9,0",
+   "avaliacoes": 571,
+   "total": 1200,
+   "quarto": "Quarto de casal com café da manhã",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/br/pousada-santo-aleixo.pt-br.html"
   },
   "diaria": [
-   247,
+   200.0,
    380
   ],
   "comida": [
@@ -236,7 +242,7 @@
   "regiao": "Paraíba",
   "pais": "Brasil",
   "aeroportos": [
-   "GRU-JPA"
+   "SAO-JPA"
   ],
   "foto": {
    "arquivo": "Praia de Coqueirinho pb.jpg",
@@ -252,7 +258,8 @@
    "quarto": "Estúdio com vista do mar",
    "fonte": "Booking.com",
    "visto": "29/12/2026",
-   "url": "https://www.booking.com/hotel/br/paradise-beach-flat-joao-pessoa4.pt-br.html"
+   "url": "https://www.booking.com/hotel/br/paradise-beach-flat-joao-pessoa4.pt-br.html",
+   "avaliacoes": 45
   },
   "diaria": [
    207.0,
@@ -294,7 +301,7 @@
   "regiao": "Rio Grande do Norte",
   "pais": "Brasil",
   "aeroportos": [
-   "GRU-NAT"
+   "SAO-NAT"
   ],
   "foto": {
    "arquivo": "PipaBeachView.JPG",
@@ -304,15 +311,18 @@
   "frase": "Falésias, golfinhos e uma vila charmosa cheia de restaurantes.",
   "clima": "Outubro é seco, com sol e vento, perto de 28 °C.",
   "hotel": {
-   "nome": "Pousada Cavalo Marinho",
-   "nota": "9,4",
-   "preco": 296,
-   "fonte": "Decolar",
-   "url": "https://www.decolar.com/hoteis/hl/5875/tPOS/i1/pousadas-em-praia+da+pipa"
+   "nome": "Chalé Centro, Praia Pipa",
+   "nota": "9,3",
+   "avaliacoes": 258,
+   "total": 1622,
+   "quarto": "Quarto de casal",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/br/chale-centro-praia-pipa.pt-br.html"
   },
   "diaria": [
-   216,
-   300
+   270.33,
+   406
   ],
   "comida": [
    190,
@@ -350,7 +360,7 @@
   "regiao": "Bahia",
   "pais": "Brasil",
   "aeroportos": [
-   "GRU-BPS"
+   "SAO-BPS"
   ],
   "foto": {
    "arquivo": "MARCIO FILHO PRAIA DOS COQUEIROS TRANCOSO BAHIA (40268094364).jpg",
@@ -366,7 +376,8 @@
    "quarto": "Suíte com varanda e café da manhã",
    "fonte": "Booking.com",
    "visto": "29/12/2026",
-   "url": "https://www.booking.com/hotel/br/terra-do-sol-pousada-centro.pt-br.html"
+   "url": "https://www.booking.com/hotel/br/terra-do-sol-pousada-centro.pt-br.html",
+   "avaliacoes": 68
   },
   "diaria": [
    241.17,
@@ -408,8 +419,7 @@
   "regiao": "Rio Grande do Sul",
   "pais": "Brasil",
   "aeroportos": [
-   "GRU-POA",
-   "CGH-POA"
+   "SAO-POA"
   ],
   "foto": {
    "arquivo": "Caracol falls (2 April 2008).jpg",
@@ -425,7 +435,8 @@
    "quarto": "",
    "fonte": "Booking.com",
    "visto": "29/12/2026",
-   "url": "https://www.booking.com/hotel/br/pousada-das-papoulas.pt-br.html"
+   "url": "https://www.booking.com/hotel/br/pousada-das-papoulas.pt-br.html",
+   "avaliacoes": 1200
   },
   "diaria": [
    299.83,
@@ -467,8 +478,7 @@
   "regiao": "Argentina",
   "pais": "Argentina",
   "aeroportos": [
-   "GRU-AEP",
-   "GRU-EZE"
+   "SAO-BUE"
   ],
   "foto": {
    "arquivo": "Puente de la Mujer in 2026.jpg",
@@ -478,14 +488,17 @@
   "frase": "Tango, cafés antigos e bairros feitos para caminhar.",
   "clima": "Primavera agradável, de 13 a 23 °C.",
   "hotel": {
-   "nome": "Up Viamonte Hotel",
-   "nota": "8,6",
-   "preco": null,
-   "fonte": "Quero Viajar Mais",
-   "url": "https://www.queroviajarmais.com/hoteis-3-estrelas-em-buenos-aires/"
+   "nome": "Grand King Hotel",
+   "nota": "8,2",
+   "avaliacoes": 7135,
+   "total": 1654,
+   "quarto": "Quarto de casal",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/ar/grand-king.pt-br.html"
   },
   "diaria": [
-   330,
+   275.67,
    480
   ],
   "comida": [
@@ -524,7 +537,7 @@
   "regiao": "Argentina",
   "pais": "Argentina",
   "aeroportos": [
-   "GRU-MDZ"
+   "SAO-MDZ"
   ],
   "foto": {
    "arquivo": "Aconcagua2016.jpg",
@@ -534,15 +547,18 @@
   "frase": "Vinícolas aos pés dos Andes, para quem ama vinho e paisagem.",
   "clima": "Primavera seca, de 10 a 26 °C.",
   "hotel": {
-   "nome": "Argentino Hotel",
-   "nota": "8,2",
-   "preco": 366,
-   "fonte": "momondo",
-   "url": "https://www.momondo.com.br/hoteis/mendoza/Argentino-Hotel.mhd162451.ksp"
+   "nome": "San Lorenzo Apart",
+   "nota": "8,1",
+   "avaliacoes": 83,
+   "total": 1633,
+   "quarto": "Quarto de casal",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/ar/san-lorenzo-apart-capital.pt-br.html"
   },
   "diaria": [
-   304,
-   366
+   272.17,
+   408
   ],
   "comida": [
    250,
@@ -580,7 +596,7 @@
   "regiao": "Argentina e Brasil",
   "pais": "Argentina",
   "aeroportos": [
-   "GRU-IGU"
+   "SAO-IGU"
   ],
   "foto": {
    "arquivo": "Arco íris nas cataratas do iguaçu.jpg",
@@ -596,7 +612,8 @@
    "quarto": "Quarto de casal com café da manhã",
    "fonte": "Booking.com",
    "visto": "29/12/2026",
-   "url": "https://www.booking.com/hotel/ar/la-posada-de-dante.pt-br.html"
+   "url": "https://www.booking.com/hotel/ar/la-posada-de-dante.pt-br.html",
+   "avaliacoes": 198
   },
   "diaria": [
    250.5,
@@ -638,7 +655,7 @@
   "regiao": "Chile",
   "pais": "Chile",
   "aeroportos": [
-   "GRU-SCL"
+   "SAO-SCL"
   ],
   "foto": {
    "arquivo": "Costanera Center junio 2012.jpg",
@@ -654,7 +671,8 @@
    "quarto": "Quarto de casal com café da manhã",
    "fonte": "Booking.com",
    "visto": "29/12/2026",
-   "url": "https://www.booking.com/hotel/cl/angamos.pt-br.html"
+   "url": "https://www.booking.com/hotel/cl/angamos.pt-br.html",
+   "avaliacoes": 565
   },
   "diaria": [
    226.83,
@@ -696,7 +714,7 @@
   "regiao": "Peru",
   "pais": "Peru",
   "aeroportos": [
-   "GRU-LIM"
+   "SAO-LIM"
   ],
   "foto": {
    "arquivo": "Miraflores 2023.jpg",
@@ -706,15 +724,18 @@
   "frase": "Uma das melhores comidas do continente, de frente para o Pacífico.",
   "clima": "Tempo ameno, de 15 a 20 °C, muitas vezes nublado.",
   "hotel": {
-   "nome": "Ibis Styles Lima Benavides Miraflores",
-   "nota": "9,2",
-   "preco": 236,
-   "fonte": "Decolar",
-   "url": "https://www.decolar.com/hoteis/hl/4088/s3/i1/hoteis-3-estrelas-em-lima"
+   "nome": "Imperial Inn",
+   "nota": "8,4",
+   "avaliacoes": 1351,
+   "total": 1475,
+   "quarto": "Quarto de casal com café da manhã",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/pe/imperial-inn.pt-br.html"
   },
   "diaria": [
-   229,
-   330
+   245.83,
+   369
   ],
   "comida": [
    230,
@@ -752,7 +773,7 @@
   "regiao": "Peru",
   "pais": "Peru",
   "aeroportos": [
-   "GRU-CUZ"
+   "SAO-CUZ"
   ],
   "foto": {
    "arquivo": "Machu Picchu, Peru (2018).jpg",
@@ -762,14 +783,17 @@
   "frase": "A viagem da vida: cidade inca, Vale Sagrado e Machu Picchu.",
   "clima": "Início das chuvas, de 5 a 20 °C. Noites frias.",
   "hotel": {
-   "nome": "La Casa de Fray Bartolomé",
-   "nota": "8,5",
-   "preco": 311,
-   "fonte": "Decolar",
-   "url": "https://www.decolar.com/hoteis/hl/1579/s3/i1/hoteis-3-estrelas-em-cusco"
+   "nome": "La Estancia de la Abuela",
+   "nota": "8,1",
+   "avaliacoes": 208,
+   "total": 997,
+   "quarto": "Quarto de casal com café da manhã",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/pe/la-estacion-cusco.pt-br.html"
   },
   "diaria": [
-   311,
+   166.17,
    360
   ],
   "comida": [
@@ -808,7 +832,7 @@
   "regiao": "Colômbia",
   "pais": "Colômbia",
   "aeroportos": [
-   "GRU-BOG"
+   "SAO-BOG"
   ],
   "foto": {
    "arquivo": "Bogota, Colombia (36668708290).jpg",
@@ -818,14 +842,17 @@
   "frase": "Museus, cafés especiais e centro histórico colorido.",
   "clima": "Outubro é chuvoso e fresco, de 8 a 19 °C.",
   "hotel": {
-   "nome": "GHL Hotel Capital",
-   "nota": "9,0",
-   "preco": 427,
-   "fonte": "Quero Viajar Mais",
-   "url": "https://www.queroviajarmais.com/dicas-melhores-hoteis-colombia/"
+   "nome": "Hotel Boutique San Sebastián Chapinero",
+   "nota": "8,5",
+   "avaliacoes": 343,
+   "total": 996,
+   "quarto": "Quarto de casal",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/co/boutique-san-sebastian-bogota.pt-br.html"
   },
   "diaria": [
-   250,
+   166.0,
    427
   ],
   "comida": [
@@ -864,7 +891,7 @@
   "regiao": "Colômbia",
   "pais": "Colômbia",
   "aeroportos": [
-   "GRU-CTG"
+   "SAO-CTG"
   ],
   "foto": {
    "arquivo": "Clock Tower CTG 11 2019 1352.jpg",
@@ -874,14 +901,17 @@
   "frase": "Cidade murada colorida e ilhas do Caribe.",
   "clima": "Muito quente, de 25 a 31 °C. Outubro é o auge das chuvas.",
   "hotel": {
-   "nome": "OZ Hotel Luxury",
-   "nota": "9,3",
-   "preco": 471,
-   "fonte": "Decolar, preço para 1 pessoa",
-   "url": "https://www.decolar.com/hoteis/pais/colombia"
+   "nome": "Hotel Mar del Plata",
+   "nota": "8,6",
+   "avaliacoes": 729,
+   "total": 1511,
+   "quarto": "Quarto de casal",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/co/mar-del-plata.pt-br.html"
   },
   "diaria": [
-   276,
+   251.83,
    471
   ],
   "comida": [
@@ -920,7 +950,7 @@
   "regiao": "Colômbia",
   "pais": "Colômbia",
   "aeroportos": [
-   "GRU-MDE"
+   "SAO-MDE"
   ],
   "foto": {
    "arquivo": "El Peñol de Guatapé (The Rock of Guatape) 2017-04-10.jpg",
@@ -930,14 +960,17 @@
   "frase": "Cidade da eterna primavera, com o visual de Guatapé.",
   "clima": "De 17 a 27 °C, com chuva frequente em outubro.",
   "hotel": {
-   "nome": "Sites Hotel",
-   "nota": "9,2",
-   "preco": 708,
-   "fonte": "Decolar, preço para 1 pessoa",
-   "url": "https://www.decolar.com/hoteis/pais/colombia"
+   "nome": "Hotel El Deportista",
+   "nota": "8,5",
+   "avaliacoes": 73,
+   "total": 1016,
+   "quarto": "Quarto de casal",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/co/el-deportista.pt-br.html"
   },
   "diaria": [
-   280,
+   169.33,
    480
   ],
   "comida": [
@@ -976,7 +1009,7 @@
   "regiao": "Paraguai",
   "pais": "Paraguai",
   "aeroportos": [
-   "GRU-ASU"
+   "SAO-ASU"
   ],
   "foto": {
    "arquivo": "Palacio de los López Asunción 2.jpg",
@@ -986,15 +1019,18 @@
   "frase": "Destino barato e perto, com centro histórico e bons restaurantes.",
   "clima": "Quente, de 19 a 30 °C, com pancadas de chuva.",
   "hotel": {
-   "nome": "Ibis Asunción",
-   "nota": "9,1",
-   "preco": 364,
-   "fonte": "momondo",
-   "url": "https://www.momondo.com.br/hoteis/assuncao/ibis-Asuncion.mhd352014.ksp"
+   "nome": "Residencia Leones de Castilla",
+   "nota": "8,8",
+   "avaliacoes": 257,
+   "total": 1497,
+   "quarto": "Quarto de casal",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/py/residencia-leones-de-castilla.pt-br.html"
   },
   "diaria": [
-   205,
-   364
+   249.5,
+   374
   ],
   "comida": [
    190,
@@ -1032,7 +1068,7 @@
   "regiao": "Uruguai",
   "pais": "Uruguai",
   "aeroportos": [
-   "GRU-MVD"
+   "SAO-MVD"
   ],
   "foto": {
    "arquivo": "PALACIO LEGISLATIVO 01.JPG",
@@ -1042,14 +1078,17 @@
   "frase": "Ritmo tranquilo, vinho tannat e as ruas de pedra de Colônia.",
   "clima": "Primavera fresca, de 11 a 20 °C.",
   "hotel": {
-   "nome": "27 Suites Hotel",
-   "nota": "8,5",
-   "preco": 499,
-   "fonte": "Quero Viajar Mais",
-   "url": "https://www.queroviajarmais.com/hoteis-3-estrelas-em-montevideu/"
+   "nome": "Hotel Palacio",
+   "nota": "8,8",
+   "avaliacoes": 2099,
+   "total": 1701,
+   "quarto": "Quarto de casal",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/uy/palacio.pt-br.html"
   },
   "diaria": [
-   311,
+   283.5,
    482
   ],
   "comida": [
@@ -1088,7 +1127,7 @@
   "regiao": "México",
   "pais": "México",
   "aeroportos": [
-   "GRU-CUN"
+   "SAO-CUN"
   ],
   "foto": {
    "arquivo": "Cancun Strand Luftbild (22143397586).jpg",
@@ -1098,14 +1137,17 @@
   "frase": "Caribe azul-turquesa, ruínas maias e cenotes.",
   "clima": "Quente, de 24 a 30 °C, com chuva e ainda na temporada de furacões.",
   "hotel": {
-   "nome": "Emporio Cancún",
-   "nota": "8,1",
-   "preco": 664,
-   "fonte": "Decolar",
-   "url": "https://www.decolar.com/hoteis/hl/1569/i1/hoteis-em-cancun"
+   "nome": "The Boat House Suites",
+   "nota": "8,7",
+   "avaliacoes": 239,
+   "total": 1382,
+   "quarto": "Quarto de casal",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/mx/the-boat-house-suites.pt-br.html"
   },
   "diaria": [
-   450,
+   230.33,
    664
   ],
   "comida": [

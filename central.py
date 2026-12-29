@@ -14,6 +14,7 @@ import getpass
 import html
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -23,7 +24,7 @@ import urllib.request
 import webbrowser
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote, urlencode, urlsplit
 
 PASTA = Path(__file__).resolve().parent
 SITE = PASTA / "site"
@@ -33,6 +34,9 @@ PRECOS = PASTA / "precos.json"
 HISTORICO = PASTA / "historico.json"
 ESTADO = PASTA / "estado.json"
 REGISTRO = PASTA / "registro.txt"
+HOTEIS = PASTA / "hoteis.json"
+VISTOS_GOOGLE = PASTA / "google_vistos.json"
+USO_GOOGLE = PASTA / "google_uso.json"
 API = "https://ignav.com/api/fares/"
 FOTOS = "https://commons.wikimedia.org/wiki/Special:FilePath/"
 AGENTE = "central-lua-de-mel/1.0 (projeto pessoal)"
@@ -257,8 +261,11 @@ def pesquisar(rotas, precos, config, automatico):
                             "link": antigo.get("link")}
             anotar_historico(rota, valor(melhor), agora())
             salvar(PRECOS, precos)
-            mesmo_voo = antigo.get("link") and antigo.get("trajeto") == trajeto(melhor)
-            if melhor.get("ignav_id") and not mesmo_voo:
+            if antigo.get("trajeto") != trajeto(melhor):
+                precos[rota].pop("link", None)
+            elif antigo.get("links"):
+                precos[rota]["links"] = antigo["links"]
+            if melhor.get("ignav_id") and not compras(precos[rota], config):
                 novos.append((valor(melhor), rota, melhor["ignav_id"]))
         elif resposta is not None:
             registrar(f"{rota}: nenhuma tarifa confirmada")
@@ -284,6 +291,94 @@ def pesquisar(rotas, precos, config, automatico):
 def idade(precos, rota):
     quando = (precos.get(rota) or {}).get("quando")
     return agora() - datetime.fromisoformat(quando) if quando else timedelta(days=9999)
+
+
+# ---------- Google Hoteis e Google Voos (segunda fonte, pela SerpApi) ----------
+
+def google(motor, dados):
+    chave = os.environ.get("SERPAPI_KEY", "").strip()
+    mes, uso = f"{agora():%Y-%m}", ler(USO_GOOGLE, {})
+    if uso.get(mes, 0) >= 240:  # o plano gratuito da 250 por mes
+        raise Parar("Limite mensal gratuito da segunda fonte atingido.")
+    salvar(USO_GOOGLE, {mes: uso.get(mes, 0) + 1})
+    campos = {"engine": motor, "hl": "pt-br", "gl": "br", "currency": "BRL", "adults": 2, "api_key": chave, **dados}
+    try:
+        with ABRIR(urllib.request.Request("https://serpapi.com/search.json?" + urlencode(campos),
+                                          headers={"User-Agent": AGENTE}), timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as erro:
+        if erro.code in (401, 403, 429):
+            raise Parar(f"A segunda fonte recusou a consulta (erro {erro.code}).")
+    except (OSError, ValueError):
+        pass
+    registrar(f"{motor}: sem resposta")
+    return {}
+
+
+def escolher_hotel(resposta, noites):
+    """O mais barato entre os bem avaliados: nota 4 de 5 ou mais e pelo menos 100 avaliacoes."""
+    bons = []
+    for h in resposta.get("properties") or []:
+        total = (h.get("total_rate") or {}).get("extracted_lowest")
+        if (h.get("type") == "hotel" and isinstance(total, (int, float)) and total >= 60 * noites
+                and (h.get("overall_rating") or 0) >= 4 and (h.get("reviews") or 0) >= 100
+                and not re.search("hostel|albergue|motel", str(h.get("name")), re.I)):
+            sites = [str(k.get("source")) for k in h.get("prices") or [] if k.get("source")]
+            bons.append((total, str(h["name"]), h["overall_rating"], h["reviews"], sites[:4]))
+    return min(bons) if bons else None
+
+
+def pesquisar_no_google(destinos, precos, config, automatico):
+    """Compara dezenas de sites de hospedagem e de passagem. So roda com a chave gratuita SERPAPI_KEY."""
+    if not os.environ.get("SERPAPI_KEY", "").strip() or (automatico and not dentro_da_janela(config, agora())):
+        return
+    marca, hoteis = ler(VISTOS_GOOGLE, {}), ler(HOTEIS, {})
+    noites = (datetime.fromisoformat(config["volta"]) - datetime.fromisoformat(config["ida"])).days
+    quantos = 2 if automatico else 20
+    velhos = lambda chaves: [k for k in sorted(chaves, key=lambda k: marca.get(k, "")) if marca.get(k, "") < f"{agora():%Y-%m-%d}"][:quantos]
+    for chave in velhos(["hotel " + d["slug"] for d in destinos]):
+        d = next(x for x in destinos if "hotel " + x["slug"] == chave)
+        achado = escolher_hotel(google("google_hotels", {
+            "q": f"hotéis em {d['nome'].split(' e ')[0]}, {d['pais']}", "check_in_date": config["ida"],
+            "check_out_date": config["volta"], "sort_by": 3, "rating": 8}), noites)
+        marca[chave] = f"{agora():%Y-%m-%d}"
+        if achado:
+            total, nome, nota, avaliacoes, sites = achado
+            hoteis[d["slug"]] = {"nome": nome, "nota": f"{nota:.1f} de 5".replace(".", ","), "avaliacoes": avaliacoes, "total": total,
+                                 "quarto": "", "fonte": "Google Hotéis" + (f" ({', '.join(sites)})" if sites else ""),
+                                 "visto": f"{agora():%d/%m/%Y}", "dia": f"{agora():%Y-%m-%d}"}
+        salvar(HOTEIS, hoteis)
+        salvar(VISTOS_GOOGLE, marca)
+    rotas = list(dict.fromkeys(r for d in destinos for r in d["aeroportos"] if r in precos))
+    for chave in velhos(["voo " + r for r in rotas]):
+        origem, destino = chave[4:].split("-")
+        r = google("google_flights", {"departure_id": "GRU,CGH,VCP" if origem == "SAO" else origem,
+                                      "arrival_id": {"BUE": "AEP,EZE"}.get(destino, destino), "outbound_date": config["ida"],
+                                      "return_date": config["volta"], "type": 1, "sort_by": 2})
+        valores = [k["price"] for k in (r.get("best_flights") or []) + (r.get("other_flights") or [])
+                   if isinstance(k.get("price"), (int, float)) and k["price"] > 0]
+        marca[chave] = f"{agora():%Y-%m-%d}"
+        if valores:
+            endereco = str((r.get("search_metadata") or {}).get("google_flights_url") or "")
+            precos[chave[4:]]["outros"] = [{"site": "Google Voos", "preco": min(valores), "quando": agora().isoformat(),
+                                           "url": endereco if endereco.startswith("https://www.google.com/travel/flights") else ""}]
+        salvar(PRECOS, precos)
+        salvar(VISTOS_GOOGLE, marca)
+
+
+def com_hotel_atual(destinos, config):
+    """Usa o hotel da segunda fonte quando e recente e mais barato, ou quando o conferido ja passou de 15 dias."""
+    hoteis, saida = ler(HOTEIS, {}), []
+    noites = (datetime.fromisoformat(config["volta"]) - datetime.fromisoformat(config["ida"])).days
+    for d in destinos:
+        novo, base = hoteis.get(d["slug"]), d["hotel"]
+        if novo and agora().date() - datetime.fromisoformat(novo["dia"]).date() <= timedelta(days=15):
+            visto = datetime.strptime(base["visto"], "%d/%m/%Y").date()
+            if novo["total"] < base["total"] or agora().date() - visto > timedelta(days=15):
+                diaria = novo["total"] / noites
+                d = {**d, "hotel": novo, "diaria": [round(diaria, 2), max(d["diaria"][1], round(diaria * 1.5))]}
+        saida.append(d)
+    return saida
 
 
 # ---------- site ----------
@@ -314,17 +409,17 @@ def baixar_fotos(destinos):
 
 
 def montar_site(destinos, precos, config):
+    destinos = com_hotel_atual(destinos, config)
     publico = {k: config[k] for k in ("ida", "volta", "orcamento", "cidade_origem", "ida_ao_aeroporto")}
     endereco = os.environ.get("SITE_URL", "").strip() or config.get("endereco_do_site", "")
     publico["endereco"] = endereco.rstrip("/") if endereco.startswith("https://") else ""
     historico = ler(HISTORICO, {})
     limpos = {}
     for rota, p in precos.items():
-        link = p.get("link")
-        ok = link if link and site_oficial(link.get("url")) else None
+        lista = compras(p, config)
         limpos[rota] = {"preco": p["preco"], "quando": p["quando"], "companhias": p.get("companhias", []),
-                        "link": ok if ok and not so_ida(ok["url"]) else None,
-                        "dois": [k["site"] for k in dois_trechos(p) or []], "trajeto": p.get("trajeto") or {}, "antes": [x[1] for x in historico.get(rota, [])][-6:-1]}
+                        "compra": [k[1] for k in lista], "trajeto": p.get("trajeto") or {},
+                        "outros": p.get("outros", []), "antes": [x[1] for x in historico.get(rota, [])][-6:-1]}
     dados = {"config": publico, "destinos": destinos, "precos": limpos, "atualizado": agora().isoformat()}
     texto = json.dumps(dados, ensure_ascii=False).replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
     (SITE / "dados.js").write_text("window.DADOS = " + texto + ";\n", encoding="utf-8")
@@ -359,35 +454,58 @@ def so_ida(url):
     return "%22OW%22" in url
 
 
-def falta_trecho(p):
-    """O link guardado compra apenas a ida, e a volta ficou sem link."""
-    return bool(p.get("link")) and so_ida(p["link"]["url"]) and "links" not in p
-
-
-def dois_trechos(p):
-    """Ida por uma companhia e volta por outra: devolve os dois links, ou None."""
-    achados = {k["site"]: k for k in p.get("links") or [] if site_oficial(k.get("url"))}
-    lados = [COMPANHIAS.get((((p.get("trajeto") or {}).get(n) or {}).get("voos") or [""])[0][:2]) for n in ("ida", "volta")]
-    if lados[0] != lados[1] and all(k in achados for k in lados):
-        return [achados[k] for k in lados]
+def site_da_companhia(nome, de, para, dia, volta=None):
+    """Busca pronta no site da companhia, com rota, datas e 2 adultos. So para os formatos ja testados."""
+    if nome == "LATAM":
+        return ("https://www.latamairlines.com/br/pt/oferta-voos?origin=" + de + "&destination=" + para
+                + f"&outbound={dia}T12%3A00%3A00.000Z" + (f"&inbound={volta}T12%3A00%3A00.000Z" if volta else "")
+                + f"&adt=2&chd=0&inf=0&trip={'RT' if volta else 'OW'}&cabin=Economy&redemption=false&sort=PRICE%2Casc")
+    if nome == "GOL":
+        br = lambda x: "-".join(reversed(x.split("-")))
+        return (f"https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo={'DF' if volta else 'OW'}&de={de}&para={para}"
+                f"&ida={br(dia)}&ADT=2&CHD=0&INF=0" + (f"&volta={br(volta)}" if volta else ""))
     return None
 
 
-def link_da_passagem(d, precos, config):
-    """Site oficial da companhia. Sem ele, a mesma rota e datas no Google Flights."""
+def compras(p, config):
+    """Onde comprar: [(trecho, site, url)]. Um item para ida e volta juntas, dois quando sao compras separadas."""
+    p = p or {}
+    lados = [(p.get("trajeto") or {}).get(n) or {} for n in ("ida", "volta")]
+    achados = {k["site"]: k["url"] for k in (p.get("links") or [p.get("link") or {}]) if site_oficial(k.get("url"))}
+    if not all(k.get("voos") for k in lados):
+        return [("ida e volta", s, u) for s, u in list(achados.items())[:1] if not so_ida(u)]
+    ida, volta = lados
+    nomes = [COMPANHIAS.get(k["voos"][0][:2]) for k in lados]
+    if nomes[0] == nomes[1] and ida["de"] == volta["para"] and ida["para"] == volta["de"]:
+        url = achados.get(nomes[0]) or site_da_companhia(nomes[0], ida["de"], ida["para"], config["ida"], config["volta"])
+        if url and not so_ida(url):
+            return [("ida e volta", nomes[0], url)]
+    inteiros = [(s, u) for s, u in achados.items() if not so_ida(u)]
+    if inteiros and nomes[0] != nomes[1] and len(achados) == 1:
+        return [("ida e volta", *inteiros[0])]
+    saida = []
+    for lado, nome, k, dia in zip(("ida", "volta"), nomes, lados, (config["ida"], config["volta"])):
+        url = site_da_companhia(nome, k["de"], k["para"], dia) or achados.get(nome)
+        if url:
+            saida.append((lado, nome, url))
+    if len(saida) == 2:
+        return saida
+    return [("ida e volta", *inteiros[0])] if inteiros else []
+
+
+def rota_mais_barata(d, precos):
     com_preco = [r for r in d["aeroportos"] if r in precos]
-    rota = min(com_preco, key=lambda r: precos[r]["preco"]) if com_preco else d["aeroportos"][0]
-    link = (precos.get(rota) or {}).get("link")
-    if link and not so_ida(link["url"]):
-        return link["url"], link["site"]
-    a, b = rota.split("-")
-    busca = f"Flights from {a} to {b} on {config['ida']} through {config['volta']} for 2 adults"
-    return "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=" + quote(busca), "Google Flights"
+    return min(com_preco, key=lambda r: precos[r]["preco"]) if com_preco else None
+
+
+def comparador(d, config, precos):
+    a, b = (rota_mais_barata(d, precos) or d["aeroportos"][0]).split("-")
+    return f"https://www.kayak.com.br/flights/{a}-{b}/{config['ida']}/{config['volta']}/2adults?sort=price_a"
 
 
 def link_do_hotel(d, config):
     datas = f"checkin={config['ida']}&checkout={config['volta']}&group_adults=2&no_rooms=1&group_children=0&selected_currency=BRL"
-    if d["hotel"].get("total"):
+    if d["hotel"].get("url"):
         return d["hotel"]["url"] + "?" + datas
     return ("https://www.booking.com/searchresults.pt-br.html?ss="
             + quote(f"{d['hotel']['nome']}, {d['nome'].split(' e ')[0]}, {d['pais']}") + "&" + datas)
@@ -396,31 +514,31 @@ def link_do_hotel(d, config):
 def links_curtos(destinos, precos, config):
     """Enderecos curtos para a mensagem: voo/gramado.html e hotel/gramado.html."""
     e = lambda x: html.escape(str(x), quote=True)
-    for pasta, montar in (("voo", lambda d: link_da_passagem(d, precos, config)),
-                          ("hotel", lambda d: (link_do_hotel(d, config), "Booking.com"))):
-        (SITE / pasta).mkdir(exist_ok=True)
-        for d in destinos:
-            com_preco = [r for r in d["aeroportos"] if r in precos]
-            dois = dois_trechos(precos[min(com_preco, key=lambda r: precos[r]["preco"])]) if pasta == "voo" and com_preco else None
-            if dois:
-                botoes = "".join(f'<p><a class="botao" href="{e(k["url"])}">{n}. Comprar a {lado} na {e(k["site"])}</a></p>'
-                                 for n, (lado, k) in enumerate(zip(("ida", "volta"), dois), 1))
-                (SITE / pasta / (d["slug"] + ".html")).write_text(
-                    '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
-                    '<meta name="viewport" content="width=device-width,initial-scale=1">'
-                    f'<title>Passagem de ida e volta para {e(d["nome"])}</title><link rel="stylesheet" href="../estilo.css"></head>'
-                    f'<body><main class="miolo envio"><h1>Passagem para {e(d["nome"])}</h1><p>O menor preço usa duas companhias. '
-                    f'São duas compras: a ida e a volta.</p>{botoes}<p><a href="../ofertas/{e(d["slug"])}.html">Voltar para a viagem</a></p>'
-                    '</main></body></html>', encoding="utf-8")
-                continue
-            url, site = montar(d)
-            titulo = f"Passagem de ida e volta para {d['nome']}" if pasta == "voo" else f"{d['hotel']['nome']}, {d['nome']}"
-            (SITE / pasta / (d["slug"] + ".html")).write_text(
-                '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
-                '<meta name="viewport" content="width=device-width,initial-scale=1">'
-                f'<title>{e(titulo)}</title><meta http-equiv="refresh" content="0;url={e(url)}">'
-                f'<link rel="stylesheet" href="../estilo.css"></head><body><p class="espera">Abrindo {e(site)}… '
-                f'<a href="{e(url)}">Toque aqui se não abrir</a></p></body></html>', encoding="utf-8")
+    topo = ('<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+            '<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../estilo.css">')
+    for nome in ("voo", "hotel"):
+        (SITE / nome).mkdir(exist_ok=True)
+
+    def direto(pasta, d, titulo, url, site):
+        (SITE / pasta / (d["slug"] + ".html")).write_text(
+            topo + f'<title>{e(titulo)}</title><meta http-equiv="refresh" content="0;url={e(url)}"></head><body>'
+            f'<p class="espera">Abrindo {e(site)}… <a href="{e(url)}">Toque aqui se não abrir</a></p></body></html>', encoding="utf-8")
+
+    for d in destinos:
+        direto("hotel", d, f"{d['hotel']['nome']}, {d['nome']}", link_do_hotel(d, config), "Booking.com")
+        titulo = f"Passagem de ida e volta para {d['nome']}"
+        rota = rota_mais_barata(d, precos)
+        lista = compras(precos.get(rota), config) if rota else []
+        if len(lista) != 2:
+            _, site, url = lista[0] if lista else ("", "Kayak", comparador(d, config, precos))
+            direto("voo", d, titulo, url, site)
+            continue
+        botoes = "".join(f'<p><a class="botao" href="{e(url)}">{n}. Comprar a {lado} na {e(site)}</a></p>'
+                         for n, (lado, site, url) in enumerate(lista, 1))
+        (SITE / "voo" / (d["slug"] + ".html")).write_text(
+            topo + f'<title>{e(titulo)}</title></head><body><main class="miolo envio"><h1>Passagem para {e(d["nome"])}</h1>'
+            f'<p>O menor preço vem de duas compras separadas: a ida e a volta. Compre as duas para garantir a viagem.</p>{botoes}'
+            f'<p><a href="../ofertas/{e(d["slug"])}.html">Voltar para a viagem</a></p></main></body></html>', encoding="utf-8")
 
 
 def preparar_github():
@@ -493,7 +611,7 @@ def executar(automatico, so_site=False, abrir=True):
         rotas = [] if not janela else sorted((r for r in todas if idade(precos, r) > timedelta(hours=20)),
                        key=lambda r: idade(precos, r), reverse=True)[:config["buscas_por_janela"]]
     else:
-        rotas = [r for r in todas if idade(precos, r) > timedelta(days=7) or "trajeto" not in (precos.get(r) or {}) or falta_trecho(precos[r])]
+        rotas = [r for r in todas if idade(precos, r) > timedelta(days=7) or "trajeto" not in (precos.get(r) or {}) or precos[r].get("semente")]
     aviso = None
     if rotas:
         try:
@@ -502,6 +620,14 @@ def executar(automatico, so_site=False, abrir=True):
             aviso = str(motivo)
             registrar(aviso)
             print("\n" + aviso)
+    if not so_site:
+        try:
+            pesquisar_no_google(destinos, precos, config, automatico)
+        except Parar as motivo:
+            registrar(str(motivo))
+            print(motivo)
+    for rota in [r for r in precos if r not in todas]:
+        del precos[rota]
     salvar(PRECOS, precos)
     baixar_fotos(destinos)
     montar_site(destinos, precos, config)
