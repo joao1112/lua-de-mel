@@ -315,7 +315,8 @@ def google(motor, dados):
     return {}
 
 
-RUINS = re.compile(r"host[ae]l|albergue|motel|co-?living|backpack|mochil|camping|caf[eé]|dorm", re.I)
+RUINS = re.compile(r"host[ae]l|albergue|motel|co-?living|backpack|mochil|camping|caf[eé]|dorm|college|luggage", re.I)
+TIPOS = re.compile(r"\bhotel\b|pousada|posada|resort", re.I)
 
 
 def escolher_hotel(resposta, noites):
@@ -325,14 +326,14 @@ def escolher_hotel(resposta, noites):
         total = (h.get("total_rate") or {}).get("extracted_lowest")
         if (h.get("type") == "hotel" and isinstance(total, (int, float)) and total >= 100 * noites
                 and (h.get("overall_rating") or 0) >= 4.5 and (h.get("reviews") or 0) >= 100
-                and not RUINS.search(str(h.get("name")))):
+                and TIPOS.search(str(h.get("name"))) and not RUINS.search(str(h.get("name")))):
             sites = [str(k.get("source")) for k in h.get("prices") or [] if k.get("source")]
             bons.append((total, str(h["name"]), h["overall_rating"], h["reviews"], sites[:4]))
     return min(bons) if bons else None
 
 
 def nota_boa(h):
-    return bool(h) and float(h["nota"].split(" ")[0].replace(",", ".")) >= 4.5 and h["total"] >= 600 and not RUINS.search(h["nome"])
+    return bool(h) and float(h["nota"].split(" ")[0].replace(",", ".")) >= 4.5 and h["total"] >= 600 and bool(TIPOS.search(h["nome"])) and not RUINS.search(h["nome"])
 
 
 def pesquisar_no_google(destinos, precos, config, automatico):
