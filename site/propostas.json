@@ -1,0 +1,162 @@
+{
+ "atualizado": "2026-12-29T15:51:03.608421-03:00",
+ "agenda": [
+  {
+   "dia": "29/12/2026",
+   "hora": "17:30",
+   "slug": "joao-pessoa"
+  },
+  {
+   "dia": "30/12/2026",
+   "hora": "11:30",
+   "slug": "pipa"
+  },
+  {
+   "dia": "30/12/2026",
+   "hora": "17:30",
+   "slug": "gramado"
+  },
+  {
+   "dia": "31/12/2026",
+   "hora": "11:30",
+   "slug": "assuncao"
+  },
+  {
+   "dia": "31/12/2026",
+   "hora": "17:30",
+   "slug": "sao-miguel-dos-milagres"
+  },
+  {
+   "dia": "01/01/2027",
+   "hora": "11:30",
+   "slug": "montevideu"
+  },
+  {
+   "dia": "01/01/2027",
+   "hora": "17:30",
+   "slug": "buenos-aires"
+  }
+ ],
+ "propostas": {
+  "maceio": {
+   "nome": "Maceió",
+   "total": 5652,
+   "foto": "site/fotos/maceio.jpg",
+   "texto": "🇧🇷 *Maceió*\n_Orla urbana de mar claro, com praias de cartão-postal a uma hora de carro._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: VCP 11:15 → MCZ 15:45, 1 parada\nVolta 30/10: MCZ 10:25 → CGH 13:30, direto\nR$ 2.773 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/maceio.html\n\n🏨 *Pousada Pérola dos Corais* (nota 8,3, 680 avaliações)\nR$ 719 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/maceio.html\n\n🌴 *O que fazer lá*\n• Piscinas naturais de Pajuçara de jangada\n• Praia do Gunga vista do mirante\n• Pôr do sol na Lagoa Mundaú\n\n🍽️ Comida: R$ 1.190\n🎟️ Passeios: R$ 250\n🚗 Transporte e outros: R$ 720\n\n💰 *Total do casal: R$ 5.652*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/maceio.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: André Lage Freitas, Wilfredor e Aristeas, CC BY-SA 4.0._"
+  },
+  "sao-miguel-dos-milagres": {
+   "nome": "São Miguel dos Milagres",
+   "total": 7371,
+   "foto": "site/fotos/sao-miguel-dos-milagres.jpg",
+   "texto": "🇧🇷 *São Miguel dos Milagres*\n_Rota Ecológica: praias quase vazias, coqueiros e pousadas pequenas para casal._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: VCP 11:15 → MCZ 15:45, 1 parada\nVolta 30/10: MCZ 10:25 → CGH 13:30, direto\nR$ 2.773 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/sao-miguel-dos-milagres.html\n\n🏨 *Pousada Maresia* (nota 9,1, 655 avaliações)\nR$ 2.088 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/sao-miguel-dos-milagres.html\n\n🌴 *O que fazer lá*\n• Praia do Toque e Porto da Rua\n• Piscinas naturais de jangada\n• Santuário do peixe-boi em Porto de Pedras\n\n🍽️ Comida: R$ 1.260\n🎟️ Passeios: R$ 200\n🚗 Transporte e outros: R$ 1.050\n\n💰 *Total do casal: R$ 7.371*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/sao-miguel-dos-milagres.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Sitenl, CC BY-SA 4.0._"
+  },
+  "maragogi": {
+   "nome": "Maragogi",
+   "total": 5807,
+   "foto": "site/fotos/maragogi.jpg",
+   "texto": "🇧🇷 *Maragogi*\n_Mar verde-claro e as famosas galés, piscinas naturais no meio do mar._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: CGH 06:00 → REC 16:00, 1 parada\nVolta 30/10: REC 12:10 → CGH 19:00, 1 parada\nR$ 2.227 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/maragogi.html\n\n🏨 *Pousada La Belle* (nota 9,4, 432 avaliações)\nR$ 1.140 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/maragogi.html\n\n🌴 *O que fazer lá*\n• Galés de Maragogi\n• Caminho de Moisés, na Praia de Barra Grande\n• Praia de Antunes\n\n🍽️ Comida: R$ 1.190\n🎟️ Passeios: R$ 250\n🚗 Transporte e outros: R$ 1.000\n\n💰 *Total do casal: R$ 5.807*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/maragogi.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Daniel Alves, domínio público._"
+  },
+  "porto-de-galinhas": {
+   "nome": "Porto de Galinhas",
+   "total": 5857,
+   "foto": "site/fotos/porto-de-galinhas.jpg",
+   "texto": "🇧🇷 *Porto de Galinhas*\n_Piscinas naturais a poucos metros da areia e uma vila gostosa para andar à noite._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: CGH 06:00 → REC 16:00, 1 parada\nVolta 30/10: REC 12:10 → CGH 19:00, 1 parada\nR$ 2.227 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/porto-de-galinhas.html\n\n🏨 *Pousada Santo Aleixo* (nota 9,0, 571 avaliações)\nR$ 1.200 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/porto-de-galinhas.html\n\n🌴 *O que fazer lá*\n• Jangada nas piscinas naturais\n• Praia dos Carneiros\n• Pontal de Maracaípe ao entardecer\n\n🍽️ Comida: R$ 1.330\n🎟️ Passeios: R$ 250\n🚗 Transporte e outros: R$ 850\n\n💰 *Total do casal: R$ 5.857*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/porto-de-galinhas.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Jobosco, CC BY-SA 4.0._"
+  },
+  "joao-pessoa": {
+   "nome": "João Pessoa",
+   "total": 5337,
+   "foto": "site/fotos/joao-pessoa.jpg",
+   "texto": "🇧🇷 *João Pessoa*\n_Capital tranquila e mais barata, com praias bonitas no litoral sul._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 08:45 → JPA 11:55, direto\nVolta 30/10: JPA 17:55 → GRU 21:30, direto\nR$ 2.065 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/joao-pessoa.html\n\n🏨 *Paradise Beach Flat* (nota 8,8, 45 avaliações)\nR$ 1.242 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/joao-pessoa.html\n\n🌴 *O que fazer lá*\n• Pôr do sol ao som do Bolero na Praia do Jacaré\n• Piscinas naturais do Seixas\n• Praias de Coqueirinho e Tabatinga\n\n🍽️ Comida: R$ 1.120\n🎟️ Passeios: R$ 200\n🚗 Transporte e outros: R$ 710\n\n💰 *Total do casal: R$ 5.337*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/joao-pessoa.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Matheus Jampa da Silva, CC BY-SA 4.0._"
+  },
+  "pipa": {
+   "nome": "Praia da Pipa",
+   "total": 6235,
+   "foto": "site/fotos/pipa.jpg",
+   "texto": "🇧🇷 *Praia da Pipa*\n_Falésias, golfinhos e uma vila charmosa cheia de restaurantes._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: CGH 06:50 → NAT 16:05, 1 parada\nVolta 30/10: NAT 12:05 → CGH 19:00, 1 parada\nR$ 2.213 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/pipa.html\n\n🏨 *Chalé Centro, Praia Pipa* (nota 9,3, 258 avaliações)\nR$ 1.622 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/pipa.html\n\n🌴 *O que fazer lá*\n• Baía dos Golfinhos\n• Chapadão e Praia do Amor\n• Pôr do sol em Tibau do Sul\n\n🍽️ Comida: R$ 1.330\n🎟️ Passeios: R$ 200\n🚗 Transporte e outros: R$ 870\n\n💰 *Total do casal: R$ 6.235*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/pipa.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Bjørn Christian Tørrissen, CC BY-SA 4.0._"
+  },
+  "porto-seguro-trancoso": {
+   "nome": "Porto Seguro e Trancoso",
+   "total": 5019,
+   "foto": "site/fotos/porto-seguro-trancoso.jpg",
+   "texto": "🇧🇷 *Porto Seguro e Trancoso*\n_Quadrado de Trancoso à luz de velas, falésias e praias largas._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: CGH 15:55 → BPS 17:50, direto\nVolta 30/10: BPS 11:45 → CGH 13:55, direto\nR$ 1.362 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/porto-seguro-trancoso.html\n\n🏨 *Terra do Sol Pousada - Passarela* (nota 9,6, 68 avaliações)\nR$ 1.447 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/porto-seguro-trancoso.html\n\n🌴 *O que fazer lá*\n• Quadrado de Trancoso à noite\n• Praia do Espelho\n• Rua do Mucugê, em Arraial d'Ajuda\n\n🍽️ Comida: R$ 1.260\n🎟️ Passeios: R$ 200\n🚗 Transporte e outros: R$ 750\n\n💰 *Total do casal: R$ 5.019*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/porto-seguro-trancoso.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: MTur Destinos, domínio público._"
+  },
+  "gramado": {
+   "nome": "Gramado e Canela",
+   "total": 6111,
+   "foto": "site/fotos/gramado.jpg",
+   "texto": "🇧🇷 *Gramado e Canela*\n_Serra romântica, fondue e jardins floridos na primavera._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: CGH 08:05 → POA 09:45, direto\nVolta 30/10: POA 10:20 → CGH 16:35, 1 parada\nR$ 1.422 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/gramado.html\n\n🏨 *Pousada Das Papoulas* (nota 9,5, 1.200 avaliações)\nR$ 1.799 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/gramado.html\n\n🌴 *O que fazer lá*\n• Lago Negro\n• Cascata do Caracol, em Canela\n• Rua Coberta e Natal Luz\n\n🍽️ Comida: R$ 1.540\n🎟️ Passeios: R$ 450\n🚗 Transporte e outros: R$ 900\n\n💰 *Total do casal: R$ 6.111*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/gramado.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Tiago Fioreze, CC BY-SA 3.0._"
+  },
+  "buenos-aires": {
+   "nome": "Buenos Aires",
+   "total": 9093,
+   "foto": "site/fotos/buenos-aires.jpg",
+   "texto": "🇦🇷 *Buenos Aires*\n_Tango, cafés antigos e bairros feitos para caminhar._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 10:40 → AEP 13:40, direto\nVolta 30/10: AEP 17:55 → GRU 20:40, direto\nR$ 4.439 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/buenos-aires.html\n\n🏨 *Grand King Hotel* (nota 8,2, 7.135 avaliações)\nR$ 1.654 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/buenos-aires.html\n\n🌴 *O que fazer lá*\n• Caminito e San Telmo\n• Recoleta e El Ateneo\n• Show de tango\n\n🍽️ Comida: R$ 1.820\n🎟️ Passeios: R$ 250\n🚗 Transporte e outros: R$ 930\n\n💰 *Total do casal: R$ 9.093*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/buenos-aires.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Gonzabar77, CC BY 4.0._"
+  },
+  "mendoza": {
+   "nome": "Mendoza",
+   "total": 9901,
+   "foto": "site/fotos/mendoza.jpg",
+   "texto": "🇦🇷 *Mendoza*\n_Vinícolas aos pés dos Andes, para quem ama vinho e paisagem._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 09:05 → MDZ 13:05, direto\nVolta 30/10: MDZ 16:55 → GRU 22:25, 1 parada\nR$ 5.188 o casal, Aerolíneas Argentinas e GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/mendoza.html\n\n🏨 *San Lorenzo Apart* (nota 8,1, 83 avaliações)\nR$ 1.633 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/mendoza.html\n\n🌴 *O que fazer lá*\n• Vinícolas de Luján de Cuyo\n• Estrada dos Andes até o Aconcágua\n• Termas de Cacheuta\n\n🍽️ Comida: R$ 1.750\n🎟️ Passeios: R$ 400\n🚗 Transporte e outros: R$ 930\n\n💰 *Total do casal: R$ 9.901*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/mendoza.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Bjørn Christian Tørrissen, CC BY-SA 4.0._"
+  },
+  "puerto-iguazu": {
+   "nome": "Puerto Iguazú e Cataratas",
+   "total": 6158,
+   "foto": "site/fotos/puerto-iguazu.jpg",
+   "texto": "🇦🇷 *Puerto Iguazú e Cataratas*\n_Uma das maiores quedas d'água do mundo, vista dos dois lados, com voo doméstico._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: CGH 11:55 → IGU 13:40, direto\nVolta 30/10: IGU 10:15 → CGH 11:50, direto\nR$ 1.635 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/puerto-iguazu.html\n\n🏨 *La Posada de Dante* (nota 8,7, 198 avaliações)\nR$ 1.503 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/puerto-iguazu.html\n\n🌴 *O que fazer lá*\n• Garganta do Diabo\n• Lado brasileiro das Cataratas\n• Marco das Três Fronteiras\n\n🍽️ Comida: R$ 1.540\n🎟️ Passeios: R$ 500\n🚗 Transporte e outros: R$ 980\n\n💰 *Total do casal: R$ 6.158*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/puerto-iguazu.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Felipevannoni, CC BY-SA 4.0._"
+  },
+  "santiago": {
+   "nome": "Santiago",
+   "total": 9140,
+   "foto": "site/fotos/santiago.jpg",
+   "texto": "🇨🇱 *Santiago*\n_Cidade moderna com os Andes ao fundo, vinícolas e o Pacífico por perto._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 13:00 → SCL 21:36, 1 parada\nVolta 30/10: SCL 17:00 → GRU 20:55, direto\nR$ 4.439 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/santiago.html\n\n🏨 *Hotel Angamos* (nota 8,4, 565 avaliações)\nR$ 1.361 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/santiago.html\n\n🌴 *O que fazer lá*\n• Sky Costanera ao entardecer\n• Valparaíso e Viña del Mar\n• Cajón del Maipo\n\n🍽️ Comida: R$ 1.960\n🎟️ Passeios: R$ 400\n🚗 Transporte e outros: R$ 980\n\n💰 *Total do casal: R$ 9.140*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/santiago.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Hector Garcia, CC BY-SA 2.0._"
+  },
+  "lima": {
+   "nome": "Lima",
+   "total": 9640,
+   "foto": "site/fotos/lima.jpg",
+   "texto": "🇵🇪 *Lima*\n_Uma das melhores comidas do continente, de frente para o Pacífico._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 21:40 → LIM 00:45 (dia seguinte), direto\nVolta 30/10: LIM 21:10 → GRU 05:40 (dia seguinte), 1 parada\nR$ 5.395 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/lima.html\n\n🏨 *Imperial Inn* (nota 8,4, 1.351 avaliações)\nR$ 1.475 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/lima.html\n\n🌴 *O que fazer lá*\n• Malecón de Miraflores\n• Barranco e Ponte dos Suspiros\n• Circuito Mágico da Água\n\n🍽️ Comida: R$ 1.610\n🎟️ Passeios: R$ 250\n🚗 Transporte e outros: R$ 910\n\n💰 *Total do casal: R$ 9.640*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/lima.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Mojnsen, CC BY-SA 4.0._"
+  },
+  "cusco": {
+   "nome": "Cusco e Machu Picchu",
+   "total": 10596,
+   "foto": "site/fotos/cusco.jpg",
+   "texto": "🇵🇪 *Cusco e Machu Picchu*\n_A viagem da vida: cidade inca, Vale Sagrado e Machu Picchu._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 02:20 → CUZ 11:20, 1 parada\nVolta 30/10: CUZ 17:10 → GRU 05:25 (dia seguinte), 1 parada\nR$ 5.479 o casal, Avianca\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/cusco.html\n\n🏨 *La Estancia de la Abuela* (nota 8,1, 208 avaliações)\nR$ 997 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/cusco.html\n\n🌴 *O que fazer lá*\n• Machu Picchu\n• Vale Sagrado e Ollantaytambo\n• Bairro San Blas\n\n🍽️ Comida: R$ 1.470\n🎟️ Passeios: R$ 1.700\n🚗 Transporte e outros: R$ 950\n\n💰 *Total do casal: R$ 10.596*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/cusco.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Zielonamapa.pl, CC BY-SA 2.0._"
+  },
+  "bogota": {
+   "nome": "Bogotá",
+   "total": 12864,
+   "foto": "site/fotos/bogota.jpg",
+   "texto": "🇨🇴 *Bogotá*\n_Museus, cafés especiais e centro histórico colorido._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 13:45 → BOG 21:05, 1 parada\nVolta 30/10: BOG 21:45 → GRU 05:25 (dia seguinte), direto\nR$ 9.338 o casal, Avianca\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/bogota.html\n\n🏨 *Hotel Boutique San Sebastián Chapinero* (nota 8,5, 343 avaliações)\nR$ 996 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/bogota.html\n\n🌴 *O que fazer lá*\n• La Candelaria e Museu do Ouro\n• Cerro Monserrate\n• Catedral de Sal de Zipaquirá\n\n🍽️ Comida: R$ 1.400\n🎟️ Passeios: R$ 250\n🚗 Transporte e outros: R$ 880\n\n💰 *Total do casal: R$ 12.864*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/bogota.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Pedro Szekely, CC BY-SA 2.0._"
+  },
+  "cartagena": {
+   "nome": "Cartagena",
+   "total": 9789,
+   "foto": "site/fotos/cartagena.jpg",
+   "texto": "🇨🇴 *Cartagena*\n_Cidade murada colorida e ilhas do Caribe._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 02:20 → CTG 09:50, 1 parada\nVolta 30/10: CTG 18:25 → GRU 05:25 (dia seguinte), 1 parada\nR$ 5.448 o casal, Avianca\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/cartagena.html\n\n🏨 *Hotel Mar del Plata* (nota 8,6, 729 avaliações)\nR$ 1.511 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/cartagena.html\n\n🌴 *O que fazer lá*\n• Cidade murada ao entardecer\n• Ilhas do Rosário\n• Getsemaní\n\n🍽️ Comida: R$ 1.610\n🎟️ Passeios: R$ 350\n🚗 Transporte e outros: R$ 870\n\n💰 *Total do casal: R$ 9.789*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/cartagena.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Mariordo, CC BY-SA 4.0._"
+  },
+  "medellin": {
+   "nome": "Medellín",
+   "total": 8999,
+   "foto": "site/fotos/medellin.jpg",
+   "texto": "🇨🇴 *Medellín*\n_Cidade da eterna primavera, com o visual de Guatapé._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 01:20 → MDE 08:45, 1 parada\nVolta 30/10: MDE 18:55 → GRU 05:25 (dia seguinte), 1 parada\nR$ 5.403 o casal, Avianca\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/medellin.html\n\n🏨 *Hotel El Deportista* (nota 8,5, 73 avaliações)\nR$ 1.016 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/medellin.html\n\n🌴 *O que fazer lá*\n• Guatapé e a Pedra do Peñol\n• Comuna 13\n• Plaza Botero\n\n🍽️ Comida: R$ 1.400\n🎟️ Passeios: R$ 250\n🚗 Transporte e outros: R$ 930\n\n💰 *Total do casal: R$ 8.999*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/medellin.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Sebastian Reategui, CC0._"
+  },
+  "assuncao": {
+   "nome": "Assunção",
+   "total": 7692,
+   "foto": "site/fotos/assuncao.jpg",
+   "texto": "🇵🇾 *Assunção*\n_Destino barato e perto, com centro histórico e bons restaurantes._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 23:45 → ASU 19:55 (dia seguinte), 1 parada\nVolta 30/10: ASU 20:45 → GRU 14:40 (dia seguinte), 1 parada\nR$ 3.875 o casal, Aerolíneas Argentinas\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/assuncao.html\n\n🏨 *Residencia Leones de Castilla* (nota 8,8, 257 avaliações)\nR$ 1.497 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/assuncao.html\n\n🌴 *O que fazer lá*\n• Palácio de los López\n• Areguá e Lago Ypacaraí\n• Loma San Jerónimo\n\n🍽️ Comida: R$ 1.330\n🎟️ Passeios: R$ 150\n🚗 Transporte e outros: R$ 840\n\n💰 *Total do casal: R$ 7.692*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/assuncao.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: MosheA, CC0._"
+  },
+  "montevideu": {
+   "nome": "Montevidéu e Colônia",
+   "total": 9605,
+   "foto": "site/fotos/montevideu.jpg",
+   "texto": "🇺🇾 *Montevidéu e Colônia*\n_Ritmo tranquilo, vinho tannat e as ruas de pedra de Colônia._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 20:20 → MVD 12:30 (dia seguinte), 1 parada\nVolta 30/10: MVD 21:25 → GRU 14:40 (dia seguinte), 1 parada\nR$ 4.734 o casal, Aerolíneas Argentinas\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/montevideu.html\n\n🏨 *Hotel Palacio* (nota 8,8, 2.099 avaliações)\nR$ 1.701 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/montevideu.html\n\n🌴 *O que fazer lá*\n• Colônia do Sacramento\n• Rambla ao pôr do sol\n• Mercado del Puerto\n\n🍽️ Comida: R$ 2.030\n🎟️ Passeios: R$ 200\n🚗 Transporte e outros: R$ 940\n\n💰 *Total do casal: R$ 9.605*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/montevideu.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Eduardo Ruggieri, CC BY-SA 3.0._"
+  },
+  "cancun": {
+   "nome": "Cancún",
+   "total": 11737,
+   "foto": "site/fotos/cancun.jpg",
+   "texto": "🇲🇽 *Cancún*\n_Caribe azul-turquesa, ruínas maias e cenotes._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 07:35 → CUN 17:20, 1 parada\nVolta 30/10: CUN 12:35 → GRU 01:10 (dia seguinte), 1 parada\nR$ 6.535 o casal, Avianca\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/cancun.html\n\n🏨 *The Boat House Suites* (nota 8,7, 239 avaliações)\nR$ 1.382 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/cancun.html\n\n🌴 *O que fazer lá*\n• Isla Mujeres\n• Chichén Itzá\n• Cenotes\n\n🍽️ Comida: R$ 2.100\n🎟️ Passeios: R$ 500\n🚗 Transporte e outros: R$ 1.220\n\n💰 *Total do casal: R$ 11.737*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/cancun.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: dronepicr, CC BY 2.0._"
+  }
+ }
+}
