@@ -117,32 +117,52 @@
       '<a class="botao ' + (v && v.link ? "claro" : "") + '" target="_blank" rel="noopener noreferrer" href="' + x(gf) + '">Comparar no Google Flights</a><a class="botao zap" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text=' + encodeURIComponent(msg) + '">Enviar no WhatsApp</a></aside></main>' + rodape();
   }
 
-  function enviar() {
-    document.title = "Enviar ao grupo";
+  function melhores() {
     var itens = D.destinos.map(function (d) { return { d: d, c: conta(d) }; }).filter(function (k) { return k.c.voo && !k.c.voo.velho; })
       .sort(function (a, b) { return a.c.itens.total - b.c.itens.total; });
-    var usados = {}, top = [];
-    function por(teste, n) { itens.forEach(function (k) { if (n > 0 && !usados[k.d.slug] && teste(k.d)) { usados[k.d.slug] = 1; top.push(k); n--; } }); }
-    por(nac, 3); por(function (d) { return !nac(d); }, 2);
+    var top = itens.filter(function (k) { return nac(k.d); }).slice(0, 3).concat(itens.filter(function (k) { return !nac(k.d); }).slice(0, 2));
     top.sort(function (a, b) { return a.c.itens.total - b.c.itens.total; });
-    var fim = mais(est.noites), quando = dia(ida) + " a " + dia(fim) + " de " + fim.getUTCFullYear();
-    var nota = est.noites !== noitesVoo ? "\nPassagens cotadas para " + dia(ida) + " a " + dia(data(C.volta)) + "." : "";
-    function link(d) { return C.endereco ? "\n" + completo(d) : ""; }
-    function uma(k) {
-      var i = k.c.itens;
-      return emoji(k.d) + " *" + k.d.nome + "*\n" + k.d.frase + "\n\n" + quando + ", " + est.noites + " noites\n*" + rs(i.total) + " para o casal* (estimado)\nPassagens " + rs(i.voo) + ", hotel " + rs(i.hotel) + ", comida " + rs(i.comida) + ", passeios " + rs(i.passeios) + "\n" + (C.endereco ? "\nFotos, roteiro e onde reservar:" + link(k.d) + "\n" : "") + "\nPreço da passagem visto em " + hora(k.c.voo.quando) + "." + nota + " Confirme no site oficial antes de pagar.";
-    }
-    var resumo = "*Opções para a lua de mel*\n" + quando + ", " + est.noites + " noites\nValor total estimado para o casal\n\n" + top.map(function (k, n) { return "*" + (n + 1) + ".* " + emoji(k.d) + " *" + k.d.nome + "*: " + rs(k.c.itens.total) + link(k.d); }).join("\n\n") + "\n\nQual vocês preferem? Respondam com o número." + nota;
-    function cartao(titulo, texto, forte) {
-      return '<section class="msg"><h2>' + titulo + '</h2><pre>' + x(texto) + '</pre><a class="botao zap" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text=' + encodeURIComponent(texto) + '">Enviar no WhatsApp</a></section>';
-    }
-    app.innerHTML = ajustes(false) + '<main class="miolo envio"><h1>Enviar ao grupo</h1><p>Toque em enviar, escolha o grupo e pronto. Quem receber abre a viagem pelo link.</p>' +
-      (C.endereco ? "" : '<p class="aviso"><b>O site ainda não está na internet.</b> As mensagens saem sem link até você publicar.</p>') +
-      (itens.length ? cartao("As " + top.length + " melhores, para votar", resumo) + itens.map(function (k) { return cartao(band(k.d) + x(k.d.nome), uma(k)); }).join("") : '<p class="aviso">Ainda não há preços recentes. Rode a pesquisa.</p>') +
-      '<p><a href="index.html">Ver o site como o grupo vê</a></p></main>';
+    return { itens: itens, top: top };
+  }
+  function periodo() { var fim = mais(est.noites); return dia(ida) + " a " + dia(fim) + " de " + fim.getUTCFullYear(); }
+
+  // Cartao em imagem. O GitHub fotografa esta tela e salva como cartao.jpg.
+  function cartaz() {
+    est.noites = noitesVoo; est.estilo = 0;
+    var top = melhores().top; if (!top.length) { app.innerHTML = ""; return; }
+    app.innerHTML = '<div class="cartaz"><header><img src="' + x(fotoUrl(top[0].d)) + '" alt=""><div><h1>Para onde vai a nossa lua de mel?</h1><p>' + periodo() + ", " + est.noites + ' noites</p></div></header><ol>' +
+      top.map(function (k, n) { return "<li><b>" + (n + 1) + '</b><img class="mini" src="' + x(fotoUrl(k.d)) + '" alt=""><div><h2>' + x(k.d.nome) + '</h2><p>' + band(k.d) + x(nac(k.d) ? k.d.regiao : k.d.pais) + "</p></div><strong>" + rs(k.c.itens.total) + "</strong></li>"; }).join("") +
+      '</ol><footer><p>Vote respondendo com o número</p><small>Total estimado para o casal, com passagem, hotel, comida e passeios. Fotos: ' + top.map(function (k) { return x(k.d.foto.autor); }).join("; ") + ". Wikimedia Commons, licenças no site.</small></footer></div>";
   }
 
-  var tela = { destino: destino, enviar: enviar }[document.body.dataset.pagina] || lista;
+  function enviar() {
+    document.title = "Enviar ao grupo";
+    var m = melhores(), itens = m.itens, top = m.top, quando = periodo(), padrao = est.noites === noitesVoo && !est.estilo;
+    var nota = est.noites !== noitesVoo ? "\n_Passagens cotadas para " + dia(ida) + " a " + dia(data(C.volta)) + "._" : "";
+    var casa = C.endereco + "/" + (padrao ? "" : "?n=" + est.noites + "&e=" + est.estilo);
+    function uma(k) {
+      var i = k.c.itens;
+      return emoji(k.d) + " *" + k.d.nome + "*\n_" + k.d.frase + "_\n\n📅 " + quando + "\n🌙 " + est.noites + " noites\n\n✈️ Passagens: " + rs(i.voo) + "\n🏨 Hotel: " + rs(i.hotel) + "\n🍽️ Comida: " + rs(i.comida) + "\n🎟️ Passeios: " + rs(i.passeios) + "\n🚗 Transporte e outros: " + rs(i.total - i.voo - i.hotel - i.comida - i.passeios) + "\n\n💰 *Total do casal: " + rs(i.total) + "*\n" + (C.endereco ? "\n📸 Fotos, roteiro e onde reservar:\n" + completo(k.d) + "\n" : "") + "\n_Valor estimado. Passagem vista em " + hora(k.c.voo.quando) + "._" + nota;
+    }
+    var resumo = "💍 *Para onde vai a nossa lua de mel?*\n📅 " + quando + ", " + est.noites + " noites\n\n" +
+      top.map(function (k, n) { return (n + 1) + "️⃣ " + emoji(k.d) + " *" + k.d.nome + "*\n💰 " + rs(k.c.itens.total) + " o casal"; }).join("\n\n") +
+      (C.endereco ? "\n\n📸 *Veja fotos, roteiro e valores:*\n" + casa : "") + "\n\n🗳️ *Vote respondendo com o número!*\n_Valores estimados, com passagem, hotel, comida e passeios._" + nota;
+    function cartao(titulo, texto, capa) {
+      return '<section class="msg"><h2>' + titulo + "</h2>" + (capa ? '<img class="previa" src="' + capa + '" alt="Cartão com as opções de viagem" onerror="this.remove()">' : "") + '<pre>' + x(texto) + '</pre><a class="botao zap" target="_blank" rel="noopener noreferrer"' + (capa ? ' id="comfoto"' : "") + ' href="https://wa.me/?text=' + encodeURIComponent(texto) + '">Enviar no WhatsApp</a></section>';
+    }
+    app.innerHTML = ajustes(false) + '<main class="miolo envio"><h1>Enviar ao grupo</h1><p>Toque em enviar, escolha o WhatsApp e o grupo. No celular, a primeira mensagem vai com o cartão de fotos.</p>' +
+      (C.endereco ? "" : '<p class="aviso"><b>O site ainda não está na internet.</b> As mensagens saem sem link até você publicar.</p>') +
+      (itens.length ? cartao("As " + top.length + " melhores, para votar", resumo, padrao ? "cartao.jpg?" + encodeURIComponent(D.atualizado) : "") + itens.map(function (k) { return cartao(band(k.d) + x(k.d.nome), uma(k)); }).join("") : '<p class="aviso">Ainda não há preços recentes. Rode a pesquisa.</p>') +
+      '<p><a href="index.html">Ver o site como o grupo vê</a></p></main>';
+    // No celular, compartilha a imagem com o texto. Sem suporte, segue o link so com texto.
+    var b = document.getElementById("comfoto");
+    if (b && navigator.canShare && window.fetch) fetch(app.querySelector(".previa").src).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).then(function (f) {
+      var pacote = { files: [new File([f], "lua-de-mel.jpg", { type: "image/jpeg" })], text: resumo };
+      if (navigator.canShare(pacote) && matchMedia("(pointer:coarse)").matches) b.addEventListener("click", function (e) { e.preventDefault(); navigator.share(pacote).catch(function (er) { if (er.name !== "AbortError") location.href = b.href; }); });
+    }).catch(function () { });
+  }
+
+  var tela = { destino: destino, enviar: enviar, cartaz: cartaz }[document.body.dataset.pagina] || lista;
   document.addEventListener("error", function (e) { if (e.target.tagName === "IMG" && !e.target.classList.contains("bandeira")) e.target.style.visibility = "hidden"; }, true);
   document.addEventListener("click", function (e) {
     var b = e.target.closest("button[data-k]"); if (!b) return;
