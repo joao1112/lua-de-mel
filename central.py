@@ -425,6 +425,7 @@ def montar_site(destinos, precos, config):
     (SITE / "dados.js").write_text("window.DADOS = " + texto + ";\n", encoding="utf-8")
     paginas_das_ofertas(destinos, publico["endereco"])
     links_curtos(destinos, precos, config)
+    montar_propostas(destinos, precos, config, publico["endereco"])
 
 
 def paginas_das_ofertas(destinos, endereco):
@@ -539,6 +540,75 @@ def links_curtos(destinos, precos, config):
             topo + f'<title>{e(titulo)}</title></head><body><main class="miolo envio"><h1>Passagem para {e(d["nome"])}</h1>'
             f'<p>O menor preço vem de duas compras separadas: a ida e a volta. Compre as duas para garantir a viagem.</p>{botoes}'
             f'<p><a href="../ofertas/{e(d["slug"])}.html">Voltar para a viagem</a></p></main></body></html>', encoding="utf-8")
+
+
+ORDEM = ("joao-pessoa", "pipa", "gramado", "assuncao", "sao-miguel-dos-milagres", "montevideu", "buenos-aires", "santiago", "lima",
+         "cartagena", "medellin", "cusco", "mendoza", "cancun", "bogota", "porto-seguro-trancoso", "maceio", "maragogi",
+         "porto-de-galinhas", "puerto-iguazu")
+SIGLAS = {"Brasil": "BR", "Argentina": "AR", "Chile": "CL", "Peru": "PE", "Colômbia": "CO", "Paraguai": "PY", "Uruguai": "UY",
+          "México": "MX"}
+
+
+def reais(n):
+    return "R$ " + f"{int(n + 0.5):,}".replace(",", ".")
+
+
+def proposta(d, p, config, endereco):
+    """Texto do WhatsApp de uma viagem, com a mesma conta do site (estilo economico)."""
+    ida, volta = (datetime.fromisoformat(config[k]) for k in ("ida", "volta"))
+    noites, h = (volta - ida).days, d["hotel"]
+    hotel, comida = d["diaria"][0] * noites, d["comida"][0] * (noites + 1)
+    terra = (hotel + comida + d["passeios"][0] + d["transporte"][0] + config["ida_ao_aeroporto"]
+             + (70 if d["pais"] == "Brasil" else 200) + d["extra"])
+    terra += int(terra * 0.05 / 10 + 0.5) * 10
+    total = terra + p["preco"]
+
+    def lado(nome):
+        k = (p.get("trajeto") or {}).get(nome)
+        if not k:
+            return "horário no site"
+        seguinte = " (dia seguinte)" if k["chega"][:10] > k["sai"][:10] else ""
+        paradas = {0: "direto", 1: "1 parada"}.get(k["paradas"], f"{k['paradas']} paradas")
+        return f"{k['de']} {k['sai'][11:16]} → {k['para']} {k['chega'][11:16]}{seguinte}, {paradas}"
+
+    cias = list(dict.fromkeys("LATAM" if "latam" in c.lower() else "GOL" if c.lower().startswith("gol") else c
+                              for c in p.get("companhias", [])))
+    bandeira = "".join(chr(127397 + ord(c)) for c in SIGLAS[d["pais"]])
+    avaliacoes = f", {h['avaliacoes']:,} avaliações".replace(",", ".").replace(". ", ", ", 1) if h.get("avaliacoes") else ""
+    visto = datetime.fromisoformat(p["quando"])
+    texto = "\n".join([
+        f"{bandeira} *{d['nome']}*", f"_{d['frase']}_", "",
+        "✈️ *Passagem de ida e volta*", f"Ida {ida:%d/%m}: {lado('ida')}", f"Volta {volta:%d/%m}: {lado('volta')}",
+        f"{reais(p['preco'])} o casal" + (", " + " e ".join(cias) if cias else ""),
+        f"🎫 Comprar: {endereco}/voo/{d['slug']}.html", "",
+        f"🏨 *{h['nome']}* (nota {h['nota']}{avaliacoes})", f"{reais(hotel)} por {noites} noites",
+        f"🛏️ Reservar: {endereco}/hotel/{d['slug']}.html", "",
+        "🌴 *O que fazer lá*", *["• " + k for k in d["fazer"][:3]], "",
+        f"🍽️ Comida: {reais(comida)}", f"🎟️ Passeios: {reais(d['passeios'][0])}",
+        f"🚗 Transporte e outros: {reais(terra - hotel - comida - d['passeios'][0])}", "",
+        f"💰 *Total do casal: {reais(total)}*", "", f"📸 Fotos e roteiro: {endereco}/ofertas/{d['slug']}.html", "",
+        f"_Passagem vista em {visto:%d/%m/%Y} e hotel em {h['visto']}. Comida, passeios e transporte são estimativas. "
+        f"Foto: {d['foto']['autor']}, {d['foto']['licenca']}._"])
+    return total, texto
+
+
+def montar_propostas(destinos, precos, config, endereco):
+    """propostas.json: o texto pronto de cada viagem e qual vai em cada horario (11:30 e 17:30), em rodizio."""
+    prontas = {}
+    for d in destinos:
+        rota = rota_mais_barata(d, precos)
+        if rota:
+            total, texto = proposta(d, precos[rota], config, endereco)
+            prontas[d["slug"]] = {"nome": d["nome"], "total": round(total), "foto": f"site/fotos/{d['slug']}.jpg", "texto": texto}
+    agenda, fila = [], [s for s in ORDEM if s in prontas]
+    hoje, inicio = agora().date(), datetime(2026, 12, 29).date()
+    for n in range(4):
+        dia = hoje + timedelta(days=n)
+        for hora, ajuste in (("11:30", -1), ("17:30", 0)):
+            vez = 2 * (dia - inicio).days + ajuste
+            if vez >= 0 and fila:
+                agenda.append({"dia": f"{dia:%d/%m/%Y}", "hora": hora, "slug": fila[vez % len(fila)]})
+    salvar(SITE / "propostas.json", {"atualizado": agora().isoformat(), "agenda": agenda, "propostas": prontas})
 
 
 def preparar_github():
