@@ -44,6 +44,11 @@ jobs:
           git diff --cached --quiet || git commit -m "Atualiza precos"
           git pull --rebase
           git push
+      - name: Criar o cartao da mensagem
+        continue-on-error: true
+        run: |
+          pip install --quiet pillow
+          python central.py --cartao
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
