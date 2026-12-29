@@ -17,3 +17,4 @@
 29/12/2026 15:42 site atualizado; 21 rotas com preço; 81 consultas usadas
 29/12/2026 15:42 site atualizado; 18 rotas com preço; 81 consultas usadas
 29/12/2026 15:43 site atualizado; 18 rotas com preço; 81 consultas usadas
+29/12/2026 15:46 site atualizado; 18 rotas com preço; 101 consultas usadas
