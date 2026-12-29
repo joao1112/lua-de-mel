@@ -334,9 +334,9 @@ def pesquisar_no_google(destinos, precos, config, automatico):
         return
     marca, hoteis = ler(VISTOS_GOOGLE, {}), ler(HOTEIS, {})
     noites = (datetime.fromisoformat(config["volta"]) - datetime.fromisoformat(config["ida"])).days
-    quantos = 2 if automatico else 20
-    velhos = lambda chaves: [k for k in sorted(chaves, key=lambda k: marca.get(k, "")) if marca.get(k, "") < f"{agora():%Y-%m-%d}"][:quantos]
-    for chave in velhos(["hotel " + d["slug"] for d in destinos]):
+    # Automatico: 2 hoteis e 1 voo por janela = 6 por dia, para o plano gratuito durar o mes todo.
+    velhos = lambda chaves, quantos: [k for k in sorted(chaves, key=lambda k: marca.get(k, "")) if marca.get(k, "") < f"{agora():%Y-%m-%d}"][:quantos]
+    for chave in velhos(["hotel " + d["slug"] for d in destinos], 2 if automatico else 20):
         d = next(x for x in destinos if "hotel " + x["slug"] == chave)
         achado = escolher_hotel(google("google_hotels", {
             "q": f"hotéis em {d['nome'].split(' e ')[0]}, {d['pais']}", "check_in_date": config["ida"],
@@ -350,7 +350,7 @@ def pesquisar_no_google(destinos, precos, config, automatico):
         salvar(HOTEIS, hoteis)
         salvar(VISTOS_GOOGLE, marca)
     rotas = list(dict.fromkeys(r for d in destinos for r in d["aeroportos"] if r in precos))
-    for chave in velhos(["voo " + r for r in rotas]):
+    for chave in velhos(["voo " + r for r in rotas], 1 if automatico else 20):
         origem, destino = chave[4:].split("-")
         r = google("google_flights", {"departure_id": "GRU,CGH,VCP" if origem == "SAO" else origem,
                                       "arrival_id": {"BUE": "AEP,EZE"}.get(destino, destino), "outbound_date": config["ida"],
@@ -667,6 +667,7 @@ def executar(automatico, so_site=False, abrir=True):
     aproveitar_teste(precos)
     salvar(PRECOS, precos)
     todas = list(dict.fromkeys(r for d in destinos for r in d["aeroportos"]))
+    janela = None
     if so_site:
         rotas = []
     elif automatico:
@@ -690,7 +691,7 @@ def executar(automatico, so_site=False, abrir=True):
             aviso = str(motivo)
             registrar(aviso)
             print("\n" + aviso)
-    if not so_site:
+    if not so_site and (janela or not automatico):
         try:
             pesquisar_no_google(destinos, precos, config, automatico)
         except Parar as motivo:
