@@ -6,6 +6,7 @@ Clique duas vezes em INICIAR.bat, ou abra esta pasta no VS Code e aperte Run.
   central.py --auto      usado pelo agendamento: respeita as janelas de horario
   central.py --agora     pesquisa ja o que falta, sem abrir janela (nuvem)
   central.py --site      so remonta o site, sem pesquisar
+  central.py --cartao    fotografa o cartao da mensagem (precisa do Chrome)
   central.py --publicar  prepara a pasta para o GitHub, sem a chave
   central.py --agendar   liga a pesquisa automatica das 10h e das 16h
   central.py --desligar  desliga a pesquisa automatica
@@ -351,6 +352,21 @@ def preparar_github():
         os.startfile(alvo)
 
 
+# ---------- cartao da mensagem ----------
+
+def fazer_cartao():
+    chrome = next((c for c in ("google-chrome", "chromium", "chromium-browser", "chrome") if shutil.which(c)), None)
+    if not chrome:
+        raise Parar("Chrome não encontrado. O cartão não foi criado.")
+    from PIL import Image  # instalado pela rotina da nuvem
+    tela = PASTA / "cartao.png"
+    subprocess.run([chrome, "--headless=new", "--no-sandbox", "--hide-scrollbars", "--allow-file-access-from-files",
+                    "--window-size=1080,1350", "--virtual-time-budget=8000", f"--screenshot={tela}",
+                    (SITE / "cartaz.html").as_uri()], check=True, timeout=90, capture_output=True)
+    Image.open(tela).convert("RGB").crop((0, 0, 1080, 1350)).save(SITE / "cartao.jpg", quality=86)
+    tela.unlink()
+
+
 # ---------- agendamento do Windows ----------
 
 def agendar(config, ligar):
@@ -418,6 +434,8 @@ def principal():
     try:
         if "--agendar" in sys.argv or "--desligar" in sys.argv:
             agendar(ler(PASTA / "config.json", {}), "--agendar" in sys.argv)
+        elif "--cartao" in sys.argv:
+            fazer_cartao()
         elif "--publicar" in sys.argv:
             executar(False, so_site=True)
             preparar_github()
