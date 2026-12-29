@@ -129,37 +129,55 @@
   // Cartao em imagem. O GitHub fotografa esta tela e salva como cartao.jpg.
   function cartaz() {
     est.noites = noitesVoo; est.estilo = 0;
+    var um = D.destinos.filter(function (d) { return d.slug === q.get("d"); })[0];
+    if (um) return cartazDaViagem(um);
     var top = melhores().top; if (!top.length) { app.innerHTML = ""; return; }
     app.innerHTML = '<div class="cartaz"><header><img src="' + x(fotoUrl(top[0].d)) + '" alt=""><div><h1>Para onde vai a nossa lua de mel?</h1><p>' + periodo() + ", " + est.noites + ' noites</p></div></header><ol>' +
       top.map(function (k, n) { return "<li><b>" + (n + 1) + '</b><img class="mini" src="' + x(fotoUrl(k.d)) + '" alt=""><div><h2>' + x(k.d.nome) + '</h2><p>' + band(k.d) + x(nac(k.d) ? k.d.regiao : k.d.pais) + "</p></div><strong>" + rs(k.c.itens.total) + "</strong></li>"; }).join("") +
       '</ol><footer><p>Vote respondendo com o número</p><small>Total estimado para o casal, com passagem, hotel, comida e passeios. Fotos: ' + top.map(function (k) { return x(k.d.foto.autor); }).join("; ") + ". Wikimedia Commons, licenças no site.</small></footer></div>";
   }
 
+  function cartazDaViagem(d) {
+    var c = conta(d), i = c.itens; if (!c.voo) { app.innerHTML = ""; return; }
+    var outros = i.total - i.voo - i.hotel - i.comida - i.passeios;
+    app.innerHTML = '<div class="cartaz viagem"><header><img src="' + x(fotoUrl(d)) + '" alt=""><div><p class="onde">' + band(d) + x(nac(d) ? d.regiao + ", Brasil" : d.pais) + "</p><h1>" + x(d.nome) + "</h1><p>" + x(d.frase) + '</p></div></header><section><div class="lado"><h2>O que fazer</h2><ul>' +
+      d.fazer.slice(0, 3).map(function (k) { return "<li>" + x(k) + "</li>"; }).join("") + "</ul><h2>Quando</h2><p>" + periodo() + ", " + est.noites + ' noites</p></div><table>' +
+      [["Passagens", i.voo], ["Hotel", i.hotel], ["Comida", i.comida], ["Passeios", i.passeios], ["Transporte e outros", outros]].map(function (k) { return "<tr><td>" + k[0] + "</td><td>" + rs(k[1]) + "</td></tr>"; }).join("") +
+      '</table></section><footer><div><p>Total do casal</p><strong>' + rs(i.total) + "</strong></div><small>Valor estimado. Confirme no site oficial antes de pagar. Foto: " + x(d.foto.autor) + ", " + x(d.foto.licenca) + ", Wikimedia Commons.</small></footer></div>";
+  }
+
   function enviar() {
     document.title = "Enviar ao grupo";
     var m = melhores(), itens = m.itens, top = m.top, quando = periodo(), padrao = est.noites === noitesVoo && !est.estilo;
+    var versao = "?" + encodeURIComponent(D.atualizado);
     var nota = est.noites !== noitesVoo ? "\n_Passagens cotadas para " + dia(ida) + " a " + dia(data(C.volta)) + "._" : "";
     var casa = C.endereco + "/" + (padrao ? "" : "?n=" + est.noites + "&e=" + est.estilo);
     function uma(k) {
       var i = k.c.itens;
-      return emoji(k.d) + " *" + k.d.nome + "*\n_" + k.d.frase + "_\n\n📅 " + quando + "\n🌙 " + est.noites + " noites\n\n✈️ Passagens: " + rs(i.voo) + "\n🏨 Hotel: " + rs(i.hotel) + "\n🍽️ Comida: " + rs(i.comida) + "\n🎟️ Passeios: " + rs(i.passeios) + "\n🚗 Transporte e outros: " + rs(i.total - i.voo - i.hotel - i.comida - i.passeios) + "\n\n💰 *Total do casal: " + rs(i.total) + "*\n" + (C.endereco ? "\n📸 Fotos, roteiro e onde reservar:\n" + completo(k.d) + "\n" : "") + "\n_Valor estimado. Passagem vista em " + hora(k.c.voo.quando) + "._" + nota;
+      return emoji(k.d) + " *" + k.d.nome + "*\n_" + k.d.frase + "_\n\n🌴 *O que fazer lá*\n" + k.d.fazer.slice(0, 3).map(function (f) { return "• " + f; }).join("\n") + "\n\n📅 " + quando + "\n🌙 " + est.noites + " noites\n\n✈️ Passagens: " + rs(i.voo) + "\n🏨 Hotel: " + rs(i.hotel) + "\n🍽️ Comida: " + rs(i.comida) + "\n🎟️ Passeios: " + rs(i.passeios) + "\n🚗 Transporte e outros: " + rs(i.total - i.voo - i.hotel - i.comida - i.passeios) + "\n\n💰 *Total do casal: " + rs(i.total) + "*\n" + (C.endereco ? "\n📸 Fotos, roteiro e onde reservar:\n" + completo(k.d) + "\n" : "") + "\n_Valor estimado. Passagem vista em " + hora(k.c.voo.quando) + "._" + nota;
     }
     var resumo = "💍 *Para onde vai a nossa lua de mel?*\n📅 " + quando + ", " + est.noites + " noites\n\n" +
       top.map(function (k, n) { return (n + 1) + "️⃣ " + emoji(k.d) + " *" + k.d.nome + "*\n💰 " + rs(k.c.itens.total) + " o casal"; }).join("\n\n") +
       (C.endereco ? "\n\n📸 *Veja fotos, roteiro e valores:*\n" + casa : "") + "\n\n🗳️ *Vote respondendo com o número!*\n_Valores estimados, com passagem, hotel, comida e passeios._" + nota;
     function cartao(titulo, texto, capa) {
-      return '<section class="msg"><h2>' + titulo + "</h2>" + (capa ? '<img class="previa" src="' + capa + '" alt="Cartão com as opções de viagem" onerror="this.remove()">' : "") + '<pre>' + x(texto) + '</pre><a class="botao zap" target="_blank" rel="noopener noreferrer"' + (capa ? ' id="comfoto"' : "") + ' href="https://wa.me/?text=' + encodeURIComponent(texto) + '">Enviar no WhatsApp</a></section>';
+      return '<section class="msg"><h2>' + titulo + "</h2>" + (capa ? '<img class="previa" src="' + capa + '" alt="Cartão da mensagem" loading="lazy" onerror="this.remove()">' : "") + '<pre>' + x(texto) + '</pre><a class="botao zap" target="_blank" rel="noopener noreferrer"' + ' href="https://wa.me/?text=' + encodeURIComponent(texto) + '">Enviar no WhatsApp</a></section>';
     }
-    app.innerHTML = ajustes(false) + '<main class="miolo envio"><h1>Enviar ao grupo</h1><p>Toque em enviar, escolha o WhatsApp e o grupo. No celular, a primeira mensagem vai com o cartão de fotos.</p>' +
+    app.innerHTML = ajustes(false) + '<main class="miolo envio"><h1>Enviar ao grupo</h1><p>Toque em enviar, escolha o WhatsApp e o grupo. No celular, cada mensagem vai com o cartão da viagem.</p>' +
       (C.endereco ? "" : '<p class="aviso"><b>O site ainda não está na internet.</b> As mensagens saem sem link até você publicar.</p>') +
-      (itens.length ? cartao("As " + top.length + " melhores, para votar", resumo, padrao ? "cartao.jpg?" + encodeURIComponent(D.atualizado) : "") + itens.map(function (k) { return cartao(band(k.d) + x(k.d.nome), uma(k)); }).join("") : '<p class="aviso">Ainda não há preços recentes. Rode a pesquisa.</p>') +
+      (itens.length ? cartao("As " + top.length + " melhores, para votar", resumo, padrao ? "cartao.jpg" + versao : "") + itens.map(function (k) { return cartao(band(k.d) + x(k.d.nome), uma(k), padrao ? "cartoes/" + k.d.slug + ".jpg" + versao : ""); }).join("") : '<p class="aviso">Ainda não há preços recentes. Rode a pesquisa.</p>') +
       '<p><a href="index.html">Ver o site como o grupo vê</a></p></main>';
     // No celular, compartilha a imagem com o texto. Sem suporte, segue o link so com texto.
-    var b = document.getElementById("comfoto");
-    if (b && navigator.canShare && window.fetch) fetch(app.querySelector(".previa").src).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).then(function (f) {
-      var pacote = { files: [new File([f], "lua-de-mel.jpg", { type: "image/jpeg" })], text: resumo };
-      if (navigator.canShare(pacote) && matchMedia("(pointer:coarse)").matches) b.addEventListener("click", function (e) { e.preventDefault(); navigator.share(pacote).catch(function (er) { if (er.name !== "AbortError") location.href = b.href; }); });
-    }).catch(function () { });
+    if (!navigator.canShare || !window.fetch || !matchMedia("(pointer:coarse)").matches) return;
+    app.querySelectorAll(".previa").forEach(function (img) {
+      var s = img.closest(".msg"), b = s.querySelector(".zap"), texto = s.querySelector("pre").textContent;
+      function preparar() {
+        fetch(img.src).then(function (r) { if (!r.ok) throw 0; return r.blob(); }).then(function (f) {
+          var pacote = { files: [new File([f], "lua-de-mel.jpg", { type: "image/jpeg" })], text: texto };
+          if (navigator.canShare(pacote)) b.addEventListener("click", function (e) { e.preventDefault(); navigator.share(pacote).catch(function (er) { if (er.name !== "AbortError") location.href = b.href; }); });
+        }).catch(function () { });
+      }
+      if (img.complete && img.naturalWidth) preparar(); else img.addEventListener("load", preparar, { once: true });
+    });
   }
 
   var tela = { destino: destino, enviar: enviar, cartaz: cartaz }[document.body.dataset.pagina] || lista;
