@@ -1,0 +1,51 @@
+name: Pesquisa e site
+
+on:
+  schedule:
+    # Horario de Brasilia: 10h07, 10h27, 16h07 e 16h27.
+    # A segunda tentativa so pesquisa se a primeira nao rodou.
+    - cron: "7,27 13,19 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: rotina
+
+jobs:
+  rodar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Pesquisar e montar o site
+        env:
+          IGNAV_KEY: ${{ secrets.IGNAV_KEY }}
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: python central.py ${{ github.event_name == 'schedule' && '--auto' || github.event_name == 'workflow_dispatch' && '--agora' || '--site' }}
+      - name: Guardar precos e historico
+        run: |
+          git config user.name "rotina"
+          git config user.email "rotina@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Atualiza precos"
+          git pull --rebase
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: publicar
+        uses: actions/deploy-pages@v4
