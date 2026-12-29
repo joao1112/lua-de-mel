@@ -355,16 +355,27 @@ def preparar_github():
 # ---------- cartao da mensagem ----------
 
 def fazer_cartao():
+    """Um cartao com as opcoes e um para cada viagem com preco."""
     chrome = next((c for c in ("google-chrome", "chromium", "chromium-browser", "chrome") if shutil.which(c)), None)
     if not chrome:
         raise Parar("Chrome não encontrado. O cartão não foi criado.")
     from PIL import Image  # instalado pela rotina da nuvem
-    tela = PASTA / "cartao.png"
-    subprocess.run([chrome, "--headless=new", "--no-sandbox", "--hide-scrollbars", "--allow-file-access-from-files",
-                    "--window-size=1080,1350", "--virtual-time-budget=8000", f"--screenshot={tela}",
-                    (SITE / "cartaz.html").as_uri()], check=True, timeout=90, capture_output=True)
-    Image.open(tela).convert("RGB").crop((0, 0, 1080, 1350)).save(SITE / "cartao.jpg", quality=86)
-    tela.unlink()
+    precos, tela = ler(PRECOS, {}), PASTA / "cartao.png"
+    (SITE / "cartoes").mkdir(exist_ok=True)
+    alvos = [("", SITE / "cartao.jpg")]
+    alvos += [("?d=" + d["slug"], SITE / "cartoes" / (d["slug"] + ".jpg"))
+              for d in ler(PASTA / "destinos.json", []) if any(r in precos for r in d["aeroportos"])]
+    for busca, alvo in alvos:
+        try:
+            subprocess.run([chrome, "--headless=new", "--no-sandbox", "--hide-scrollbars",
+                            "--allow-file-access-from-files", "--window-size=1080,1350",
+                            "--virtual-time-budget=4000", f"--screenshot={tela}",
+                            (SITE / "cartaz.html").as_uri() + busca], check=True, timeout=60, capture_output=True)
+            Image.open(tela).convert("RGB").crop((0, 0, 1080, 1350)).save(alvo, quality=84)
+            tela.unlink()
+        except (OSError, subprocess.SubprocessError) as erro:
+            print(f"Cartão {alvo.name}: {type(erro).__name__}")
+    print(f"{len(alvos)} cartões prontos.")
 
 
 # ---------- agendamento do Windows ----------
