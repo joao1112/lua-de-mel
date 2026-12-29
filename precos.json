@@ -175,10 +175,9 @@
   }
  },
  "GRU-BPS": {
-  "preco": 1844.0,
-  "quando": "2026-12-29T14:53:20.963912-03:00",
+  "preco": 2771.0,
+  "quando": "2026-12-29T15:00:06.401317-03:00",
   "companhias": [
-   "Gol Transportes Aéreos",
    "LATAM Chile"
   ],
   "trajeto": {
@@ -195,20 +194,28 @@
    "volta": {
     "de": "BPS",
     "para": "GRU",
-    "sai": "2027-10-30T15:05",
-    "chega": "2027-10-30T17:10",
+    "sai": "2027-10-30T04:45",
+    "chega": "2027-10-30T06:50",
     "paradas": 0,
     "voos": [
-     "G31515"
+     "LA3365"
     ]
    }
   },
   "link": {
    "site": "LATAM",
-   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:2,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22GRU_BR_AIRPORT%22,%22iata%22:%22GRU%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22GRU%22%7D,%22destinationSelected%22:%7B%22id%22:%22BPS_BR_AIRPORT%22,%22iata%22:%22BPS%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22BPS%22%7D,%22dateGoSelected%22:%222027-10-24%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc",
+   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22%3A%7B%22value%22%3A%22RT%22%7D%2C%22cabinSelected%22%3A%7B%22value%22%3A%22Economy%22%7D%2C%22passengerSelected%22%3A%7B%22adultQuantity%22%3A2%2C%22infantQuantity%22%3A0%2C%22childrenQuantity%22%3A0%7D%2C%22originSelected%22%3A%7B%22airportIataCode%22%3A%22GRU%22%7D%2C%22destinationSelected%22%3A%7B%22airportIataCode%22%3A%22BPS%22%7D%2C%22dateGoSelected%22%3A%222027-10-24T15%3A00%3A00.000Z%22%2C%22dateReturnSelected%22%3A%222027-10-30T15%3A00%3A00.000Z%22%2C%22redemption%22%3Afalse%7D",
    "exato": false,
-   "codigo": "e0a0a0d8fc848d86764667d1a9432b4c"
-  }
+   "codigo": "ac7365851a87284f4caa619aad322308"
+  },
+  "links": [
+   {
+    "site": "LATAM",
+    "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22%3A%7B%22value%22%3A%22RT%22%7D%2C%22cabinSelected%22%3A%7B%22value%22%3A%22Economy%22%7D%2C%22passengerSelected%22%3A%7B%22adultQuantity%22%3A2%2C%22infantQuantity%22%3A0%2C%22childrenQuantity%22%3A0%7D%2C%22originSelected%22%3A%7B%22airportIataCode%22%3A%22GRU%22%7D%2C%22destinationSelected%22%3A%7B%22airportIataCode%22%3A%22BPS%22%7D%2C%22dateGoSelected%22%3A%222027-10-24T15%3A00%3A00.000Z%22%2C%22dateReturnSelected%22%3A%222027-10-30T15%3A00%3A00.000Z%22%2C%22redemption%22%3Afalse%7D",
+    "exato": false,
+    "codigo": "ac7365851a87284f4caa619aad322308"
+   }
+  ]
  },
  "VCP-MCZ": {
   "preco": 3371.0,
