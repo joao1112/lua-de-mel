@@ -28,7 +28,15 @@
      "G31637"
     ]
    }
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 2213,
+    "quando": "2026-12-29T16:34:26.491063-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDTkFUGjASCjIwMjctMTAtMzBqBwgBEgNOQVRyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-ASU": {
   "preco": 3875.0,
@@ -73,7 +81,15 @@
    "url": "https://www.aerolineas.com.ar/pt-br/flights-offers?adt=2&chd=0&inf=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=GRU-ASU-20271024&leg=ASU-GRU-20271030",
    "exato": false,
    "codigo": "c61118dd6673b5aaf3c9b958995d9340"
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 4306,
+    "quando": "2026-12-29T16:35:26.399293-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDQVNVGjASCjIwMjctMTAtMzBqBwgBEgNBU1VyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-MDE": {
   "preco": 5403.0,
@@ -110,7 +126,15 @@
    "url": "https://controller.avianca.com/api/redirectMetasearch?fi=202710240120&toFlights=AV9325%2CAV85&fr=202710301855&cco=GRU&ccd=MDE&na=2&nn=0&ni=0&nj=0&fromFlights=AV248%2CAV9354&FriendlyID=&FriendlyIDNegoF=&lan=PT&backend=PRD&Pais=BR",
    "exato": false,
    "codigo": "574cd9b3a60f2fc9f9d251f44a9c602e"
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 5629,
+    "quando": "2026-12-29T16:35:23.602331-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDTURFGjASCjIwMjctMTAtMzBqBwgBEgNNREVyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-BUE": {
   "preco": 4439.0,
@@ -139,7 +163,15 @@
      "G37685"
     ]
    }
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 4439,
+    "quando": "2026-12-29T16:34:40.201212-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAho5EgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDQUVQcgcIARIDRVpFGjkSCjIwMjctMTAtMzBqBwgBEgNBRVBqBwgBEgNFWkVyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-IGU": {
   "preco": 1635.0,
@@ -168,7 +200,15 @@
      "G31121"
     ]
    }
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 1635,
+    "quando": "2026-12-29T16:34:49.122010-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDSUdVGjASCjIwMjctMTAtMzBqBwgBEgNJR1VyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-CTG": {
   "preco": 5448.0,
@@ -205,7 +245,15 @@
    "url": "https://controller.avianca.com/api/redirectMetasearch?fi=202710240220&toFlights=AV9743%2CAV85&fr=202710301825&cco=GRU&ccd=CTG&na=2&nn=0&ni=0&nj=0&fromFlights=AV160%2CAV9530&FriendlyID=&FriendlyIDNegoF=&lan=PT&backend=PRD&Pais=BR",
    "exato": false,
    "codigo": "19021e94107f091e8cab1f905cb16d94"
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 5683,
+    "quando": "2026-12-29T16:35:16.063477-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDQ1RHGjASCjIwMjctMTAtMzBqBwgBEgNDVEdyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-CUZ": {
   "preco": 5479.0,
@@ -242,7 +290,15 @@
    "url": "https://controller.avianca.com/api/redirectMetasearch?fi=202710240220&cco=GRU&ccd=CUZ&na=2&nn=0&ni=0&fromFlights=AV160,AV105&lan=PT&backend=PRD&Pais=BR&fr=202710301710&toFlights=AV104,AV85",
    "exato": false,
    "codigo": "b78a7475a89c6ea75d5f41891d78d304"
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 5601,
+    "quando": "2026-12-29T16:35:00.693802-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDQ1VaGjASCjIwMjctMTAtMzBqBwgBEgNDVVpyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-CUN": {
   "preco": 6535.0,
@@ -279,7 +335,15 @@
    "url": "https://controller.avianca.com/api/redirectMetasearch?fi=202710240735&toFlights=AV257%2CAV161&fr=202710301235&cco=GRU&ccd=CUN&na=2&nn=0&ni=0&nj=0&fromFlights=AV86%2CAV264&FriendlyID=&FriendlyIDNegoF=&lan=PT&backend=PRD&Pais=BR",
    "exato": false,
    "codigo": "acd6e7119b1117f3531c1c7fbc5b70c2"
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 6762,
+    "quando": "2026-12-29T16:35:35.528978-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDQ1VOGjASCjIwMjctMTAtMzBqBwgBEgNDVU5yBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-MCZ": {
   "preco": 2773.0,
@@ -309,7 +373,15 @@
      "G31547"
     ]
    }
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 2791,
+    "quando": "2026-12-29T16:34:05.775674-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDTUNaGjASCjIwMjctMTAtMzBqBwgBEgNNQ1pyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-POA": {
   "preco": 1422.0,
@@ -345,7 +417,15 @@
    "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CGH&para=POA&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G31272%7C142148BRL&vooSelecionado2=G32132-G31123%7C142148BRL",
    "exato": false,
    "codigo": "8fd5dd38f115aa44237dc8f57b5aba04"
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 1281,
+    "quando": "2026-12-29T16:34:38.420610-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDUE9BGjASCjIwMjctMTAtMzBqBwgBEgNQT0FyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-MDZ": {
   "preco": 5188.0,
@@ -382,7 +462,15 @@
    "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=GRU&para=MDZ&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G37486%7C518768BRL&vooSelecionado2=G33171-G33002%7C518768BRL",
    "exato": false,
    "codigo": "6c323f7addc7dcd0ea0c2830f7696d2a"
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 5188,
+    "quando": "2026-12-29T16:34:46.787149-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDTURaGjASCjIwMjctMTAtMzBqBwgBEgNNRFpyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-SCL": {
   "preco": 4439.0,
@@ -412,7 +500,15 @@
      "LA714"
     ]
    }
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 3854,
+    "quando": "2026-12-29T16:34:50.878576-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDU0NMGjASCjIwMjctMTAtMzBqBwgBEgNTQ0xyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-REC": {
   "preco": 2227.0,
@@ -443,7 +539,15 @@
      "G31637"
     ]
    }
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 2167,
+    "quando": "2026-12-29T16:34:08.530933-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDUkVDGjASCjIwMjctMTAtMzBqBwgBEgNSRUNyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-BOG": {
   "preco": 9338.0,
@@ -479,7 +583,15 @@
    "url": "https://controller.avianca.com/api/redirectMetasearch?fi=202710241345&toFlights=AV85&fr=202710302145&cco=GRU&ccd=BOG&na=2&nn=0&ni=0&nj=0&fromFlights=AV2686%2CAV146&FriendlyID=&FriendlyIDNegoF=&lan=PT&backend=PRD&Pais=BR",
    "exato": false,
    "codigo": "e62470eb868e0436a7e760e174c26e9e"
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 7426,
+    "quando": "2026-12-29T16:35:05.693696-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDQk9HGjASCjIwMjctMTAtMzBqBwgBEgNCT0dyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-MVD": {
   "preco": 4734.0,
@@ -524,7 +636,15 @@
    "url": "https://www.aerolineas.com.ar/pt-br/flights-offers?adt=2&chd=0&inf=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=GRU-MVD-20271024&leg=MVD-GRU-20271030",
    "exato": false,
    "codigo": "70d5edec865a6124de719d08bec883ca"
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 3929,
+    "quando": "2026-12-29T16:35:29.473495-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDTVZEGjASCjIwMjctMTAtMzBqBwgBEgNNVkRyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-BPS": {
   "preco": 1362.0,
@@ -553,7 +673,15 @@
      "G31503"
     ]
    }
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 1362,
+    "quando": "2026-12-29T16:34:35.784632-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDQlBTGjASCjIwMjctMTAtMzBqBwgBEgNCUFNyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-LIM": {
   "preco": 5395.0,
@@ -589,7 +717,15 @@
    "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22RT%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:2,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22GRU_BR_AIRPORT%22,%22iata%22:%22GRU%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22GRU%22%7D,%22destinationSelected%22:%7B%22id%22:%22LIM_PE_AIRPORT%22,%22iata%22:%22LIM%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22LIM%22%7D,%22dateGoSelected%22:%222027-10-24%22,%22dateReturnSelected%22:%222027-10-30%22%7D&sort=PRICE,asc",
    "exato": false,
    "codigo": "6fc49a47eee2e64dc462c0ef9c8708a7"
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 5395,
+    "quando": "2026-12-29T16:34:58.945058-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDTElNGjASCjIwMjctMTAtMzBqBwgBEgNMSU1yBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-JPA": {
   "preco": 2065.0,
@@ -624,6 +760,14 @@
    "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=GRU&para=JPA&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G31646%7C206428BRL&vooSelecionado2=G31643%7C206428BRL",
    "exato": false,
    "codigo": "3fe8f193fc42de99d3bffbdaf666d3b5"
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 2065,
+    "quando": "2026-12-29T16:34:13.632064-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDSlBBGjASCjIwMjctMTAtMzBqBwgBEgNKUEFyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  }
 }
