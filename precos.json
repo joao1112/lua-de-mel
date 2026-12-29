@@ -34,5 +34,151 @@
   "quando": "2026-12-29T13:36:00-03:00",
   "companhias": [],
   "link": null
+ },
+ "VCP-MCZ": {
+  "preco": 3371.0,
+  "quando": "2026-12-29T14:20:24.785927-03:00",
+  "companhias": [
+   "LATAM Chile"
+  ],
+  "link": {
+   "site": "LATAM",
+   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22%3A%7B%22value%22%3A%22RT%22%7D%2C%22cabinSelected%22%3A%7B%22value%22%3A%22Economy%22%7D%2C%22passengerSelected%22%3A%7B%22adultQuantity%22%3A2%2C%22infantQuantity%22%3A0%2C%22childrenQuantity%22%3A0%7D%2C%22originSelected%22%3A%7B%22airportIataCode%22%3A%22VCP%22%7D%2C%22destinationSelected%22%3A%7B%22airportIataCode%22%3A%22MCZ%22%7D%2C%22dateGoSelected%22%3A%222027-10-24T15%3A00%3A00.000Z%22%2C%22dateReturnSelected%22%3A%222027-10-30T15%3A00%3A00.000Z%22%2C%22redemption%22%3Afalse%7D",
+   "exato": false,
+   "codigo": "ca5772064a02c9a6e733bad2b21b9a80"
+  }
+ },
+ "CGH-POA": {
+  "preco": 1422.0,
+  "quando": "2026-12-29T14:20:35.447670-03:00",
+  "companhias": [
+   "Gol Transportes Aéreos"
+  ],
+  "link": {
+   "site": "GOL",
+   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CGH&para=POA&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G31272%7C142148BRL&vooSelecionado2=G32132-G31123%7C142148BRL",
+   "exato": false,
+   "codigo": "7f591fdea70693100f89c97a6927df0b"
+  }
+ },
+ "GRU-AEP": {
+  "preco": 4439.0,
+  "quando": "2026-12-29T14:20:42.306395-03:00",
+  "companhias": [
+   "Aerolíneas Argentinas"
+  ],
+  "link": null
+ },
+ "GRU-EZE": {
+  "preco": 4485.0,
+  "quando": "2026-12-29T14:20:47.893335-03:00",
+  "companhias": [
+   "Ethiopian Airlines"
+  ],
+  "link": null
+ },
+ "GRU-MDZ": {
+  "preco": 5188.0,
+  "quando": "2026-12-29T14:20:53.599431-03:00",
+  "companhias": [
+   "Aerolíneas Argentinas",
+   "Gol Transportes Aéreos"
+  ],
+  "link": null
+ },
+ "GRU-IGU": {
+  "preco": 2750.0,
+  "quando": "2026-12-29T14:20:59.454989-03:00",
+  "companhias": [
+   "Gol Transportes Aéreos"
+  ],
+  "link": {
+   "site": "GOL",
+   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=GRU&para=IGU&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G31180%7C274946BRL&vooSelecionado2=G31179%7C274946BRL",
+   "exato": false,
+   "codigo": "e94d84ba2e7f82e6a6a8356d00eeeaf6"
+  }
+ },
+ "GRU-SCL": {
+  "preco": 3854.0,
+  "quando": "2026-12-29T14:21:09.709754-03:00",
+  "companhias": [
+   "Aerolíneas Argentinas"
+  ],
+  "link": {
+   "site": "Aerolíneas Argentinas",
+   "url": "https://www.aerolineas.com.ar/pt-br/flights-offers?adt=2&chd=0&inf=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=GRU-SCL-20271024&leg=SCL-GRU-20271030",
+   "exato": false,
+   "codigo": "c7da75383464197af4d89e9f53ab04f4"
+  }
+ },
+ "GRU-LIM": {
+  "preco": 5395.0,
+  "quando": "2026-12-29T14:21:16.984176-03:00",
+  "companhias": [
+   "LATAM Chile"
+  ],
+  "link": null
+ },
+ "GRU-CUZ": {
+  "preco": 5593.0,
+  "quando": "2026-12-29T14:21:23.887907-03:00",
+  "companhias": [
+   "Avianca"
+  ],
+  "link": null
+ },
+ "GRU-BOG": {
+  "preco": 7426.0,
+  "quando": "2026-12-29T14:21:34.938344-03:00",
+  "companhias": [
+   "Aerolíneas Argentinas"
+  ],
+  "link": null
+ },
+ "GRU-CTG": {
+  "preco": 5561.0,
+  "quando": "2026-12-29T14:21:43.428476-03:00",
+  "companhias": [
+   "Avianca"
+  ],
+  "link": null
+ },
+ "GRU-MDE": {
+  "preco": 5629.0,
+  "quando": "2026-12-29T14:21:50.794921-03:00",
+  "companhias": [
+   "Avianca"
+  ],
+  "link": null
+ },
+ "GRU-ASU": {
+  "preco": 5498.0,
+  "quando": "2026-12-29T14:22:01.769935-03:00",
+  "companhias": [
+   "LATAM Chile"
+  ],
+  "link": null
+ },
+ "GRU-MVD": {
+  "preco": 3815.0,
+  "quando": "2026-12-29T14:22:08.181048-03:00",
+  "companhias": [
+   "Aerolíneas Argentinas"
+  ],
+  "link": {
+   "site": "Aerolíneas Argentinas",
+   "url": "https://www.aerolineas.com.ar/pt-br/flights-offers?adt=2&chd=0&inf=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=GRU-MVD-20271024&leg=MVD-GRU-20271030",
+   "exato": false,
+   "codigo": "c188a920eb9413cd39100adbfc1dc493"
+  }
+ },
+ "GRU-CUN": {
+  "preco": 5678.0,
+  "quando": "2026-12-29T14:22:16.381887-03:00",
+  "companhias": [
+   "Arajet"
+  ],
+  "link": null
  }
 }
