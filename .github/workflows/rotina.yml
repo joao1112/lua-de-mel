@@ -38,7 +38,7 @@ jobs:
           IGNAV_KEY: ${{ secrets.IGNAV_KEY }}
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           SITE_URL: ${{ steps.pages.outputs.base_url }}
-        run: python central.py ${{ github.event_name == 'schedule' && '--auto' || github.event_name == 'workflow_dispatch' && '--agora' || '--site' }}
+        run: python central.py ${{ github.event_name == 'schedule' && '--auto' || github.event_name == 'workflow_dispatch' && '--auto' || '--site' }}
       - name: Guardar precos e historico
         run: |
           git config user.name "rotina"
