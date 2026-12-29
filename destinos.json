@@ -239,21 +239,23 @@
    "GRU-JPA"
   ],
   "foto": {
-   "arquivo": "Turismo na orla de Tambaú, João Pessoa (PB).jpg",
-   "autor": "Marcos Elias de Oliveira Júnior",
-   "licenca": "CC0"
+   "arquivo": "Praia de Coqueirinho pb.jpg",
+   "autor": "Matheus Jampa da Silva",
+   "licenca": "CC BY-SA 4.0"
   },
   "frase": "Capital tranquila e mais barata, com praias bonitas no litoral sul.",
   "clima": "Outubro é seco e ensolarado, perto de 28 °C.",
   "hotel": {
-   "nome": "Nobile Suites Tambaú",
-   "nota": null,
-   "preco": 325,
-   "fonte": "momondo",
-   "url": "https://www.momondo.com.br/hoteis/joao-pessoa/Nord-Class-Tambau.mhd363162.ksp"
+   "nome": "Paradise Beach Flat",
+   "nota": "8,8",
+   "total": 1242,
+   "quarto": "Estúdio com vista do mar",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/br/paradise-beach-flat-joao-pessoa4.pt-br.html"
   },
   "diaria": [
-   248,
+   207.0,
    335
   ],
   "comida": [
@@ -351,21 +353,23 @@
    "GRU-BPS"
   ],
   "foto": {
-   "arquivo": "Trancoso, Porto Seguro, Bahia Brazil.jpg",
-   "autor": "Michel Y.G. Meunier",
+   "arquivo": "MARCIO FILHO PRAIA DOS COQUEIROS TRANCOSO BAHIA (40268094364).jpg",
+   "autor": "MTur Destinos",
    "licenca": "domínio público"
   },
   "frase": "Quadrado de Trancoso à luz de velas, falésias e praias largas.",
   "clima": "Outubro é quente, perto de 27 °C, com chance de pancadas de chuva.",
   "hotel": {
-   "nome": "Capoeira Village",
-   "nota": "9,2",
-   "preco": 398,
-   "fonte": "Melhores Destinos",
-   "url": "https://www.melhoresdestinos.com.br/pousadas-porto-seguro.html"
+   "nome": "Terra do Sol Pousada - Passarela",
+   "nota": "9,6",
+   "total": 1447,
+   "quarto": "Suíte com varanda e café da manhã",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/br/terra-do-sol-pousada-centro.pt-br.html"
   },
   "diaria": [
-   230,
+   241.17,
    398
   ],
   "comida": [
@@ -408,21 +412,23 @@
    "CGH-POA"
   ],
   "foto": {
-   "arquivo": "Lago Negro, Gramado, RS, Brasil.jpg",
-   "autor": "TheWikiGuardian",
-   "licenca": "CC BY-SA 4.0"
+   "arquivo": "Caracol falls (2 April 2008).jpg",
+   "autor": "Tiago Fioreze",
+   "licenca": "CC BY-SA 3.0"
   },
   "frase": "Serra romântica, fondue e jardins floridos na primavera.",
   "clima": "Outubro tem dias amenos, de 10 a 22 °C, com chance de chuva.",
   "hotel": {
-   "nome": "Hotel Vivenda dos Sonhos",
-   "nota": "9,6",
-   "preco": 418,
-   "fonte": "Decolar",
-   "url": "https://www.decolar.com/hoteis/hl/2611/tPOS/i1/pousadas-em-gramado"
+   "nome": "Pousada Das Papoulas",
+   "nota": "9,5",
+   "total": 1799,
+   "quarto": "",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/br/pousada-das-papoulas.pt-br.html"
   },
   "diaria": [
-   280,
+   299.83,
    480
   ],
   "comida": [
@@ -577,22 +583,24 @@
    "GRU-IGU"
   ],
   "foto": {
-   "arquivo": "Iguazu Falls aerial view December 25 2026.jpg",
-   "autor": "Dongmin03",
+   "arquivo": "Arco íris nas cataratas do iguaçu.jpg",
+   "autor": "Felipevannoni",
    "licenca": "CC BY-SA 4.0"
   },
   "frase": "Uma das maiores quedas d'água do mundo, vista dos dois lados, com voo doméstico.",
   "clima": "Outubro é quente, de 17 a 29 °C, e um dos meses mais chuvosos.",
   "hotel": {
-   "nome": "Grand Crucero Iguazú Hotel",
-   "nota": "9,1",
-   "preco": 369,
-   "fonte": "Decolar",
-   "url": "https://www.decolar.com/hoteis/hl/3071/i1/hoteis-em-puerto+iguazu"
+   "nome": "La Posada de Dante",
+   "nota": "8,7",
+   "total": 1503,
+   "quarto": "Quarto de casal com café da manhã",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/ar/la-posada-de-dante.pt-br.html"
   },
   "diaria": [
-   260,
-   369
+   250.5,
+   376
   ],
   "comida": [
    220,
@@ -633,21 +641,23 @@
    "GRU-SCL"
   ],
   "foto": {
-   "arquivo": "CostaneraCenter2016.jpg",
-   "autor": "Bjørn Christian Tørrissen",
-   "licenca": "CC BY-SA 4.0"
+   "arquivo": "Costanera Center junio 2012.jpg",
+   "autor": "Hector Garcia",
+   "licenca": "CC BY-SA 2.0"
   },
   "frase": "Cidade moderna com os Andes ao fundo, vinícolas e o Pacífico por perto.",
   "clima": "Primavera seca, de 8 a 23 °C.",
   "hotel": {
-   "nome": "Nobile Inn Santiago",
-   "nota": null,
-   "preco": 265,
-   "fonte": "momondo",
-   "url": "https://www.momondo.com.br/hoteis/santiago/Nobile-Inn-Santiago.mhd352029.ksp"
+   "nome": "Hotel Angamos",
+   "nota": "8,4",
+   "total": 1361,
+   "quarto": "Quarto de casal com café da manhã",
+   "fonte": "Booking.com",
+   "visto": "29/12/2026",
+   "url": "https://www.booking.com/hotel/cl/angamos.pt-br.html"
   },
   "diaria": [
-   265,
+   226.83,
    430
   ],
   "comida": [

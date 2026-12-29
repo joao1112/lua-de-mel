@@ -6,7 +6,6 @@ Clique duas vezes em INICIAR.bat, ou abra esta pasta no VS Code e aperte Run.
   central.py --auto      usado pelo agendamento: respeita as janelas de horario
   central.py --agora     pesquisa ja o que falta, sem abrir janela (nuvem)
   central.py --site      so remonta o site, sem pesquisar
-  central.py --cartao    fotografa o cartao da mensagem (precisa do Chrome)
   central.py --publicar  prepara a pasta para o GitHub, sem a chave
   central.py --agendar   liga a pesquisa automatica das 10h e das 16h
   central.py --desligar  desliga a pesquisa automatica
@@ -39,7 +38,7 @@ FOTOS = "https://commons.wikimedia.org/wiki/Special:FilePath/"
 AGENTE = "central-lua-de-mel/1.0 (projeto pessoal)"
 BRASILIA = timezone(timedelta(hours=-3))
 TAREFAS = ("Lua de Mel manha", "Lua de Mel tarde")
-MAX_LINKS = 5
+MAX_LINKS = 5   # por pesquisa automatica
 
 SITES_OFICIAIS = {
     "latamairlines.com": "LATAM", "voegol.com.br": "GOL", "voeazul.com.br": "Azul",
@@ -218,6 +217,21 @@ def companhias(item):
     return sorted(nomes)
 
 
+def trajeto(item):
+    """Horarios e voos de ida e de volta, para mostrar no site."""
+    saida = {}
+    for lado, nome in (("outbound", "ida"), ("inbound", "volta")):
+        trechos = (item.get(lado) or {}).get("segments") or []
+        if trechos:
+            a, b = trechos[0], trechos[-1]
+            saida[nome] = {
+                "de": str(a.get("departure_airport") or ""), "para": str(b.get("arrival_airport") or ""),
+                "sai": str(a.get("departure_time_local") or "")[:16], "chega": str(b.get("arrival_time_local") or "")[:16],
+                "paradas": len(trechos) - 1,
+                "voos": [f"{k.get('marketing_carrier_code') or ''}{k.get('flight_number') or ''}" for k in trechos]}
+    return saida
+
+
 def anotar_historico(rota, preco, quando):
     dados = ler(HISTORICO, {})
     dados.setdefault(rota, []).append([quando.isoformat(timespec="minutes"), preco])
@@ -239,15 +253,17 @@ def pesquisar(rotas, precos, config, automatico):
             melhor = min(validos, key=valor)
             antigo = precos.get(rota) or {}
             precos[rota] = {"preco": valor(melhor), "quando": agora().isoformat(),
-                            "companhias": companhias(melhor), "link": antigo.get("link")}
+                            "companhias": companhias(melhor), "trajeto": trajeto(melhor),
+                            "link": antigo.get("link")}
             anotar_historico(rota, valor(melhor), agora())
             salvar(PRECOS, precos)
-            if melhor.get("ignav_id") and not (automatico and antigo.get("link")):
+            mesmo_voo = antigo.get("link") and antigo.get("trajeto") == trajeto(melhor)
+            if melhor.get("ignav_id") and not mesmo_voo:
                 novos.append((valor(melhor), rota, melhor["ignav_id"]))
         elif resposta is not None:
             registrar(f"{rota}: nenhuma tarifa confirmada")
         time.sleep(1)
-    for _, rota, codigo in sorted(novos)[:MAX_LINKS]:
+    for _, rota, codigo in sorted(novos)[:MAX_LINKS if automatico else len(novos)]:
         print(f"Buscando o link oficial de {rota}...")
         resposta = consultar("booking-links", {"ignav_id": codigo}, chave, config, automatico)
         for grupo in (resposta or {}).get("booking_options") or []:
@@ -271,9 +287,11 @@ def idade(precos, rota):
 
 def baixar_fotos(destinos):
     (SITE / "fotos").mkdir(exist_ok=True)
+    origem = SITE / "fotos" / "origem.json"
+    usadas = ler(origem, {})
     for d in destinos:
         alvo = SITE / "fotos" / (d["slug"] + ".jpg")
-        if not alvo.exists():
+        if not alvo.exists() or usadas.get(d["slug"], d["foto"]["arquivo"] if not origem.exists() else "") != d["foto"]["arquivo"]:
             try:
                 pedido = urllib.request.Request(FOTOS + quote(d["foto"]["arquivo"]) + "?width=1280",
                                                 headers={"User-Agent": AGENTE})
@@ -283,11 +301,13 @@ def baixar_fotos(destinos):
                 if not host.endswith(".wikimedia.org") or corpo[:3] != b"\xff\xd8\xff":
                     raise ValueError("resposta inesperada")
                 alvo.write_bytes(corpo)
+                usadas[d["slug"]] = d["foto"]["arquivo"]
                 print(f"Foto de {d['nome']} salva.")
                 time.sleep(1)
             except (OSError, ValueError) as erro:
                 registrar(f"foto {d['slug']}: {type(erro).__name__}")
         d["foto"]["local"] = alvo.exists()
+    salvar(origem, usadas)
 
 
 def montar_site(destinos, precos, config):
@@ -300,11 +320,12 @@ def montar_site(destinos, precos, config):
         link = p.get("link")
         ok = link if link and site_oficial(link.get("url")) else None
         limpos[rota] = {"preco": p["preco"], "quando": p["quando"], "companhias": p.get("companhias", []),
-                        "link": ok, "antes": [x[1] for x in historico.get(rota, [])][-6:-1]}
+                        "link": ok, "trajeto": p.get("trajeto") or {}, "antes": [x[1] for x in historico.get(rota, [])][-6:-1]}
     dados = {"config": publico, "destinos": destinos, "precos": limpos, "atualizado": agora().isoformat()}
     texto = json.dumps(dados, ensure_ascii=False).replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
     (SITE / "dados.js").write_text("window.DADOS = " + texto + ";\n", encoding="utf-8")
     paginas_das_ofertas(destinos, publico["endereco"])
+    links_curtos(destinos, limpos, config)
 
 
 def paginas_das_ofertas(destinos, endereco):
@@ -324,6 +345,43 @@ def paginas_das_ofertas(destinos, endereco):
             '<link rel="stylesheet" href="estilo.css"></head>'
             f'<body data-pagina="destino" data-id="{e(d["slug"])}"><div id="app"><p class="espera">Carregando a viagem…</p></div>'
             '<script src="dados.js"></script><script src="app.js"></script></body></html>', encoding="utf-8")
+
+
+def link_da_passagem(d, precos, config):
+    """Site oficial da companhia. Sem ele, a mesma rota e datas no Google Flights."""
+    com_preco = [r for r in d["aeroportos"] if r in precos]
+    rota = min(com_preco, key=lambda r: precos[r]["preco"]) if com_preco else d["aeroportos"][0]
+    link = (precos.get(rota) or {}).get("link")
+    if link:
+        return link["url"], link["site"]
+    a, b = rota.split("-")
+    busca = f"Flights from {a} to {b} on {config['ida']} through {config['volta']} for 2 adults"
+    return "https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=" + quote(busca), "Google Flights"
+
+
+def link_do_hotel(d, config):
+    datas = f"checkin={config['ida']}&checkout={config['volta']}&group_adults=2&no_rooms=1&group_children=0&selected_currency=BRL"
+    if d["hotel"].get("total"):
+        return d["hotel"]["url"] + "?" + datas
+    return ("https://www.booking.com/searchresults.pt-br.html?ss="
+            + quote(f"{d['hotel']['nome']}, {d['nome'].split(' e ')[0]}, {d['pais']}") + "&" + datas)
+
+
+def links_curtos(destinos, precos, config):
+    """Enderecos curtos para a mensagem: voo/gramado.html e hotel/gramado.html."""
+    e = lambda x: html.escape(str(x), quote=True)
+    for pasta, montar in (("voo", lambda d: link_da_passagem(d, precos, config)),
+                          ("hotel", lambda d: (link_do_hotel(d, config), "Booking.com"))):
+        (SITE / pasta).mkdir(exist_ok=True)
+        for d in destinos:
+            url, site = montar(d)
+            titulo = f"Passagem de ida e volta para {d['nome']}" if pasta == "voo" else f"{d['hotel']['nome']}, {d['nome']}"
+            (SITE / pasta / (d["slug"] + ".html")).write_text(
+                '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+                '<meta name="viewport" content="width=device-width,initial-scale=1">'
+                f'<title>{e(titulo)}</title><meta http-equiv="refresh" content="0;url={e(url)}">'
+                f'<link rel="stylesheet" href="../estilo.css"></head><body><p class="espera">Abrindo {e(site)}… '
+                f'<a href="{e(url)}">Toque aqui se não abrir</a></p></body></html>', encoding="utf-8")
 
 
 def preparar_github():
@@ -350,32 +408,6 @@ def preparar_github():
     print("Pasta para-o-github pronta, sem a sua chave.")
     if sys.platform == "win32":
         os.startfile(alvo)
-
-
-# ---------- cartao da mensagem ----------
-
-def fazer_cartao():
-    """Um cartao com as opcoes e um para cada viagem com preco."""
-    chrome = next((c for c in ("google-chrome", "chromium", "chromium-browser", "chrome") if shutil.which(c)), None)
-    if not chrome:
-        raise Parar("Chrome não encontrado. O cartão não foi criado.")
-    from PIL import Image  # instalado pela rotina da nuvem
-    precos, tela = ler(PRECOS, {}), PASTA / "cartao.png"
-    (SITE / "cartoes").mkdir(exist_ok=True)
-    alvos = [("", SITE / "cartao.jpg")]
-    alvos += [("?d=" + d["slug"], SITE / "cartoes" / (d["slug"] + ".jpg"))
-              for d in ler(PASTA / "destinos.json", []) if any(r in precos for r in d["aeroportos"])]
-    for busca, alvo in alvos:
-        try:
-            subprocess.run([chrome, "--headless=new", "--no-sandbox", "--hide-scrollbars",
-                            "--allow-file-access-from-files", "--window-size=1080,1350",
-                            "--virtual-time-budget=4000", f"--screenshot={tela}",
-                            (SITE / "cartaz.html").as_uri() + busca], check=True, timeout=60, capture_output=True)
-            Image.open(tela).convert("RGB").crop((0, 0, 1080, 1350)).save(alvo, quality=84)
-            tela.unlink()
-        except (OSError, subprocess.SubprocessError) as erro:
-            print(f"Cartão {alvo.name}: {type(erro).__name__}")
-    print(f"{len(alvos)} cartões prontos.")
 
 
 # ---------- agendamento do Windows ----------
@@ -422,7 +454,7 @@ def executar(automatico, so_site=False, abrir=True):
         rotas = [] if not janela else sorted((r for r in todas if idade(precos, r) > timedelta(hours=20)),
                        key=lambda r: idade(precos, r), reverse=True)[:config["buscas_por_janela"]]
     else:
-        rotas = [r for r in todas if idade(precos, r) > timedelta(days=7)]
+        rotas = [r for r in todas if idade(precos, r) > timedelta(days=7) or "trajeto" not in (precos.get(r) or {})]
     aviso = None
     if rotas:
         try:
@@ -445,8 +477,6 @@ def principal():
     try:
         if "--agendar" in sys.argv or "--desligar" in sys.argv:
             agendar(ler(PASTA / "config.json", {}), "--agendar" in sys.argv)
-        elif "--cartao" in sys.argv:
-            fazer_cartao()
         elif "--publicar" in sys.argv:
             executar(False, so_site=True)
             preparar_github()
