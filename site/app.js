@@ -88,6 +88,7 @@
     app.innerHTML = html;
   }
 
+  function cias(v) { return v.companhias.map(function (n) { return /latam/i.test(n) ? "LATAM" : /^gol/i.test(n) ? "GOL" : /azul/i.test(n) ? "Azul" : n; }).filter(function (n, i, a) { return a.indexOf(n) === i; }).join(" e "); }
   function hm(s) { return s ? s.slice(11, 16) : ""; }
   function linkVoo(d) { return "voo/" + d.slug + ".html"; }
   function linkHotel(d) { return "hotel/" + d.slug + ".html"; }
@@ -95,8 +96,8 @@
   function passagem(d, v) {
     var t = v && v.trajeto || {}, rota = (v ? v.rota : d.aeroportos[0]).split("-");
     function linha(nome, quando, k) { return "<tr><th>" + nome + "</th><td>" + dia(quando) + ", " + SEM[quando.getUTCDay()] + "<small>" + (k ? x(lado(k)) + (k.voos.length ? ". Voo " + x(k.voos.join(" e ")) : "") : x(nome === "Ida" ? rota[0] + " → " + rota[1] : rota[1] + " → " + rota[0])) + "</small></td></tr>"; }
-    return '<section id="passagem"><h2>Passagem de ida e volta</h2><div class="hotel"><table class="voo">' + linha("Ida", ida, t.ida) + linha("Volta", data(C.volta), t.volta) + "</table><p>" + (v ? "<b>" + rs(v.preco) + " para os dois, ida e volta</b>" + (v.companhias.length ? ", " + x(v.companhias.join(" e ")) : "") + ". Visto em " + hora(v.quando) + "." : "Preço ainda não encontrado.") +
-      '</p><a class="botao" target="_blank" rel="noopener noreferrer" href="' + linkVoo(d) + '">' + (v && v.link ? "Comprar passagem na " + x(v.link.site) : "Ver passagem no Google Flights") + "</a></div></section>";
+    return '<section id="passagem"><h2>Passagem de ida e volta</h2><div class="hotel"><table class="voo">' + linha("Ida", ida, t.ida) + linha("Volta", data(C.volta), t.volta) + "</table><p>" + (v ? "<b>" + rs(v.preco) + " para os dois, ida e volta</b>" + (v.companhias.length ? ", " + x(cias(v)) : "") + ". Visto em " + hora(v.quando) + "." : "Preço ainda não encontrado.") +
+      '</p><a class="botao" target="_blank" rel="noopener noreferrer" href="' + linkVoo(d) + '">' + (v && v.dois && v.dois.length ? "Comprar ida e volta (" + x(v.dois.join(" e ")) + ")" : v && v.link ? "Comprar passagem na " + x(v.link.site) : "Ver passagem no Google Flights") + "</a></div></section>";
   }
 
   function destino() {
@@ -119,7 +120,7 @@
       '<section><h2>Roteiro dia a dia</h2><ol class="dias">' + dias + "</ol></section><section><h2>Bom saber</h2><dl><dt>Clima</dt><dd>" + x(d.clima) + "</dd><dt>Se chover</dt><dd>" + x(d.chuva) + "</dd><dt>Dica</dt><dd>" + x(d.dica) + "</dd><dt>Documentos</dt><dd>" +
       (nac(d) ? "Documento oficial com foto." : x(d.documentos) + ' Confirme antes de comprar no <a target="_blank" rel="noopener noreferrer" href="https://www.gov.br/mre/pt-br/assuntos/portal-consular">Portal Consular</a>' + (d.pais === "México" ? ' e no <a target="_blank" rel="noopener noreferrer" href="https://visaelectronica.sre.gob.mx/">site oficial do visto mexicano</a>' : "") + ".") + "</dd></dl></section></div>" +
       '<aside class="conta"><span>Total estimado para os dois</span><div class="grande">' + (i.total == null ? "Falta a passagem" : rs(i.total)) + "</div>" + (i.total == null ? "" : "<div>" + rs(i.total / 2) + " por pessoa</div>") + selo(i.total) + '<div style="margin-top:16px">' + barra(i) + "</div><table>" +
-      tr("Passagens", v ? "Ida e volta de " + x(AERO[rota[0]] || rota[0]) + (v.companhias.length ? ", " + x(v.companhias.slice(0, 3).join(", ")) : "") + ". Consultado em " + hora(v.quando) + "." + mov + (v.velho ? " <b>Preço antigo: precisa ser revalidado.</b>" : "") + (n !== noitesVoo ? " Cotado para " + dia(ida) + " a " + dia(data(C.volta)) + "." : "") : "Ainda não encontrado", i.voo) +
+      tr("Passagens", v ? "Ida e volta de " + x(AERO[rota[0]] || rota[0]) + (v.companhias.length ? ", " + x(cias(v)) : "") + ". Consultado em " + hora(v.quando) + "." + mov + (v.velho ? " <b>Preço antigo: precisa ser revalidado.</b>" : "") + (n !== noitesVoo ? " Cotado para " + dia(ida) + " a " + dia(data(C.volta)) + "." : "") : "Ainda não encontrado", i.voo) +
       tr("Hotel", n + " noites" + (d.hotel.total && !est.estilo && n === noitesVoo ? ", " + x(d.hotel.nome) : ", estimado"), i.hotel) + tr("Comida", (n + 1) + " dias, estimado", i.comida) + tr("Passeios", "Estimado", i.passeios) + tr("Transporte no destino", "Estimado", i.transporte) + tr(x(C.cidade_origem) + " ao aeroporto", "Ida e volta, estimado", i.aeroporto) + tr("Seguro-viagem", "Estimado", i.seguro) + (i.documentos ? tr("Visto", "Estimado", i.documentos) : "") + tr("Reserva para imprevistos", "5% dos gastos da viagem", i.reserva) + "</table>" +
       '<a class="botao" target="_blank" rel="noopener noreferrer" href="' + linkVoo(d) + '">Comprar passagem</a><a class="botao" target="_blank" rel="noopener noreferrer" href="' + linkHotel(d) + '">Reservar hotel</a><a class="botao claro" target="_blank" rel="noopener noreferrer" href="' + x(gf) + '">Comparar no Google Flights</a><a class="botao zap" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text=' + encodeURIComponent(mensagem(d, c)) + '">Enviar no WhatsApp</a></aside></main>' + rodape();
   }
@@ -128,7 +129,7 @@
     var i = c.itens, v = c.voo, t = v && v.trajeto || {}, r = (v ? v.rota : d.aeroportos[0]).split("-"), base = C.endereco + "/";
     function ddmm(k) { return k.toISOString().slice(8, 10) + "/" + k.toISOString().slice(5, 7); }
     return emoji(d) + " *" + d.nome + "*\n_" + d.frase + "_\n\n✈️ *Passagem de ida e volta*\nIda " + ddmm(ida) + ": " + (t.ida ? lado(t.ida) : r[0] + " → " + r[1]) + "\nVolta " + ddmm(data(C.volta)) + ": " + (t.volta ? lado(t.volta) : r[1] + " → " + r[0]) +
-      "\n" + (v ? rs(v.preco) + " o casal" + (v.companhias.length ? ", " + v.companhias.join(" e ") : "") : "Falta o preço") + (C.endereco ? "\n🎫 Comprar: " + base + linkVoo(d) : "") +
+      "\n" + (v ? rs(v.preco) + " o casal" + (v.companhias.length ? ", " + cias(v) : "") : "Falta o preço") + (C.endereco ? "\n🎫 Comprar: " + base + linkVoo(d) : "") +
       "\n\n🏨 *" + d.hotel.nome + "*" + (d.hotel.nota ? " (nota " + d.hotel.nota + ")" : "") + "\n" + rs(i.hotel) + " por " + est.noites + " noites" + (d.hotel.total && !est.estilo && est.noites === noitesVoo ? "" : ", estimado") + (C.endereco ? "\n🛏️ Reservar: " + base + linkHotel(d) : "") +
       "\n\n🌴 *O que fazer lá*\n" + d.fazer.slice(0, 3).map(function (f) { return "• " + f; }).join("\n") +
       "\n\n🍽️ Comida: " + rs(i.comida) + "\n🎟️ Passeios: " + rs(i.passeios) + "\n🚗 Transporte e outros: " + rs(i.terra - i.hotel - i.comida - i.passeios) + "\n\n💰 *Total do casal: " + (i.total == null ? "falta a passagem" : rs(i.total)) + "*" +
