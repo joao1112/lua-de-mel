@@ -2,9 +2,9 @@ name: Pesquisa e site
 
 on:
   schedule:
-    # Horario de Brasilia: 10h07, 10h27, 16h07 e 16h27.
-    # A segunda tentativa so pesquisa se a primeira nao rodou.
-    - cron: "7,27 13,19 * * *"
+    # Horario de Brasilia: 10h e 16h, aos minutos 07, 22, 37 e 52.
+    # O GitHub atrasa as vezes: as outras tentativas so pesquisam se a primeira nao rodou.
+    - cron: "7,22,37,52 13,19 * * *"
   push:
     branches: [main]
   workflow_dispatch:
