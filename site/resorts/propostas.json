@@ -1,72 +1,196 @@
 {
  "teto_de_envio": 7000,
- "atualizado": "2026-12-30T14:14:30.836656-03:00",
- "fora": {
-  "japaratinga": "sem preço de resort",
-  "enotel": "sem preço de resort",
-  "summerville": "sem preço de resort",
-  "porto-seguro-praia": "sem preço de resort",
-  "iberostar-bahia": "sem preço de resort",
-  "ocean-palace": "sem preço de resort",
-  "vila-gale-cumbuco": "sem preço de resort",
-  "riu-cancun": "sem preço de resort",
-  "iberostar-cancun": "sem preço de resort",
-  "decameron-cartagena": "sem preço de resort",
-  "dreams-karibana": "sem preço de resort",
-  "decameron-isleno": "sem preço de resort",
-  "punta-sal": "sem preço de resort",
-  "los-pinos": "sem preço de resort",
-  "colonia-west": "sem preço de resort"
- },
+ "atualizado": "2026-12-30T14:46:28.526100-03:00",
+ "fora": {},
  "propostas": {
-  "salinas-maragogi": {
-   "nome": "Salinas Maragogi",
-   "lugar": "Maragogi, Alagoas",
-   "total": 18623,
-   "foto": "site/resorts/fotos/salinas-maragogi.jpg",
-   "resort_visto": "2026-12-30T14:14:28.644260-03:00",
-   "voo_visto": "2026-12-30T13:21:12.058704-03:00",
-   "texto": "🇧🇷 *Salinas Maragogi*, Maragogi, Alagoas\n_À beira-mar, na terra das piscinas naturais._\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 05:00 → REC 08:00, direto\nVolta 15/05: REC 12:50 → CGH 16:10, direto\nR$ 1.720 o casal, Azul\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/salinas-maragogi.html\n\n🏨 *Resort com tudo incluso* (nota 4,7 de 5, 9.241 avaliações)\nR$ 15.573 por 6 noites\n🍹 Café, almoço, jantar, petiscos e bebidas\n🏊 10 piscinas\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/salinas-maragogi.html\n\n🌴 *O que aproveitar lá*\n• Piscinas e praia do resort\n• Bares e restaurantes à vontade\n• Galés de Maragogi, passeio à parte\n\n🍽️ Comida e bebida: já inclusas\n🚗 Transfer e outros: R$ 1.330\n\n💰 *Total do casal: R$ 18.623*\n⚠️ Passa R$ 13.623 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/salinas-maragogi.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativas. Confirme o \"tudo incluso\" antes de pagar. Foto da região: MTur Destinos, domínio público._",
+  "big-valley": {
+   "nome": "Big Valley Hotel Fazenda",
+   "lugar": "Monte Alegre do Sul, SP",
+   "total": 3750,
+   "foto": "site/resorts/fotos/big-valley.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": null,
+   "texto": "🇧🇷 *Big Valley Hotel Fazenda*\n_Sossego de fazenda no Circuito das Águas Paulista._\n📍 Monte Alegre do Sul, SP\n\n🚗 *Indo de carro, sem passagem*\nIda 09/05 e volta 15/05, cerca de 3h30 de Taubaté\nR$ 400 de combustível e pedágio, estimado\n\n🏨 *Café, almoço e jantar inclusos* (nota 7,9, 327 avaliações)\nR$ 3.350 por 6 noites, com piscina\n🥤 Bebidas à parte\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/big-valley.html\n\n🌴 *O que aproveitar lá*\n• Piscina do hotel\n• Centrinho de Monte Alegre do Sul\n• Teleférico de Serra Negra, à parte\n\n💰 *Total do casal: R$ 3.750*\n✅ Cabe nos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/big-valley.html\n\n_Hotel visto em 30/12/2026, na Booking. Confirme as refeições ao reservar. Foto da região: Felipe Micaroni Lalli, CC BY-SA 4.0._",
+   "enviar": true
+  },
+  "terra-dos-sonhos": {
+   "nome": "Hotel Fazenda Terra dos Sonhos",
+   "lugar": "Bueno Brandão, MG",
+   "total": 4201,
+   "foto": "site/resorts/fotos/terra-dos-sonhos.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": null,
+   "texto": "🇧🇷 *Hotel Fazenda Terra dos Sonhos*\n_Fazenda na terra das cachoeiras, no sul de Minas._\n📍 Bueno Brandão, MG\n\n🚗 *Indo de carro, sem passagem*\nIda 09/05 e volta 15/05, cerca de 3h30 de Taubaté\nR$ 400 de combustível e pedágio, estimado\n\n🏨 *Café, almoço e jantar inclusos* (nota 8,4, 357 avaliações)\nR$ 3.801 por 6 noites, com piscina\n🥤 Bebidas à parte\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/terra-dos-sonhos.html\n\n🌴 *O que aproveitar lá*\n• Piscina do hotel\n• Cachoeiras de Bueno Brandão\n• Comida mineira no almoço e no jantar\n\n💰 *Total do casal: R$ 4.201*\n✅ Cabe nos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/terra-dos-sonhos.html\n\n_Hotel visto em 30/12/2026, na Booking. Confirme as refeições ao reservar. Foto da região: Joao Carlos Medau, CC BY 2.0._",
+   "enviar": true
+  },
+  "portal-dos-sonhos": {
+   "nome": "Hotel Fazenda Portal dos Sonhos",
+   "lugar": "Socorro, SP",
+   "total": 4273,
+   "foto": "site/resorts/fotos/portal-dos-sonhos.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": null,
+   "texto": "🇧🇷 *Hotel Fazenda Portal dos Sonhos*\n_Serra, verde e descanso em Socorro._\n📍 Socorro, SP\n\n🚗 *Indo de carro, sem passagem*\nIda 09/05 e volta 15/05, cerca de 3h15 de Taubaté\nR$ 400 de combustível e pedágio, estimado\n\n🏨 *Café, almoço e jantar inclusos* (nota 8,3, 184 avaliações)\nR$ 3.873 por 6 noites, com piscina\n🥤 Bebidas à parte\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/portal-dos-sonhos.html\n\n🌴 *O que aproveitar lá*\n• Piscina do hotel\n• Mirantes da serra de Socorro\n• Rafting no Rio do Peixe, à parte\n\n💰 *Total do casal: R$ 4.273*\n✅ Cabe nos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/portal-dos-sonhos.html\n\n_Hotel visto em 30/12/2026, na Booking. Confirme as refeições ao reservar. Foto da região: Joao Carlos Medau, CC BY 2.0._",
+   "enviar": true
+  },
+  "colina-dos-sonhos": {
+   "nome": "Hotel Fazenda Colina dos Sonhos",
+   "lugar": "Socorro, SP",
+   "total": 4622,
+   "foto": "site/resorts/fotos/colina-dos-sonhos.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": null,
+   "texto": "🇧🇷 *Hotel Fazenda Colina dos Sonhos*\n_Fazenda com quase 2 mil avaliações, na serra de Socorro._\n📍 Socorro, SP\n\n🚗 *Indo de carro, sem passagem*\nIda 09/05 e volta 15/05, cerca de 3h15 de Taubaté\nR$ 400 de combustível e pedágio, estimado\n\n🏨 *Café, almoço e jantar inclusos* (nota 8,4, 1.998 avaliações)\nR$ 4.222 por 6 noites, com piscina\n🥤 Bebidas à parte\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/colina-dos-sonhos.html\n\n🌴 *O que aproveitar lá*\n• Piscina do hotel\n• Vida de fazenda e bichos\n• Rafting no Rio do Peixe, à parte\n\n💰 *Total do casal: R$ 4.622*\n✅ Cabe nos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/colina-dos-sonhos.html\n\n_Hotel visto em 30/12/2026, na Booking. Confirme as refeições ao reservar. Foto da região: Luiz Pantoja, CC BY 2.0._",
+   "enviar": true
+  },
+  "village-montana": {
+   "nome": "Hotel Fazenda Village Montana",
+   "lugar": "Socorro, SP",
+   "total": 4980,
+   "foto": "site/resorts/fotos/village-montana.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": null,
+   "texto": "🇧🇷 *Hotel Fazenda Village Montana*\n_Clima de montanha e comida caseira._\n📍 Socorro, SP\n\n🚗 *Indo de carro, sem passagem*\nIda 09/05 e volta 15/05, cerca de 3h15 de Taubaté\nR$ 400 de combustível e pedágio, estimado\n\n🏨 *Café, almoço e jantar inclusos* (nota 8,6, 640 avaliações)\nR$ 4.580 por 6 noites, com piscina\n🥤 Bebidas à parte\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/village-montana.html\n\n🌴 *O que aproveitar lá*\n• Piscina do hotel\n• Mirantes da serra de Socorro\n• Comida caseira nas três refeições\n\n💰 *Total do casal: R$ 4.980*\n✅ Cabe nos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/village-montana.html\n\n_Hotel visto em 30/12/2026, na Booking. Confirme as refeições ao reservar. Foto da região: Isack Ryuji Minowa, CC BY-SA 3.0._",
+   "enviar": true
+  },
+  "chales-de-minas": {
+   "nome": "Chalés de Minas Hotel Fazenda",
+   "lugar": "Caxambu, MG",
+   "total": 5000,
+   "foto": "site/resorts/fotos/chales-de-minas.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": null,
+   "texto": "🇧🇷 *Chalés de Minas Hotel Fazenda*\n_Chalés perto do Parque das Águas de Caxambu._\n📍 Caxambu, MG\n\n🚗 *Indo de carro, sem passagem*\nIda 09/05 e volta 15/05, cerca de 3h de Taubaté\nR$ 350 de combustível e pedágio, estimado\n\n🏨 *Café, almoço e jantar inclusos* (nota 9,3, 43 avaliações)\nR$ 4.650 por 6 noites, com piscina\n🥤 Bebidas à parte\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/chales-de-minas.html\n\n🌴 *O que aproveitar lá*\n• Piscina do hotel\n• Parque das Águas de Caxambu\n• Comida mineira no almoço e no jantar\n\n💰 *Total do casal: R$ 5.000*\n✅ Cabe nos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/chales-de-minas.html\n\n_Hotel visto em 30/12/2026, na Booking. Confirme as refeições ao reservar. Foto da região: Paulo JC Nogueira, CC BY-SA 3.0._",
+   "enviar": true
+  },
+  "campo-dos-sonhos": {
+   "nome": "Hotel Fazenda Campo dos Sonhos",
+   "lugar": "Socorro, SP",
+   "total": 5298,
+   "foto": "site/resorts/fotos/campo-dos-sonhos.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": null,
+   "texto": "🇧🇷 *Hotel Fazenda Campo dos Sonhos*\n_Fazenda, natureza e boa comida em Socorro._\n📍 Socorro, SP\n\n🚗 *Indo de carro, sem passagem*\nIda 09/05 e volta 15/05, cerca de 3h15 de Taubaté\nR$ 400 de combustível e pedágio, estimado\n\n🏨 *Café, almoço e jantar inclusos* (nota 8,8, 396 avaliações)\nR$ 4.898 por 6 noites, com piscina\n🥤 Bebidas à parte\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/campo-dos-sonhos.html\n\n🌴 *O que aproveitar lá*\n• Piscina do hotel\n• Vida de fazenda e cavalos\n• Tirolesa e aventura, à parte\n\n💰 *Total do casal: R$ 5.298*\n⚠️ Passa R$ 298 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/campo-dos-sonhos.html\n\n_Hotel visto em 30/12/2026, na Booking. Confirme as refeições ao reservar. Foto da região: Isack Ryuji Minowa, CC BY-SA 3.0._",
+   "enviar": true
+  },
+  "vale-da-cachoeira": {
+   "nome": "Hotel Fazenda Vale da Cachoeira",
+   "lugar": "Serra Negra, SP",
+   "total": 5412,
+   "foto": "site/resorts/fotos/vale-da-cachoeira.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": null,
+   "texto": "🇧🇷 *Hotel Fazenda Vale da Cachoeira*\n_Cachoeira dentro do hotel e nota 9,2 na Booking._\n📍 Serra Negra, SP\n\n🚗 *Indo de carro, sem passagem*\nIda 09/05 e volta 15/05, cerca de 3h30 de Taubaté\nR$ 400 de combustível e pedágio, estimado\n\n🏨 *Café, almoço e jantar inclusos* (nota 9,2, 937 avaliações)\nR$ 5.012 por 6 noites, com piscina\n🥤 Bebidas à parte\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/vale-da-cachoeira.html\n\n🌴 *O que aproveitar lá*\n• Piscinas do hotel\n• Cachoeira dentro da propriedade\n• Teleférico de Serra Negra, à parte\n\n💰 *Total do casal: R$ 5.412*\n⚠️ Passa R$ 412 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/vale-da-cachoeira.html\n\n_Hotel visto em 30/12/2026, na Booking. Confirme as refeições ao reservar. Foto da região: Luiz Pantoja, CC BY 2.0._",
+   "enviar": true
+  },
+  "santa-maria": {
+   "nome": "Hotel Fazenda Santa Maria",
+   "lugar": "Serra Negra, SP",
+   "total": 5959,
+   "foto": "site/resorts/fotos/santa-maria.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": null,
+   "texto": "🇧🇷 *Hotel Fazenda Santa Maria*\n_Fazenda bem avaliada no Circuito das Águas Paulista._\n📍 Serra Negra, SP\n\n🚗 *Indo de carro, sem passagem*\nIda 09/05 e volta 15/05, cerca de 3h30 de Taubaté\nR$ 400 de combustível e pedágio, estimado\n\n🏨 *Café, almoço e jantar inclusos* (nota 9,0, 367 avaliações)\nR$ 5.559 por 6 noites, com piscina\n🥤 Bebidas à parte\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/santa-maria.html\n\n🌴 *O que aproveitar lá*\n• Piscina do hotel\n• Vida de fazenda\n• Teleférico de Serra Negra, à parte\n\n💰 *Total do casal: R$ 5.959*\n⚠️ Passa R$ 959 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/santa-maria.html\n\n_Hotel visto em 30/12/2026, na Booking. Confirme as refeições ao reservar. Foto da região: Luiz Pantoja, CC BY 2.0._",
+   "enviar": true
+  },
+  "guarany": {
+   "nome": "Guarany Eco Resort",
+   "lugar": "Monte Sião, MG",
+   "total": 6030,
+   "foto": "site/resorts/fotos/guarany.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": null,
+   "texto": "🇧🇷 *Guarany Eco Resort*\n_Eco resort na capital das malhas._\n📍 Monte Sião, MG\n\n🚗 *Indo de carro, sem passagem*\nIda 09/05 e volta 15/05, cerca de 3h30 de Taubaté\nR$ 400 de combustível e pedágio, estimado\n\n🏨 *Café, almoço e jantar inclusos* (nota 8,8, 594 avaliações)\nR$ 5.630 por 6 noites, com piscina\n🥤 Bebidas à parte\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/guarany.html\n\n🌴 *O que aproveitar lá*\n• Piscina do resort\n• Compras de malhas em Monte Sião\n• Refeições no restaurante do resort\n\n💰 *Total do casal: R$ 6.030*\n⚠️ Passa R$ 1.030 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/guarany.html\n\n_Hotel visto em 30/12/2026, na Booking. Confirme as refeições ao reservar. Foto da região: Paulo Carmona Sanches Neto, CC BY-SA 4.0._",
+   "enviar": true
+  },
+  "vilage-inn": {
+   "nome": "Vilage Inn Poços de Caldas",
+   "lugar": "Poços de Caldas, MG",
+   "total": 5007,
+   "foto": "site/resorts/fotos/vilage-inn.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": null,
+   "texto": "🇧🇷 *Vilage Inn Poços de Caldas*\n_Tudo incluso na serra, indo de carro._\n📍 Poços de Caldas, MG\n\n🚗 *Indo de carro, sem passagem*\nIda 09/05 e volta 12/05, cerca de 4h30 de Taubaté\nR$ 500 de combustível e pedágio, estimado\n\n🏨 *Tudo incluso, com bebida* (nota 8,6, 1.011 avaliações)\nR$ 4.507 por 3 noites, com piscina\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/vilage-inn.html\n\n🌴 *O que aproveitar lá*\n• Piscinas do hotel\n• Bar e refeições à vontade\n• Cristo e vista de Poços de Caldas\n\n💰 *Total do casal: R$ 5.007*\n⚠️ Passa R$ 7 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/vilage-inn.html\n\n_Hotel visto em 30/12/2026, na Booking. Confirme as refeições ao reservar. Foto da região: Sturm, CC BY-SA 4.0._",
+   "enviar": true
+  },
+  "golden-park": {
+   "nome": "Golden Park Poços de Caldas",
+   "lugar": "Poços de Caldas, MG",
+   "total": 5431,
+   "foto": "site/resorts/fotos/golden-park.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": null,
+   "texto": "🇧🇷 *Golden Park Poços de Caldas*\n_Tudo incluso e vista para a serra._\n📍 Poços de Caldas, MG\n\n🚗 *Indo de carro, sem passagem*\nIda 09/05 e volta 12/05, cerca de 4h30 de Taubaté\nR$ 500 de combustível e pedágio, estimado\n\n🏨 *Tudo incluso, com bebida* (nota 8,7, 704 avaliações)\nR$ 4.931 por 3 noites, com piscina\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/golden-park.html\n\n🌴 *O que aproveitar lá*\n• Piscinas do hotel\n• Bar e refeições à vontade\n• Cristo e vista de Poços de Caldas\n\n💰 *Total do casal: R$ 5.431*\n⚠️ Passa R$ 431 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/golden-park.html\n\n_Hotel visto em 30/12/2026, na Booking. Confirme as refeições ao reservar. Foto da região: Yara Carvalho, CC BY-SA 4.0._",
+   "enviar": true
+  },
+  "cassino-pocos": {
+   "nome": "Cassino Resort Poços de Caldas",
+   "lugar": "Poços de Caldas, MG",
+   "total": 5518,
+   "foto": "site/resorts/fotos/cassino-pocos.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": null,
+   "texto": "🇧🇷 *Cassino Resort Poços de Caldas*\n_Resort com tudo incluso no sul de Minas._\n📍 Poços de Caldas, MG\n\n🚗 *Indo de carro, sem passagem*\nIda 09/05 e volta 12/05, cerca de 4h30 de Taubaté\nR$ 500 de combustível e pedágio, estimado\n\n🏨 *Tudo incluso, com bebida* (nota 8,4, 607 avaliações)\nR$ 5.018 por 3 noites, com piscina\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/cassino-pocos.html\n\n🌴 *O que aproveitar lá*\n• Piscinas do resort\n• Bar e refeições à vontade\n• Cristo e vista de Poços de Caldas\n\n💰 *Total do casal: R$ 5.518*\n⚠️ Passa R$ 518 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/cassino-pocos.html\n\n_Hotel visto em 30/12/2026, na Booking. Confirme as refeições ao reservar. Foto da região: Sturm, CC BY-SA 4.0._",
+   "enviar": true
+  },
+  "el-aram-cabo": {
+   "nome": "El Aram Beach Cabo",
+   "lugar": "Cabo de Santo Agostinho, PE",
+   "total": 5753,
+   "foto": "site/resorts/fotos/el-aram-cabo.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": "2026-12-30T14:45:38.896617-03:00",
+   "texto": "🇧🇷 *El Aram Beach Cabo*\n_Praia com tudo incluso, perto do Recife._\n📍 Cabo de Santo Agostinho, PE\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 05:00 → REC 08:00, direto\nVolta 12/05: REC 12:50 → CGH 16:10, direto\nR$ 1.720 o casal, Azul\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/el-aram-cabo.html\n\n🏨 *Tudo incluso, com bebida* (nota 8,1, 102 avaliações)\nR$ 3.403 por 3 noites, com piscina\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/el-aram-cabo.html\n\n🌴 *O que aproveitar lá*\n• Piscina do resort\n• Bar e refeições à vontade\n• Praia de Calhetas, à parte\n\n🚗 Transfer e outros: R$ 630\n\n💰 *Total do casal: R$ 5.753*\n⚠️ Passa R$ 753 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/el-aram-cabo.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026, na Booking. Transfer é estimativa. Confirme as refeições ao reservar. Foto da região: ZitoJúnior, CC BY-SA 4.0._",
+   "enviar": true
+  },
+  "vila-do-mar": {
+   "nome": "GoldMen Vila do Mar",
+   "lugar": "Natal, RN",
+   "total": 6052,
+   "foto": "site/resorts/fotos/vila-do-mar.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": "2026-12-30T14:45:45.647552-03:00",
+   "texto": "🇧🇷 *GoldMen Vila do Mar*\n_De frente para o mar, na Via Costeira._\n📍 Natal, RN\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 22:20 → NAT 01:35 (dia seguinte), direto\nVolta 12/05: NAT 12:25 → CGH 17:50, 1 parada\nR$ 2.243 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/vila-do-mar.html\n\n🏨 *Tudo incluso, com bebida* (nota 8,1, 665 avaliações)\nR$ 3.219 por 3 noites, com piscina\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/vila-do-mar.html\n\n🌴 *O que aproveitar lá*\n• Piscina do hotel\n• Bar e refeições à vontade\n• Praia da Via Costeira\n\n🚗 Transfer e outros: R$ 590\n\n💰 *Total do casal: R$ 6.052*\n⚠️ Passa R$ 1.052 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/vila-do-mar.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026, na Booking. Transfer é estimativa. Confirme as refeições ao reservar. Foto da região: Aléx Régis, MTur Destinos, uso com crédito._",
+   "enviar": true
+  },
+  "marsol": {
+   "nome": "Marsol Beach Resort",
+   "lugar": "Natal, RN",
+   "total": 6169,
+   "foto": "site/resorts/fotos/marsol.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": "2026-12-30T14:45:45.647552-03:00",
+   "texto": "🇧🇷 *Marsol Beach Resort*\n_Resort pé na areia em Natal._\n📍 Natal, RN\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 22:20 → NAT 01:35 (dia seguinte), direto\nVolta 12/05: NAT 12:25 → CGH 17:50, 1 parada\nR$ 2.243 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/marsol.html\n\n🏨 *Tudo incluso, com bebida* (nota 8,0, 736 avaliações)\nR$ 3.336 por 3 noites, com piscina\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/marsol.html\n\n🌴 *O que aproveitar lá*\n• Piscina do resort\n• Bar e refeições à vontade\n• Morro do Careca, em Ponta Negra\n\n🚗 Transfer e outros: R$ 590\n\n💰 *Total do casal: R$ 6.169*\n⚠️ Passa R$ 1.169 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/marsol.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026, na Booking. Transfer é estimativa. Confirme as refeições ao reservar. Foto da região: MTur Destinos, domínio público._",
+   "enviar": true
+  },
+  "imira": {
+   "nome": "El Aram Imirá Beach Resort",
+   "lugar": "Natal, RN",
+   "total": 6582,
+   "foto": "site/resorts/fotos/imira.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": "2026-12-30T14:45:45.647552-03:00",
+   "texto": "🇧🇷 *El Aram Imirá Beach Resort*\n_Um dos mais conhecidos da Via Costeira._\n📍 Natal, RN\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 22:20 → NAT 01:35 (dia seguinte), direto\nVolta 12/05: NAT 12:25 → CGH 17:50, 1 parada\nR$ 2.243 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/imira.html\n\n🏨 *Tudo incluso, com bebida* (nota 8,1, 1.589 avaliações)\nR$ 3.749 por 3 noites, com piscina\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/imira.html\n\n🌴 *O que aproveitar lá*\n• Piscina do resort\n• Bar e refeições à vontade\n• Dunas de Genipabu, à parte\n\n🚗 Transfer e outros: R$ 590\n\n💰 *Total do casal: R$ 6.582*\n⚠️ Passa R$ 1.582 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/imira.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026, na Booking. Transfer é estimativa. Confirme as refeições ao reservar. Foto da região: Jjunoo, CC BY-SA 4.0._",
+   "enviar": true
+  },
+  "coroa-vermelha": {
+   "nome": "Coroa Vermelha Beach",
+   "lugar": "Porto Seguro, BA",
+   "total": 7023,
+   "foto": "site/resorts/fotos/coroa-vermelha.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": "2026-12-30T14:45:51.188790-03:00",
+   "texto": "🇧🇷 *Coroa Vermelha Beach*\n_Praia calma e tudo incluso no sul da Bahia._\n📍 Porto Seguro, BA\n\n✈️ *Passagem de ida e volta*\nIda 09/05: VCP 06:05 → BPS 07:55, direto\nVolta 12/05: BPS 09:00 → VCP 11:05, direto\nR$ 1.977 o casal, Azul\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/coroa-vermelha.html\n\n🏨 *Tudo incluso, com bebida* (nota 8,7, 631 avaliações)\nR$ 4.476 por 3 noites, com piscina\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/coroa-vermelha.html\n\n🌴 *O que aproveitar lá*\n• Piscina do hotel\n• Bar e refeições à vontade\n• Praia de Coroa Vermelha\n\n🚗 Transfer e outros: R$ 570\n\n💰 *Total do casal: R$ 7.023*\n⚠️ Passa R$ 2.023 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/coroa-vermelha.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026, na Booking. Transfer é estimativa. Confirme as refeições ao reservar. Foto da região: Beto Quissak, CC BY-SA 4.0._",
    "enviar": false
   },
-  "salinas-maceio": {
-   "nome": "Salinas Maceió",
-   "lugar": "Maceió, Alagoas",
-   "total": 16164,
-   "foto": "site/resorts/fotos/salinas-maceio.jpg",
-   "resort_visto": "2026-12-30T14:14:28.816235-03:00",
-   "voo_visto": "2026-12-30T13:21:06.053756-03:00",
-   "texto": "🇧🇷 *Salinas Maceió*, Maceió, Alagoas\n_Na Praia de Ipioca, no litoral norte de Maceió._\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 09:30 → MCZ 12:20, direto\nVolta 15/05: MCZ 04:40 → VCP 10:40, 1 parada\nR$ 2.603 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/salinas-maceio.html\n\n🏨 *Resort com tudo incluso* (nota 4,7 de 5, 6.101 avaliações)\nR$ 12.731 por 6 noites\n🍹 Café, almoço, jantar, petiscos e bebidas\n🏊 Piscinas no resort\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/salinas-maceio.html\n\n🌴 *O que aproveitar lá*\n• Piscinas de frente para o mar\n• Praia de Ipioca\n• Bares e jantar no resort\n\n🍽️ Comida e bebida: já inclusas\n🚗 Transfer e outros: R$ 830\n\n💰 *Total do casal: R$ 16.164*\n⚠️ Passa R$ 11.164 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/salinas-maceio.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativas. Confirme o \"tudo incluso\" antes de pagar. Foto da região: Marinelson Almeida, CC BY 2.0._",
-   "enviar": false
-  },
-  "la-torre": {
-   "nome": "La Torre Resort",
-   "lugar": "Porto Seguro, Bahia",
-   "total": 12725,
-   "foto": "site/resorts/fotos/la-torre.jpg",
-   "resort_visto": "2026-12-30T14:14:29.260219-03:00",
-   "voo_visto": "2026-12-30T13:21:18.699213-03:00",
-   "texto": "🇧🇷 *La Torre Resort*, Porto Seguro, Bahia\n_Perto do aeroporto e de frente para a Praia do Mutá._\n\n✈️ *Passagem de ida e volta*\nIda 09/05: VCP 06:05 → BPS 07:55, direto\nVolta 15/05: BPS 17:10 → CGH 19:20, direto\nR$ 1.685 o casal, Azul\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/la-torre.html\n\n🏨 *Resort com tudo incluso* (nota 4,7 de 5, 10.936 avaliações)\nR$ 10.470 por 6 noites\n🍹 Café, almoço, jantar, petiscos e bebidas\n🏊 6 piscinas\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/la-torre.html\n\n🌴 *O que aproveitar lá*\n• 6 piscinas\n• Praia do Mutá\n• Restaurantes e pizzaria do resort\n\n🍽️ Comida e bebida: já inclusas\n🚗 Transfer e outros: R$ 570\n\n💰 *Total do casal: R$ 12.725*\n⚠️ Passa R$ 7.725 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/la-torre.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativas. Confirme o \"tudo incluso\" antes de pagar. Foto da região: MTur Destinos, domínio público._",
-   "enviar": false
-  },
-  "cana-brava": {
-   "nome": "Cana Brava Resort",
-   "lugar": "Ilhéus, Bahia",
-   "total": 13609,
-   "foto": "site/resorts/fotos/cana-brava.jpg",
-   "resort_visto": "2026-12-30T14:14:29.507653-03:00",
-   "voo_visto": "2026-12-30T13:21:23.630764-03:00",
-   "texto": "🇧🇷 *Cana Brava Resort*, Ilhéus, Bahia\n_Coqueiros e praia longa ao sul de Ilhéus._\n\n✈️ *Passagem de ida e volta*\nIda 09/05: CGH 10:00 → IOS 12:05, direto\nVolta 15/05: IOS 10:35 → GRU 12:45, direto\nR$ 1.916 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/cana-brava.html\n\n🏨 *Resort com tudo incluso* (nota 4,7 de 5, 18.440 avaliações)\nR$ 10.963 por 6 noites\n🍹 Café, almoço, jantar, petiscos e bebidas\n🏊 Piscina no resort\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/cana-brava.html\n\n🌴 *O que aproveitar lá*\n• Piscina do resort\n• Praia de coqueiros\n• Restaurantes e bares\n\n🍽️ Comida e bebida: já inclusas\n🚗 Transfer e outros: R$ 730\n\n💰 *Total do casal: R$ 13.609*\n⚠️ Passa R$ 8.609 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/cana-brava.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativas. Confirme o \"tudo incluso\" antes de pagar. Foto da região: Denise Mayumi, CC BY 2.0._",
-   "enviar": false
-  },
-  "imbassai": {
-   "nome": "Grand Palladium Imbassaí",
-   "lugar": "Imbassaí, Bahia",
-   "total": 13315,
-   "foto": "site/resorts/fotos/imbassai.jpg",
-   "resort_visto": "2026-12-30T14:14:29.643864-03:00",
-   "voo_visto": "2026-12-30T13:21:29.541638-03:00",
-   "texto": "🇧🇷 *Grand Palladium Imbassaí*, Imbassaí, Bahia\n_Vários restaurantes entre a mata, o rio e o mar._\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 12:25 → SSA 14:40, direto\nVolta 15/05: SSA 14:30 → GRU 22:15, 1 parada\nR$ 1.159 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/imbassai.html\n\n🏨 *Resort com tudo incluso* (nota 4,8 de 5, 61.544 avaliações)\nR$ 11.026 por 6 noites\n🍹 Café, almoço, jantar, petiscos e bebidas\n🏊 Piscinas no resort\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/imbassai.html\n\n🌴 *O que aproveitar lá*\n• Piscinas do resort\n• Trilha entre o rio e o mar\n• Restaurantes à vontade\n\n🍽️ Comida e bebida: já inclusas\n🚗 Transfer e outros: R$ 1.130\n\n💰 *Total do casal: R$ 13.315*\n⚠️ Passa R$ 8.315 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/imbassai.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativas. Confirme o \"tudo incluso\" antes de pagar. Foto da região: Samory Pereira Santos, CC BY-SA 4.0._",
+  "psp-resort": {
+   "nome": "PSP Resort Porto Seguro",
+   "lugar": "Porto Seguro, BA",
+   "total": 7044,
+   "foto": "site/resorts/fotos/psp-resort.jpg",
+   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "voo_visto": "2026-12-30T14:45:51.188790-03:00",
+   "texto": "🇧🇷 *PSP Resort Porto Seguro*\n_Resort com tudo incluso em Porto Seguro._\n📍 Porto Seguro, BA\n\n✈️ *Passagem de ida e volta*\nIda 09/05: VCP 06:05 → BPS 07:55, direto\nVolta 12/05: BPS 09:00 → VCP 11:05, direto\nR$ 1.977 o casal, Azul\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/psp-resort.html\n\n🏨 *Tudo incluso, com bebida* (nota 7,9, 270 avaliações)\nR$ 4.497 por 3 noites, com piscina\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/psp-resort.html\n\n🌴 *O que aproveitar lá*\n• Piscina do resort\n• Bar e refeições à vontade\n• Praias de Porto Seguro\n\n🚗 Transfer e outros: R$ 570\n\n💰 *Total do casal: R$ 7.044*\n⚠️ Passa R$ 2.044 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/psp-resort.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026, na Booking. Transfer é estimativa. Confirme as refeições ao reservar. Foto da região: MTur Destinos, domínio público._",
    "enviar": false
   }
  }
