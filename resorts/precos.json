@@ -1,45 +1,33 @@
 {
  "SAO-REC": {
-  "preco": 1720.0,
-  "quando": "2026-12-30T14:45:38.896617-03:00",
+  "preco": 1664.0,
+  "quando": "2026-12-30T16:53:21.175334-03:00",
   "companhias": [
-   "Azul Brazilian Airlines"
+   "LATAM Chile"
   ],
   "trajeto": {
    "ida": {
-    "de": "GRU",
+    "de": "VCP",
     "para": "REC",
-    "sai": "2027-05-09T05:00",
-    "chega": "2027-05-09T08:00",
-    "paradas": 0,
+    "sai": "2027-05-09T11:25",
+    "chega": "2027-05-09T23:25",
+    "paradas": 1,
     "voos": [
-     "AD4232"
+     "LA3281",
+     "LA3496"
     ]
    },
    "volta": {
     "de": "REC",
-    "para": "CGH",
-    "sai": "2027-05-12T12:50",
-    "chega": "2027-05-12T16:10",
-    "paradas": 0,
+    "para": "VCP",
+    "sai": "2027-05-12T11:05",
+    "chega": "2027-05-12T17:15",
+    "paradas": 1,
     "voos": [
-     "AD4145"
+     "LA3348",
+     "LA3322"
     ]
    }
-  },
-  "links": [
-   {
-    "site": "Azul",
-    "url": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=GRU&c[0].std=05/09/2027&c[0].as=REC&c[1].ds=REC&c[1].std=05/12/2027&c[1].as=CGH&p[0].t=ADT&p[0].c=2&p[0].cp=false&f.dl=3&f.dr=3&cc=BRL",
-    "exato": false,
-    "codigo": "85aae608cf136802e98e33b8757a75c9"
-   }
-  ],
-  "link": {
-   "site": "Azul",
-   "url": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=GRU&c[0].std=05/09/2027&c[0].as=REC&c[1].ds=REC&c[1].std=05/12/2027&c[1].as=CGH&p[0].t=ADT&p[0].c=2&p[0].cp=false&f.dl=3&f.dr=3&cc=BRL",
-   "exato": false,
-   "codigo": "85aae608cf136802e98e33b8757a75c9"
   }
  },
  "SAO-NAT": {
