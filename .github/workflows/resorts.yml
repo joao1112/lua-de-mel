@@ -1,0 +1,52 @@
+name: Pesquisa dos resorts
+
+on:
+  schedule:
+    # Horario de Brasilia: 10h e 16h, aos minutos 12, 27, 42 e 57.
+    # O GitHub atrasa as vezes: as outras tentativas so pesquisam se a primeira nao rodou.
+    - cron: "12,27,42,57 13,19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: rotina
+
+jobs:
+  rodar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Pesquisar os resorts
+        env:
+          IGNAV_KEY: ${{ secrets.IGNAV_KEY }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: python resorts.py --auto
+      - name: Guardar precos e historico
+        run: |
+          git config user.name "rotina"
+          git config user.email "rotina@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Atualiza precos dos resorts"
+          git pull --rebase -X theirs
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: publicar
+        uses: actions/deploy-pages@v4
