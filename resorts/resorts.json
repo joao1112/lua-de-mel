@@ -1,765 +1,888 @@
 [
  {
-  "slug": "salinas-maragogi",
-  "nome": "Salinas Maragogi",
-  "busca": "Salinas Maragogi All Inclusive Resort",
-  "chave": "salinas.*maragogi",
-  "lugar": "Maragogi, Alagoas",
+  "slug": "big-valley",
+  "nome": "Big Valley Hotel Fazenda",
+  "busca": "Big Valley Hotel Fazenda, Monte Alegre do Sul, SP",
+  "chave": "big valley",
+  "booking": "big-valley-fazenda",
+  "lugar": "Monte Alegre do Sul, SP",
+  "regiao": "São Paulo",
   "pais": "Brasil",
-  "aeroportos": [
-   "SAO-MCZ",
-   "SAO-REC"
-  ],
-  "frase": "À beira-mar, na terra das piscinas naturais.",
-  "piscina": "10 piscinas",
-  "transfer": 500,
-  "chegada": "2h a 2h30 de Maceió ou Recife",
-  "foto": {
-   "arquivo": "Marco Ankosqui Praia de Maragogi Maragogi-AL (40850123031).jpg",
-   "autor": "MTur Destinos",
-   "licenca": "domínio público"
-  },
-  "documentos": null,
+  "regime": "pensao",
+  "volta": "2027-05-15",
+  "carro": 400,
+  "aeroportos": [],
+  "transfer": 0,
   "extra": 0,
-  "regiao": "Alagoas",
-  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
-  "fazer": [
-   "Piscinas e praia do resort",
-   "Bares e restaurantes à vontade",
-   "Galés de Maragogi, passeio à parte"
-  ],
-  "dica": "Consulte a tábua de marés antes de marcar as piscinas naturais.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: piscinas e praia do resort. À noite, jantar no resort",
-   "Dia de bares e restaurantes à vontade",
-   "Galés de Maragogi, passeio à parte. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "salinas-maceio",
-  "nome": "Salinas Maceió",
-  "busca": "Salinas Maceió All Inclusive Resort Ipioca",
-  "chave": "salinas.*maceio",
-  "lugar": "Maceió, Alagoas",
-  "pais": "Brasil",
-  "aeroportos": [
-   "SAO-MCZ"
-  ],
-  "frase": "Na Praia de Ipioca, no litoral norte de Maceió.",
-  "piscina": "piscinas no resort",
-  "transfer": 250,
-  "chegada": "cerca de 40 min do aeroporto",
-  "foto": {
-   "arquivo": "Praia de Pajuçara - Maceió - Alagoas (13125463894).jpg",
-   "autor": "Marinelson Almeida",
-   "licenca": "CC BY 2.0"
+  "inicial": {
+   "total": 3350,
+   "nota": 7.9,
+   "avaliacoes": 327,
+   "quando": "2026-12-30T14:35:00-03:00"
   },
-  "documentos": null,
-  "extra": 0,
-  "regiao": "Alagoas",
-  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "frase": "Sossego de fazenda no Circuito das Águas Paulista.",
   "fazer": [
-   "Piscinas de frente para o mar",
-   "Praia de Ipioca",
-   "Bares e jantar no resort"
+   "Piscina do hotel",
+   "Centrinho de Monte Alegre do Sul",
+   "Teleférico de Serra Negra, à parte"
   ],
-  "dica": "O resort fica no litoral norte, longe do centro de Maceió.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: piscinas de frente para o mar. À noite, jantar no resort",
-   "Dia de praia de Ipioca",
-   "Bares e jantar no resort. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "japaratinga",
-  "nome": "Japaratinga Lounge Resort",
-  "busca": "Japaratinga Lounge Resort All Inclusive",
-  "chave": "japaratinga.*(lounge|resort)",
-  "lugar": "Japaratinga, Alagoas",
-  "pais": "Brasil",
-  "aeroportos": [
-   "SAO-MCZ",
-   "SAO-REC"
-  ],
-  "frase": "Eleito o melhor resort do Brasil no Prêmio Melhores Destinos 2025/2026.",
-  "piscina": "várias piscinas, uma delas de correnteza",
-  "transfer": 500,
-  "chegada": "cerca de 2h30 de Maceió ou Recife",
-  "foto": {
-   "arquivo": "Praia do Salgado - Japaratinga-10 (51714826812).jpg",
-   "autor": "Otávio Nogueira",
-   "licenca": "CC BY 2.0"
-  },
+  "chegada": "cerca de 3h30 de Taubaté, de carro",
+  "dica": "Leve casaco para a noite.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio é seco na serra, com dias amenos, perto de 23 °C, e noites frias.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
   "documentos": null,
-  "extra": 0,
-  "regiao": "Alagoas",
-  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
-  "fazer": [
-   "Piscina de correnteza",
-   "Restaurantes e bares do resort",
-   "Piscinas naturais na maré baixa"
-  ],
-  "dica": "Reserve os restaurantes à la carte logo na chegada.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
   "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: piscina de correnteza. À noite, jantar no resort",
-   "Dia de restaurantes e bares do resort",
-   "Piscinas naturais na maré baixa. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "enotel",
-  "nome": "Enotel Porto de Galinhas",
-  "busca": "Enotel Porto de Galinhas All Inclusive",
-  "chave": "enotel",
-  "lugar": "Porto de Galinhas, Pernambuco",
-  "pais": "Brasil",
-  "aeroportos": [
-   "SAO-REC"
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Passeio: centrinho de Monte Alegre do Sul. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Teleférico de Serra Negra, à parte. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
   ],
-  "frase": "Resort com parque aquático na Praia do Cupe.",
-  "piscina": "piscina de ondas e rio lento",
-  "transfer": 300,
-  "chegada": "cerca de 1h do Recife",
   "foto": {
-   "arquivo": "Porto de Galinhas piscinas naturais.jpg",
-   "autor": "Jobosco",
+   "arquivo": "Monte Alegre do Sul, SP.jpg",
+   "autor": "Felipe Micaroni Lalli",
    "licenca": "CC BY-SA 4.0"
-  },
-  "documentos": null,
-  "extra": 0,
-  "regiao": "Pernambuco",
-  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
-  "fazer": [
-   "Piscina de ondas",
-   "Rio lento e toboáguas",
-   "Praia do Cupe"
-  ],
-  "dica": "Confira no hotel quais áreas do parque aquático abrem em cada dia.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: piscina de ondas. À noite, jantar no resort",
-   "Dia de rio lento e toboáguas",
-   "Praia do Cupe. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
+  }
  },
  {
-  "slug": "summerville",
-  "nome": "Summerville Resort",
-  "busca": "Summerville All Inclusive Resort Muro Alto",
-  "chave": "summerville",
-  "lugar": "Muro Alto, Pernambuco",
+  "slug": "terra-dos-sonhos",
+  "nome": "Hotel Fazenda Terra dos Sonhos",
+  "busca": "Hotel Fazenda Terra dos Sonhos, Bueno Brandão, MG",
+  "chave": "terra dos sonhos",
+  "booking": "fazenda-terra-dos-sonhos",
+  "lugar": "Bueno Brandão, MG",
+  "regiao": "Minas Gerais",
   "pais": "Brasil",
-  "aeroportos": [
-   "SAO-REC"
-  ],
-  "frase": "Pé na areia em uma praia de águas calmas.",
-  "piscina": "conjunto de piscinas",
-  "transfer": 300,
-  "chegada": "cerca de 1h do Recife",
-  "foto": {
-   "arquivo": "BRUNO LIMA PRAIA DE MURO ALTO IPOJUCA PE (39098829100).jpg",
-   "autor": "MTur Destinos",
-   "licenca": "domínio público"
-  },
-  "documentos": null,
+  "regime": "pensao",
+  "volta": "2027-05-15",
+  "carro": 400,
+  "aeroportos": [],
+  "transfer": 0,
   "extra": 0,
-  "regiao": "Pernambuco",
-  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "inicial": {
+   "total": 3801,
+   "nota": 8.4,
+   "avaliacoes": 357,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Fazenda na terra das cachoeiras, no sul de Minas.",
+  "fazer": [
+   "Piscina do hotel",
+   "Cachoeiras de Bueno Brandão",
+   "Comida mineira no almoço e no jantar"
+  ],
+  "chegada": "cerca de 3h30 de Taubaté, de carro",
+  "dica": "Leve tênis para as trilhas das cachoeiras.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio é seco na serra, com dias amenos, perto de 23 °C, e noites frias.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Passeio: cachoeiras de Bueno Brandão. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Comida mineira no almoço e no jantar. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Cachoeira dos Machados I (8491129235).jpg",
+   "autor": "Joao Carlos Medau",
+   "licenca": "CC BY 2.0"
+  }
+ },
+ {
+  "slug": "portal-dos-sonhos",
+  "nome": "Hotel Fazenda Portal dos Sonhos",
+  "busca": "Hotel Fazenda Portal dos Sonhos, Socorro, SP",
+  "chave": "portal dos sonhos",
+  "booking": "fazenda-portal-dos-sonhos",
+  "lugar": "Socorro, SP",
+  "regiao": "São Paulo",
+  "pais": "Brasil",
+  "regime": "pensao",
+  "volta": "2027-05-15",
+  "carro": 400,
+  "aeroportos": [],
+  "transfer": 0,
+  "extra": 0,
+  "inicial": {
+   "total": 3873,
+   "nota": 8.3,
+   "avaliacoes": 184,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Serra, verde e descanso em Socorro.",
+  "fazer": [
+   "Piscina do hotel",
+   "Mirantes da serra de Socorro",
+   "Rafting no Rio do Peixe, à parte"
+  ],
+  "chegada": "cerca de 3h15 de Taubaté, de carro",
+  "dica": "Reserve os passeios de aventura com antecedência.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio é seco na serra, com dias amenos, perto de 23 °C, e noites frias.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Passeio: mirantes da serra de Socorro. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Rafting no Rio do Peixe, à parte. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Cachoeira dos Machados II (8492254646).jpg",
+   "autor": "Joao Carlos Medau",
+   "licenca": "CC BY 2.0"
+  }
+ },
+ {
+  "slug": "colina-dos-sonhos",
+  "nome": "Hotel Fazenda Colina dos Sonhos",
+  "busca": "Hotel Fazenda Colina dos Sonhos, Socorro, SP",
+  "chave": "colina dos sonhos",
+  "booking": "colina-dos-sonhos-socorro",
+  "lugar": "Socorro, SP",
+  "regiao": "São Paulo",
+  "pais": "Brasil",
+  "regime": "pensao",
+  "volta": "2027-05-15",
+  "carro": 400,
+  "aeroportos": [],
+  "transfer": 0,
+  "extra": 0,
+  "inicial": {
+   "total": 4222,
+   "nota": 8.4,
+   "avaliacoes": 1998,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Fazenda com quase 2 mil avaliações, na serra de Socorro.",
+  "fazer": [
+   "Piscina do hotel",
+   "Vida de fazenda e bichos",
+   "Rafting no Rio do Peixe, à parte"
+  ],
+  "chegada": "cerca de 3h15 de Taubaté, de carro",
+  "dica": "Reserve os passeios de aventura com antecedência.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio é seco na serra, com dias amenos, perto de 23 °C, e noites frias.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Passeio: vida de fazenda e bichos. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Rafting no Rio do Peixe, à parte. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Cachoeira do Félix (2776189575).jpg",
+   "autor": "Luiz Pantoja",
+   "licenca": "CC BY 2.0"
+  }
+ },
+ {
+  "slug": "village-montana",
+  "nome": "Hotel Fazenda Village Montana",
+  "busca": "Hotel Fazenda Village Montana, Socorro, SP",
+  "chave": "village montana",
+  "booking": "fazenda-village-montana",
+  "lugar": "Socorro, SP",
+  "regiao": "São Paulo",
+  "pais": "Brasil",
+  "regime": "pensao",
+  "volta": "2027-05-15",
+  "carro": 400,
+  "aeroportos": [],
+  "transfer": 0,
+  "extra": 0,
+  "inicial": {
+   "total": 4580,
+   "nota": 8.6,
+   "avaliacoes": 640,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Clima de montanha e comida caseira.",
+  "fazer": [
+   "Piscina do hotel",
+   "Mirantes da serra de Socorro",
+   "Comida caseira nas três refeições"
+  ],
+  "chegada": "cerca de 3h15 de Taubaté, de carro",
+  "dica": "Leve casaco para a noite.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio é seco na serra, com dias amenos, perto de 23 °C, e noites frias.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Passeio: mirantes da serra de Socorro. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Comida caseira nas três refeições. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Pedra Grande - 2011-09-18 - Isack - panoramio.jpg",
+   "autor": "Isack Ryuji Minowa",
+   "licenca": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "slug": "chales-de-minas",
+  "nome": "Chalés de Minas Hotel Fazenda",
+  "busca": "Chalés de Minas Hotel Fazenda, Caxambu, MG",
+  "chave": "chales de minas",
+  "booking": "chala-c-s-de-minas-fazenda",
+  "lugar": "Caxambu, MG",
+  "regiao": "Minas Gerais",
+  "pais": "Brasil",
+  "regime": "pensao",
+  "volta": "2027-05-15",
+  "carro": 350,
+  "aeroportos": [],
+  "transfer": 0,
+  "extra": 0,
+  "inicial": {
+   "total": 4650,
+   "nota": 9.3,
+   "avaliacoes": 43,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Chalés perto do Parque das Águas de Caxambu.",
+  "fazer": [
+   "Piscina do hotel",
+   "Parque das Águas de Caxambu",
+   "Comida mineira no almoço e no jantar"
+  ],
+  "chegada": "cerca de 3h de Taubaté, de carro",
+  "dica": "Leve uma garrafinha para provar as fontes do parque.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio é seco na serra, com dias amenos, perto de 23 °C, e noites frias.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Passeio: parque das Águas de Caxambu. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Comida mineira no almoço e no jantar. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Parque das Águas - Caxambu, MG - panoramio (9).jpg",
+   "autor": "Paulo JC Nogueira",
+   "licenca": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "slug": "campo-dos-sonhos",
+  "nome": "Hotel Fazenda Campo dos Sonhos",
+  "busca": "Hotel Fazenda Campo dos Sonhos, Socorro, SP",
+  "chave": "campo dos sonhos",
+  "booking": "fazenda-campo-dos-sonhos",
+  "lugar": "Socorro, SP",
+  "regiao": "São Paulo",
+  "pais": "Brasil",
+  "regime": "pensao",
+  "volta": "2027-05-15",
+  "carro": 400,
+  "aeroportos": [],
+  "transfer": 0,
+  "extra": 0,
+  "inicial": {
+   "total": 4898,
+   "nota": 8.8,
+   "avaliacoes": 396,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Fazenda, natureza e boa comida em Socorro.",
+  "fazer": [
+   "Piscina do hotel",
+   "Vida de fazenda e cavalos",
+   "Tirolesa e aventura, à parte"
+  ],
+  "chegada": "cerca de 3h15 de Taubaté, de carro",
+  "dica": "Reserve os passeios de aventura com antecedência.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio é seco na serra, com dias amenos, perto de 23 °C, e noites frias.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Passeio: vida de fazenda e cavalos. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Tirolesa e aventura, à parte. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Pedra Grande na Pedra Bela - 2011-09-18 - Isack - panoramio (1).jpg",
+   "autor": "Isack Ryuji Minowa",
+   "licenca": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "slug": "vale-da-cachoeira",
+  "nome": "Hotel Fazenda Vale da Cachoeira",
+  "busca": "Hotel Fazenda Vale da Cachoeira, Serra Negra, SP",
+  "chave": "vale da cachoeira",
+  "booking": "fazenda-vale-da-cachoeira-serra-negra",
+  "lugar": "Serra Negra, SP",
+  "regiao": "São Paulo",
+  "pais": "Brasil",
+  "regime": "pensao",
+  "volta": "2027-05-15",
+  "carro": 400,
+  "aeroportos": [],
+  "transfer": 0,
+  "extra": 0,
+  "inicial": {
+   "total": 5012,
+   "nota": 9.2,
+   "avaliacoes": 937,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Cachoeira dentro do hotel e nota 9,2 na Booking.",
+  "fazer": [
+   "Piscinas do hotel",
+   "Cachoeira dentro da propriedade",
+   "Teleférico de Serra Negra, à parte"
+  ],
+  "chegada": "cerca de 3h30 de Taubaté, de carro",
+  "dica": "O centro de Serra Negra é bom para compras de malhas.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio é seco na serra, com dias amenos, perto de 23 °C, e noites frias.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Passeio: cachoeira dentro da propriedade. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Teleférico de Serra Negra, à parte. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Águas de Lindóia (2776986964).jpg",
+   "autor": "Luiz Pantoja",
+   "licenca": "CC BY 2.0"
+  }
+ },
+ {
+  "slug": "santa-maria",
+  "nome": "Hotel Fazenda Santa Maria",
+  "busca": "Hotel Fazenda Santa Maria, Serra Negra, SP",
+  "chave": "santa maria",
+  "booking": "fazenda-santa-maria",
+  "lugar": "Serra Negra, SP",
+  "regiao": "São Paulo",
+  "pais": "Brasil",
+  "regime": "pensao",
+  "volta": "2027-05-15",
+  "carro": 400,
+  "aeroportos": [],
+  "transfer": 0,
+  "extra": 0,
+  "inicial": {
+   "total": 5559,
+   "nota": 9.0,
+   "avaliacoes": 367,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Fazenda bem avaliada no Circuito das Águas Paulista.",
+  "fazer": [
+   "Piscina do hotel",
+   "Vida de fazenda",
+   "Teleférico de Serra Negra, à parte"
+  ],
+  "chegada": "cerca de 3h30 de Taubaté, de carro",
+  "dica": "Leve casaco para a noite.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio é seco na serra, com dias amenos, perto de 23 °C, e noites frias.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Passeio: vida de fazenda. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Teleférico de Serra Negra, à parte. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Águas de Lindóia (2776984248).jpg",
+   "autor": "Luiz Pantoja",
+   "licenca": "CC BY 2.0"
+  }
+ },
+ {
+  "slug": "guarany",
+  "nome": "Guarany Eco Resort",
+  "busca": "Guarany Eco Resort, Monte Sião, MG",
+  "chave": "guarany",
+  "booking": "guarany-eco-resort1",
+  "lugar": "Monte Sião, MG",
+  "regiao": "Minas Gerais",
+  "pais": "Brasil",
+  "regime": "pensao",
+  "volta": "2027-05-15",
+  "carro": 400,
+  "aeroportos": [],
+  "transfer": 0,
+  "extra": 0,
+  "inicial": {
+   "total": 5630,
+   "nota": 8.8,
+   "avaliacoes": 594,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Eco resort na capital das malhas.",
+  "fazer": [
+   "Piscina do resort",
+   "Compras de malhas em Monte Sião",
+   "Refeições no restaurante do resort"
+  ],
+  "chegada": "cerca de 3h30 de Taubaté, de carro",
+  "dica": "As lojas de malha têm mais novidade em maio, antes do inverno.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio é seco na serra, com dias amenos, perto de 23 °C, e noites frias.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Passeio: compras de malhas em Monte Sião. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Refeições no restaurante do resort. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Monte Sião - MG.jpg",
+   "autor": "Paulo Carmona Sanches Neto",
+   "licenca": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "slug": "vilage-inn",
+  "nome": "Vilage Inn Poços de Caldas",
+  "busca": "Vilage Inn Poços de Caldas, Poços de Caldas, MG",
+  "chave": "vilage inn",
+  "booking": "vilage-inn",
+  "lugar": "Poços de Caldas, MG",
+  "regiao": "Minas Gerais",
+  "pais": "Brasil",
+  "regime": "tudo",
+  "volta": "2027-05-12",
+  "carro": 500,
+  "aeroportos": [],
+  "transfer": 0,
+  "extra": 0,
+  "inicial": {
+   "total": 4507,
+   "nota": 8.6,
+   "avaliacoes": 1011,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Tudo incluso na serra, indo de carro.",
+  "fazer": [
+   "Piscinas do hotel",
+   "Bar e refeições à vontade",
+   "Cristo e vista de Poços de Caldas"
+  ],
+  "chegada": "cerca de 4h30 de Taubaté, de carro",
+  "dica": "O centro fica a poucos minutos de carro.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio é seco na serra, com dias amenos, perto de 23 °C, e noites frias.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Aproveitar: bar e refeições à vontade. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Cristo e vista de Poços de Caldas. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Poços de Caldas (April 2018) 093.jpg",
+   "autor": "Sturm",
+   "licenca": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "slug": "golden-park",
+  "nome": "Golden Park Poços de Caldas",
+  "busca": "Golden Park Poços de Caldas, Poços de Caldas, MG",
+  "chave": "golden park",
+  "booking": "golden-park-poassos-de-caldas",
+  "lugar": "Poços de Caldas, MG",
+  "regiao": "Minas Gerais",
+  "pais": "Brasil",
+  "regime": "tudo",
+  "volta": "2027-05-12",
+  "carro": 500,
+  "aeroportos": [],
+  "transfer": 0,
+  "extra": 0,
+  "inicial": {
+   "total": 4931,
+   "nota": 8.7,
+   "avaliacoes": 704,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Tudo incluso e vista para a serra.",
+  "fazer": [
+   "Piscinas do hotel",
+   "Bar e refeições à vontade",
+   "Cristo e vista de Poços de Caldas"
+  ],
+  "chegada": "cerca de 4h30 de Taubaté, de carro",
+  "dica": "Leve casaco para a noite.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio é seco na serra, com dias amenos, perto de 23 °C, e noites frias.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Aproveitar: bar e refeições à vontade. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Cristo e vista de Poços de Caldas. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Parque Natural Municipal da Serra de São Domingos - Poços de Caldas - 20250613123004.jpg",
+   "autor": "Yara Carvalho",
+   "licenca": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "slug": "cassino-pocos",
+  "nome": "Cassino Resort Poços de Caldas",
+  "busca": "Cassino Resort Poços de Caldas, Poços de Caldas, MG",
+  "chave": "cassino",
+  "booking": "cassino-resort-all-inclusive-pocos-de-caldas",
+  "lugar": "Poços de Caldas, MG",
+  "regiao": "Minas Gerais",
+  "pais": "Brasil",
+  "regime": "tudo",
+  "volta": "2027-05-12",
+  "carro": 500,
+  "aeroportos": [],
+  "transfer": 0,
+  "extra": 0,
+  "inicial": {
+   "total": 5018,
+   "nota": 8.4,
+   "avaliacoes": 607,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Resort com tudo incluso no sul de Minas.",
   "fazer": [
    "Piscinas do resort",
-   "Praia de Muro Alto",
-   "Restaurantes e bares"
+   "Bar e refeições à vontade",
+   "Cristo e vista de Poços de Caldas"
   ],
-  "dica": "Na maré baixa, o mar de Muro Alto vira uma piscina.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "chegada": "cerca de 4h30 de Taubaté, de carro",
+  "dica": "Leve casaco para a noite.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio é seco na serra, com dias amenos, perto de 23 °C, e noites frias.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
   "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: piscinas do resort. À noite, jantar no resort",
-   "Dia de praia de Muro Alto",
-   "Restaurantes e bares. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Aproveitar: bar e refeições à vontade. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Cristo e vista de Poços de Caldas. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Poços de Caldas (April 2018) 111.jpg",
+   "autor": "Sturm",
+   "licenca": "CC BY-SA 4.0"
+  }
  },
  {
-  "slug": "la-torre",
-  "nome": "La Torre Resort",
-  "busca": "La Torre Resort All Inclusive Porto Seguro",
-  "chave": "la torre",
-  "lugar": "Porto Seguro, Bahia",
+  "slug": "el-aram-cabo",
+  "nome": "El Aram Beach Cabo",
+  "busca": "El Aram Beach Cabo, Cabo de Santo Agostinho, PE",
+  "chave": "el aram.*cabo",
+  "booking": "el-aram-beach-cabo-all-inclusive",
+  "lugar": "Cabo de Santo Agostinho, PE",
+  "regiao": "Pernambuco",
   "pais": "Brasil",
+  "regime": "tudo",
+  "volta": "2027-05-12",
+  "carro": 0,
+  "aeroportos": [
+   "SAO-REC"
+  ],
+  "transfer": 150,
+  "extra": 0,
+  "inicial": {
+   "total": 3403,
+   "nota": 8.1,
+   "avaliacoes": 102,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Praia com tudo incluso, perto do Recife.",
+  "fazer": [
+   "Piscina do resort",
+   "Bar e refeições à vontade",
+   "Praia de Calhetas, à parte"
+  ],
+  "chegada": "cerca de 1h do Recife",
+  "dica": "Leve protetor solar que não agride os corais.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Aproveitar: bar e refeições à vontade. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Praia de Calhetas, à parte. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Praia deCalhetas.jpg",
+   "autor": "ZitoJúnior",
+   "licenca": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "slug": "vila-do-mar",
+  "nome": "GoldMen Vila do Mar",
+  "busca": "GoldMen Vila do Mar, Natal, RN",
+  "chave": "vila do mar",
+  "booking": "vila-do-mar",
+  "lugar": "Natal, RN",
+  "regiao": "Rio Grande do Norte",
+  "pais": "Brasil",
+  "regime": "tudo",
+  "volta": "2027-05-12",
+  "carro": 0,
+  "aeroportos": [
+   "SAO-NAT"
+  ],
+  "transfer": 130,
+  "extra": 0,
+  "inicial": {
+   "total": 3219,
+   "nota": 8.1,
+   "avaliacoes": 665,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "De frente para o mar, na Via Costeira.",
+  "fazer": [
+   "Piscina do hotel",
+   "Bar e refeições à vontade",
+   "Praia da Via Costeira"
+  ],
+  "chegada": "cerca de 45 min do aeroporto",
+  "dica": "O passeio de buggy em Genipabu é pago à parte.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Aproveitar: bar e refeições à vontade. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Praia da Via Costeira. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Via Costeira, Natal (RN).jpg",
+   "autor": "Aléx Régis, MTur Destinos",
+   "licenca": "uso com crédito"
+  }
+ },
+ {
+  "slug": "marsol",
+  "nome": "Marsol Beach Resort",
+  "busca": "Marsol Beach Resort, Natal, RN",
+  "chave": "marsol",
+  "booking": "marsol-beach-resort",
+  "lugar": "Natal, RN",
+  "regiao": "Rio Grande do Norte",
+  "pais": "Brasil",
+  "regime": "tudo",
+  "volta": "2027-05-12",
+  "carro": 0,
+  "aeroportos": [
+   "SAO-NAT"
+  ],
+  "transfer": 130,
+  "extra": 0,
+  "inicial": {
+   "total": 3336,
+   "nota": 8.0,
+   "avaliacoes": 736,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Resort pé na areia em Natal.",
+  "fazer": [
+   "Piscina do resort",
+   "Bar e refeições à vontade",
+   "Morro do Careca, em Ponta Negra"
+  ],
+  "chegada": "cerca de 45 min do aeroporto",
+  "dica": "O passeio de buggy em Genipabu é pago à parte.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Aproveitar: bar e refeições à vontade. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Morro do Careca, em Ponta Negra. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Alex Regis Morro do Careca Ponta Negra Natal RN (40261556354).jpg",
+   "autor": "MTur Destinos",
+   "licenca": "domínio público"
+  }
+ },
+ {
+  "slug": "imira",
+  "nome": "El Aram Imirá Beach Resort",
+  "busca": "El Aram Imirá Beach Resort, Natal, RN",
+  "chave": "imira",
+  "booking": "imira-plaza",
+  "lugar": "Natal, RN",
+  "regiao": "Rio Grande do Norte",
+  "pais": "Brasil",
+  "regime": "tudo",
+  "volta": "2027-05-12",
+  "carro": 0,
+  "aeroportos": [
+   "SAO-NAT"
+  ],
+  "transfer": 130,
+  "extra": 0,
+  "inicial": {
+   "total": 3749,
+   "nota": 8.1,
+   "avaliacoes": 1589,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Um dos mais conhecidos da Via Costeira.",
+  "fazer": [
+   "Piscina do resort",
+   "Bar e refeições à vontade",
+   "Dunas de Genipabu, à parte"
+  ],
+  "chegada": "cerca de 45 min do aeroporto",
+  "dica": "O passeio de buggy é pago à parte.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Aproveitar: bar e refeições à vontade. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Dunas de Genipabu, à parte. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Passeio de Buggy nas dunas de Genipabu 01.jpg",
+   "autor": "Jjunoo",
+   "licenca": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "slug": "coroa-vermelha",
+  "nome": "Coroa Vermelha Beach",
+  "busca": "Coroa Vermelha Beach, Porto Seguro, BA",
+  "chave": "coroa vermelha",
+  "booking": "coroa-vermelha-praia",
+  "lugar": "Porto Seguro, BA",
+  "regiao": "Bahia",
+  "pais": "Brasil",
+  "regime": "tudo",
+  "volta": "2027-05-12",
+  "carro": 0,
   "aeroportos": [
    "SAO-BPS"
   ],
-  "frase": "Perto do aeroporto e de frente para a Praia do Mutá.",
-  "piscina": "6 piscinas",
   "transfer": 120,
-  "chegada": "cerca de 20 min do aeroporto",
+  "extra": 0,
+  "inicial": {
+   "total": 4476,
+   "nota": 8.7,
+   "avaliacoes": 631,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Praia calma e tudo incluso no sul da Bahia.",
+  "fazer": [
+   "Piscina do hotel",
+   "Bar e refeições à vontade",
+   "Praia de Coroa Vermelha"
+  ],
+  "chegada": "cerca de 25 min do aeroporto",
+  "dica": "O centro histórico de Porto Seguro rende uma manhã.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Aproveitar: bar e refeições à vontade. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Praia de Coroa Vermelha. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
+  "foto": {
+   "arquivo": "Praia da Coroa Vermelha - Porto Seguro - Bahia.jpg",
+   "autor": "Beto Quissak",
+   "licenca": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "slug": "psp-resort",
+  "nome": "PSP Resort Porto Seguro",
+  "busca": "PSP Resort Porto Seguro, Porto Seguro, BA",
+  "chave": "psp",
+  "booking": "psp-resort-all-inclusive",
+  "lugar": "Porto Seguro, BA",
+  "regiao": "Bahia",
+  "pais": "Brasil",
+  "regime": "tudo",
+  "volta": "2027-05-12",
+  "carro": 0,
+  "aeroportos": [
+   "SAO-BPS"
+  ],
+  "transfer": 120,
+  "extra": 0,
+  "inicial": {
+   "total": 4497,
+   "nota": 7.9,
+   "avaliacoes": 270,
+   "quando": "2026-12-30T14:35:00-03:00"
+  },
+  "frase": "Resort com tudo incluso em Porto Seguro.",
+  "fazer": [
+   "Piscina do resort",
+   "Bar e refeições à vontade",
+   "Praias de Porto Seguro"
+  ],
+  "chegada": "cerca de 15 min do aeroporto",
+  "dica": "O centro histórico de Porto Seguro rende uma manhã.",
+  "piscina": "piscina no hotel",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "chuva": "Área coberta do hotel, jogos e almoço sem pressa.",
+  "documentos": null,
+  "dias": [
+   "Manhã na piscina e almoço no hotel; tarde de descanso",
+   "Aproveitar: bar e refeições à vontade. Jantar no hotel",
+   "Dia inteiro para aproveitar o hotel",
+   "Praias de Porto Seguro. Fim de tarde na piscina",
+   "Dia livre para repetir o lugar favorito e jantar de despedida"
+  ],
   "foto": {
    "arquivo": "MARCIO FILHO PRAIA MUNDAI PORTO SEGURO BAHIA (40084162605).jpg",
    "autor": "MTur Destinos",
    "licenca": "domínio público"
-  },
-  "documentos": null,
-  "extra": 0,
-  "regiao": "Bahia",
-  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
-  "fazer": [
-   "6 piscinas",
-   "Praia do Mutá",
-   "Restaurantes e pizzaria do resort"
-  ],
-  "dica": "Coroa Vermelha e o centro histórico ficam perto, se quiserem sair.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: 6 piscinas. À noite, jantar no resort",
-   "Dia de praia do Mutá",
-   "Restaurantes e pizzaria do resort. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "porto-seguro-praia",
-  "nome": "Porto Seguro Praia Resort",
-  "busca": "Porto Seguro Praia Resort All Inclusive",
-  "chave": "porto seguro praia",
-  "lugar": "Porto Seguro, Bahia",
-  "pais": "Brasil",
-  "aeroportos": [
-   "SAO-BPS"
-  ],
-  "frase": "Muito verde e clube de praia próprio.",
-  "piscina": "piscina principal grande com jacuzzi",
-  "transfer": 120,
-  "chegada": "cerca de 15 min do aeroporto",
-  "foto": {
-   "arquivo": "MARCIO FILHO PRAIA ITACIMIRIM PORTO SEGURO BAHIA (40977238011).jpg",
-   "autor": "MTur Destinos",
-   "licenca": "domínio público"
-  },
-  "documentos": null,
-  "extra": 0,
-  "regiao": "Bahia",
-  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
-  "fazer": [
-   "Piscina principal com jacuzzi",
-   "Clube de praia com bar",
-   "Jardins do resort"
-  ],
-  "dica": "Pergunte os horários do transporte até o clube de praia.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: piscina principal com jacuzzi. À noite, jantar no resort",
-   "Dia de clube de praia com bar",
-   "Jardins do resort. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "cana-brava",
-  "nome": "Cana Brava Resort",
-  "busca": "Cana Brava All Inclusive Resort Ilhéus",
-  "chave": "cana ?brava",
-  "lugar": "Ilhéus, Bahia",
-  "pais": "Brasil",
-  "aeroportos": [
-   "SAO-IOS"
-  ],
-  "frase": "Coqueiros e praia longa ao sul de Ilhéus.",
-  "piscina": "piscina no resort",
-  "transfer": 200,
-  "chegada": "cerca de 30 min do aeroporto",
-  "foto": {
-   "arquivo": "Praia de Olivenca.jpg",
-   "autor": "Denise Mayumi",
-   "licenca": "CC BY 2.0"
-  },
-  "documentos": null,
-  "extra": 0,
-  "regiao": "Bahia",
-  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
-  "fazer": [
-   "Piscina do resort",
-   "Praia de coqueiros",
-   "Restaurantes e bares"
-  ],
-  "dica": "O centro histórico de Ilhéus rende uma manhã, se quiserem sair.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: piscina do resort. À noite, jantar no resort",
-   "Dia de praia de coqueiros",
-   "Restaurantes e bares. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "imbassai",
-  "nome": "Grand Palladium Imbassaí",
-  "busca": "Grand Palladium Imbassaí Resort & Spa",
-  "chave": "palladium.*imbassai",
-  "lugar": "Imbassaí, Bahia",
-  "pais": "Brasil",
-  "aeroportos": [
-   "SAO-SSA"
-  ],
-  "frase": "Vários restaurantes entre a mata, o rio e o mar.",
-  "piscina": "piscinas no resort",
-  "transfer": 400,
-  "chegada": "cerca de 1h de Salvador",
-  "foto": {
-   "arquivo": "PraiaImbassaí.jpg",
-   "autor": "Samory Pereira Santos",
-   "licenca": "CC BY-SA 4.0"
-  },
-  "documentos": null,
-  "extra": 0,
-  "regiao": "Bahia",
-  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
-  "fazer": [
-   "Piscinas do resort",
-   "Trilha entre o rio e o mar",
-   "Restaurantes à vontade"
-  ],
-  "dica": "O resort é grande: pergunte sobre o carrinho interno.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: piscinas do resort. À noite, jantar no resort",
-   "Dia de trilha entre o rio e o mar",
-   "Restaurantes à vontade. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "iberostar-bahia",
-  "nome": "Iberostar Waves Bahia",
-  "busca": "Iberostar Waves Bahia All Inclusive Praia do Forte",
-  "chave": "iberostar.*bahia",
-  "lugar": "Praia do Forte, Bahia",
-  "pais": "Brasil",
-  "aeroportos": [
-   "SAO-SSA"
-  ],
-  "frase": "Resort de praia perto da vila de Praia do Forte.",
-  "piscina": "piscinas ao ar livre",
-  "transfer": 400,
-  "chegada": "cerca de 1h de Salvador",
-  "foto": {
-   "arquivo": "Praia do Forte - Roberta Mendes de Sá(3).jpg",
-   "autor": "Roberta Mendes de Sá",
-   "licenca": "CC BY-SA 4.0"
-  },
-  "documentos": null,
-  "extra": 0,
-  "regiao": "Bahia",
-  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
-  "fazer": [
-   "Piscinas ao ar livre",
-   "Praia em frente ao resort",
-   "Shows e bares à noite"
-  ],
-  "dica": "A vila de Praia do Forte e o Projeto Tamar ficam perto.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: piscinas ao ar livre. À noite, jantar no resort",
-   "Dia de praia em frente ao resort",
-   "Shows e bares à noite. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "ocean-palace",
-  "nome": "Ocean Palace",
-  "busca": "Ocean Palace All Inclusive Premium Natal",
-  "chave": "ocean palace",
-  "lugar": "Natal, Rio Grande do Norte",
-  "pais": "Brasil",
-  "aeroportos": [
-   "SAO-NAT"
-  ],
-  "frase": "Na Via Costeira, de frente para o mar.",
-  "piscina": "14 piscinas, com parque aquático",
-  "transfer": 250,
-  "chegada": "cerca de 45 min do aeroporto",
-  "foto": {
-   "arquivo": "Praia da Ponta Negra 20150814-DSC05653.JPG",
-   "autor": "Matti Blume",
-   "licenca": "CC BY-SA 4.0"
-  },
-  "documentos": null,
-  "extra": 0,
-  "regiao": "Rio Grande do Norte",
-  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
-  "fazer": [
-   "14 piscinas e parque aquático",
-   "Praia da Via Costeira",
-   "5 restaurantes e 6 bares"
-  ],
-  "dica": "O passeio de buggy em Genipabu é pago à parte.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: 14 piscinas e parque aquático. À noite, jantar no resort",
-   "Dia de praia da Via Costeira",
-   "5 restaurantes e 6 bares. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "vila-gale-cumbuco",
-  "nome": "Vila Galé Cumbuco",
-  "busca": "Vila Galé Resort Cumbuco All Inclusive",
-  "chave": "vila gale.*cumbuco",
-  "lugar": "Cumbuco, Ceará",
-  "pais": "Brasil",
-  "aeroportos": [
-   "SAO-FOR"
-  ],
-  "frase": "Praia de vento, dunas e kitesurf.",
-  "piscina": "piscinas no resort",
-  "transfer": 250,
-  "chegada": "cerca de 45 min de Fortaleza",
-  "foto": {
-   "arquivo": "Praia do cumbuco.jpg",
-   "autor": "Fabiobarros",
-   "licenca": "CC BY-SA 4.0"
-  },
-  "documentos": null,
-  "extra": 0,
-  "regiao": "Ceará",
-  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
-  "fazer": [
-   "Piscinas do resort",
-   "Praia do Cumbuco",
-   "Restaurantes e bares"
-  ],
-  "dica": "As aulas de kitesurf são pagas à parte.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: piscinas do resort. À noite, jantar no resort",
-   "Dia de praia do Cumbuco",
-   "Restaurantes e bares. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "riu-cancun",
-  "nome": "Riu Cancún",
-  "busca": "Riu Cancun All Inclusive Hotel",
-  "chave": "riu cancun",
-  "lugar": "Cancún, zona hoteleira",
-  "pais": "México",
-  "aeroportos": [
-   "SAO-CUN"
-  ],
-  "frase": "Só para adultos, na areia do Caribe.",
-  "piscina": "piscinas de frente para o mar",
-  "transfer": 300,
-  "chegada": "20 a 30 min do aeroporto",
-  "foto": {
-   "arquivo": "Cancún - Playa Gaviota Azul - 05.jpg",
-   "autor": "Wikimedia Commons",
-   "licenca": "CC BY-SA 4.0"
-  },
-  "documentos": "Passaporte válido e visto. O México emite visto eletrônico para quem chega de avião.",
-  "extra": 110,
-  "regiao": "Quintana Roo",
-  "clima": "Maio é quente, perto de 32 °C, com pancadas de chuva no fim do mês.",
-  "fazer": [
-   "Piscinas de frente para o mar",
-   "Praia do Caribe",
-   "Restaurantes e bares 24 horas"
-  ],
-  "dica": "O resort recebe só adultos.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: piscinas de frente para o mar. À noite, jantar no resort",
-   "Dia de praia do Caribe",
-   "Restaurantes e bares 24 horas. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "iberostar-cancun",
-  "nome": "Iberostar Selection Riviera Cancún",
-  "busca": "Iberostar Selection Riviera Cancún All Inclusive Puerto Morelos",
-  "chave": "iberostar selection riviera cancun",
-  "lugar": "Puerto Morelos, Riviera Maya",
-  "pais": "México",
-  "aeroportos": [
-   "SAO-CUN"
-  ],
-  "frase": "Praia e cozinha de vários países.",
-  "piscina": "5 piscinas",
-  "transfer": 300,
-  "chegada": "cerca de 30 min do aeroporto",
-  "foto": {
-   "arquivo": "Playa-del-carmen-beach.jpg",
-   "autor": "Scott S Bateman",
-   "licenca": "CC BY-SA 4.0"
-  },
-  "documentos": "Passaporte válido e visto. O México emite visto eletrônico para quem chega de avião.",
-  "extra": 110,
-  "regiao": "Quintana Roo",
-  "clima": "Maio é quente, perto de 32 °C, com pancadas de chuva no fim do mês.",
-  "fazer": [
-   "5 piscinas",
-   "Praia do Caribe",
-   "Restaurantes de vários países"
-  ],
-  "dica": "Reserve os restaurantes à la carte logo na chegada.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: 5 piscinas. À noite, jantar no resort",
-   "Dia de praia do Caribe",
-   "Restaurantes de vários países. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "decameron-cartagena",
-  "nome": "Decameron Cartagena",
-  "busca": "Decameron Cartagena All Inclusive Resort",
-  "chave": "decameron cartagena",
-  "lugar": "Cartagena, Bocagrande",
-  "pais": "Colômbia",
-  "aeroportos": [
-   "SAO-CTG"
-  ],
-  "frase": "Na praia de Bocagrande, perto da cidade murada.",
-  "piscina": "piscina ao ar livre",
-  "transfer": 120,
-  "chegada": "cerca de 20 min do aeroporto",
-  "foto": {
-   "arquivo": "Cartagena skyline, Colombia.jpg",
-   "autor": "poirpom",
-   "licenca": "CC BY 2.0"
-  },
-  "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale. Confira também a vacina de febre amarela.",
-  "extra": 0,
-  "regiao": "Bolívar",
-  "clima": "Maio é quente e úmido, perto de 31 °C, com chuva rápida.",
-  "fazer": [
-   "Piscina ao ar livre",
-   "Praia de Bocagrande",
-   "Restaurantes e bares"
-  ],
-  "dica": "A cidade murada fica perto e é mais bonita no fim da tarde.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: piscina ao ar livre. À noite, jantar no resort",
-   "Dia de praia de Bocagrande",
-   "Restaurantes e bares. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "dreams-karibana",
-  "nome": "Dreams Karibana Cartagena",
-  "busca": "Dreams Karibana Cartagena Golf & Spa Resort All Inclusive",
-  "chave": "dreams karibana",
-  "lugar": "Cartagena, zona norte",
-  "pais": "Colômbia",
-  "aeroportos": [
-   "SAO-CTG"
-  ],
-  "frase": "Resort grande na praia, longe do barulho.",
-  "piscina": "piscinas com palmeiras em volta",
-  "transfer": 160,
-  "chegada": "cerca de 25 min do aeroporto",
-  "foto": {
-   "arquivo": "Colombia, Cartagena, Castillogrande Lighthouse and Bocagrande's Skyline.jpg",
-   "autor": "Dr. Thomas Liptak",
-   "licenca": "CC BY-SA 4.0"
-  },
-  "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale. Confira também a vacina de febre amarela.",
-  "extra": 0,
-  "regiao": "Bolívar",
-  "clima": "Maio é quente e úmido, perto de 31 °C, com chuva rápida.",
-  "fazer": [
-   "Piscinas entre palmeiras",
-   "Praia do resort",
-   "Restaurantes à la carte"
-  ],
-  "dica": "O campo de golfe pode ser cobrado à parte.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: piscinas entre palmeiras. À noite, jantar no resort",
-   "Dia de praia do resort",
-   "Restaurantes à la carte. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "decameron-isleno",
-  "nome": "Decameron Isleño",
-  "busca": "Decameron Isleño All Inclusive San Andrés",
-  "chave": "decameron isle",
-  "lugar": "Ilha de San Andrés",
-  "pais": "Colômbia",
-  "aeroportos": [
-   "SAO-ADZ"
-  ],
-  "frase": "De frente para a Spratt Bight, no mar de sete cores.",
-  "piscina": "piscina ao ar livre",
-  "transfer": 80,
-  "chegada": "poucos minutos do aeroporto",
-  "foto": {
-   "arquivo": "San Andrés, Colombia.jpg",
-   "autor": "C3r098",
-   "licenca": "CC BY 4.0"
-  },
-  "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale. San Andrés cobra o cartão de turista. Confira também a vacina de febre amarela.",
-  "extra": 400,
-  "regiao": "San Andrés",
-  "clima": "Maio é quente, perto de 30 °C, com chuva passageira.",
-  "fazer": [
-   "Piscina ao ar livre",
-   "Praia Spratt Bight",
-   "Restaurantes e bares"
-  ],
-  "dica": "Compre o cartão de turista no aeroporto de conexão.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: piscina ao ar livre. À noite, jantar no resort",
-   "Dia de praia Spratt Bight",
-   "Restaurantes e bares. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "punta-sal",
-  "nome": "Royal Decameron Punta Sal",
-  "busca": "Royal Decameron Punta Sal All Inclusive",
-  "chave": "decameron punta sal",
-  "lugar": "Punta Sal, Tumbes",
-  "pais": "Peru",
-  "aeroportos": [
-   "SAO-TBP"
-  ],
-  "frase": "Praia longa e sol no norte do Peru.",
-  "piscina": "2 piscinas",
-  "transfer": 350,
-  "chegada": "cerca de 1h15 de Tumbes",
-  "foto": {
-   "arquivo": "PUNTA SAL - panoramio.jpg",
-   "autor": "DIOHER_PAVAL",
-   "licenca": "CC BY 3.0"
-  },
-  "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale.",
-  "extra": 0,
-  "regiao": "Tumbes",
-  "clima": "Maio é seco e quente, perto de 29 °C.",
-  "fazer": [
-   "2 piscinas",
-   "Praia longa",
-   "6 bares e restaurantes"
-  ],
-  "dica": "O pôr do sol é no mar.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: 2 piscinas. À noite, jantar no resort",
-   "Dia de praia longa",
-   "6 bares e restaurantes. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "los-pinos",
-  "nome": "Los Pinos Resort Termal",
-  "busca": "Los Pinos Resort & Spa Termal All Inclusive Termas de Río Hondo",
-  "chave": "los pinos",
-  "lugar": "Termas de Río Hondo",
-  "pais": "Argentina",
-  "aeroportos": [
-   "SAO-TUC",
-   "SAO-RHD"
-  ],
-  "frase": "Águas termais e descanso no norte da Argentina.",
-  "piscina": "piscinas termais, cobertas e ao ar livre",
-  "transfer": 0,
-  "chegada": "o hotel informa transfer grátis do aeroporto; confirme",
-  "foto": {
-   "arquivo": "Costanera de Termas de Río Hondo 1.jpg",
-   "autor": "Dario Alpern",
-   "licenca": "CC BY-SA 4.0"
-  },
-  "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale.",
-  "extra": 0,
-  "regiao": "Santiago del Estero",
-  "clima": "Maio é seco, com dias amenos e noites frias.",
-  "fazer": [
-   "Piscinas termais",
-   "Spa e sauna",
-   "Refeições em bufê"
-  ],
-  "dica": "Leve roupa de frio para a noite.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã nas piscinas termais e tarde de descanso",
-   "Aproveitar: piscinas termais. À noite, jantar no resort",
-   "Dia de spa e sauna",
-   "Refeições em bufê. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
- },
- {
-  "slug": "colonia-west",
-  "nome": "Colonia West Hotel",
-  "busca": "Colonia West Hotel All Inclusive Conchillas",
-  "chave": "colonia west",
-  "lugar": "Conchillas, perto de Colônia",
-  "pais": "Uruguai",
-  "aeroportos": [
-   "SAO-MVD"
-  ],
-  "frase": "Sossego à beira do Rio da Prata.",
-  "piscina": "1 piscina coberta e 1 ao ar livre",
-  "transfer": 900,
-  "chegada": "cerca de 3h30 de Montevidéu, de carro",
-  "foto": {
-   "arquivo": "Faro de Colonia del Sacramento, Uruguay2.JPG",
-   "autor": "Diego Delso",
-   "licenca": "CC BY-SA 3.0"
-  },
-  "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale.",
-  "extra": 0,
-  "regiao": "Colônia",
-  "clima": "Maio é outono, com dias frescos perto de 17 °C.",
-  "fazer": [
-   "Piscina coberta",
-   "Bicicletas do hotel",
-   "Bar e restaurante"
-  ],
-  "dica": "Colonia del Sacramento fica a cerca de 1 hora, de carro.",
-  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
-  "dias": [
-   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
-   "Aproveitar: piscina coberta. À noite, jantar no resort",
-   "Dia de bicicletas do hotel",
-   "Bar e restaurante. Fim de tarde no bar",
-   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
-  ]
+  }
  }
 ]
