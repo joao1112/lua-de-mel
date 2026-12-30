@@ -1,231 +1,137 @@
 {
  "salinas-maragogi": {
-  "tentado": "2026-12-30T13:23:09.190688-03:00",
+  "tentado": "2026-12-30T14:14:28.644279-03:00",
   "preco": {
    "total": 15573,
+   "menor_no_google": 15573,
    "nome": "Salinas Maragogi All Inclusive Resort",
    "nota": 4.7,
    "avaliacoes": 9241,
    "sites": [
-    "Salinas Maragogi All Inclusive Resort",
-    "Booking.com",
-    "Hoteles.com",
-    "Expedia.com.br"
+    "Salinas Maragogi All Inclusive Resort"
    ],
-   "quando": "2026-12-30T13:23:09.190607-03:00"
-  }
+   "quando": "2026-12-30T14:14:28.644260-03:00"
+  },
+  "regra": 2
  },
  "salinas-maceio": {
-  "tentado": "2026-12-30T13:23:10.824889-03:00",
+  "tentado": "2026-12-30T14:14:28.816257-03:00",
   "preco": {
    "total": 12731,
+   "menor_no_google": 12731,
    "nome": "Salinas Maceió All Inclusive Resort",
    "nota": 4.7,
    "avaliacoes": 6101,
    "sites": [
-    "Salinas Maceió All Inclusive Resort",
-    "Central de Reservas",
-    "Hotels.com",
-    "Stayforlong"
+    "Salinas Maceió All Inclusive Resort"
    ],
-   "quando": "2026-12-30T13:23:10.824811-03:00"
-  }
+   "quando": "2026-12-30T14:14:28.816235-03:00"
+  },
+  "regra": 2
  },
  "japaratinga": {
-  "tentado": "2026-12-30T13:23:12.909918-03:00",
-  "preco": {
-   "total": 13573,
-   "nome": "Japaratinga Lounge Resort",
-   "nota": 4.8,
-   "avaliacoes": 5462,
-   "sites": [],
-   "quando": "2026-12-30T13:23:12.909824-03:00"
-  }
+  "tentado": "2026-12-30T14:14:28.935594-03:00",
+  "regra": 2
  },
  "enotel": {
-  "tentado": "2026-12-30T13:23:14.883756-03:00",
-  "preco": {
-   "total": 10556,
-   "nome": "Enotel Porto de Galinhas All Inclusive",
-   "nota": 4.6,
-   "avaliacoes": 27243,
-   "sites": [],
-   "quando": "2026-12-30T13:23:14.883692-03:00"
-  }
+  "tentado": "2026-12-30T14:14:29.055362-03:00",
+  "regra": 2
  },
  "summerville": {
-  "tentado": "2026-12-30T13:23:16.779461-03:00",
-  "preco": {
-   "total": 14366,
-   "nome": "Summerville All Inclusive Resort",
-   "nota": 4.8,
-   "avaliacoes": 6430,
-   "sites": [],
-   "quando": "2026-12-30T13:23:16.779402-03:00"
-  }
+  "tentado": "2026-12-30T14:14:29.155064-03:00",
+  "regra": 2
  },
  "la-torre": {
-  "tentado": "2026-12-30T13:23:18.295694-03:00",
+  "tentado": "2026-12-30T14:14:29.260236-03:00",
   "preco": {
-   "total": 10467,
+   "total": 10470,
+   "menor_no_google": 10467,
    "nome": "Resort La Torre All Inclusive",
    "nota": 4.7,
    "avaliacoes": 10936,
    "sites": [
-    "Central de Reservas",
-    "Hotels.com",
-    "Expedia.co.uk",
-    "Azul Viagens"
+    "Expedia.co.uk"
    ],
-   "quando": "2026-12-30T13:23:18.295648-03:00"
-  }
+   "quando": "2026-12-30T14:14:29.260219-03:00"
+  },
+  "regra": 2
  },
  "porto-seguro-praia": {
-  "tentado": "2026-12-30T13:23:23.761818-03:00",
-  "preco": {
-   "total": 7629,
-   "nome": "Porto Seguro Praia Resort All Inclusive",
-   "nota": 4.4,
-   "avaliacoes": 5827,
-   "sites": [],
-   "quando": "2026-12-30T13:23:23.761753-03:00"
-  }
+  "tentado": "2026-12-30T14:14:29.398164-03:00",
+  "regra": 2
  },
  "cana-brava": {
-  "tentado": "2026-12-30T13:23:25.532628-03:00",
+  "tentado": "2026-12-30T14:14:29.507671-03:00",
   "preco": {
    "total": 10963,
+   "menor_no_google": 10963,
    "nome": "Cana Brava All Inclusive Resort",
    "nota": 4.7,
    "avaliacoes": 18440,
    "sites": [
-    "Cana Brava Resort",
-    "Hotels.com",
-    "Stayforlong",
-    "Expedia.co.uk"
+    "Cana Brava Resort"
    ],
-   "quando": "2026-12-30T13:23:25.532579-03:00"
-  }
+   "quando": "2026-12-30T14:14:29.507653-03:00"
+  },
+  "regra": 2
  },
  "imbassai": {
-  "tentado": "2026-12-30T13:23:27.021656-03:00",
+  "tentado": "2026-12-30T14:14:29.643882-03:00",
   "preco": {
-   "total": 9476,
+   "total": 11026,
+   "menor_no_google": 9476,
    "nome": "Grand Palladium Imbassaí Resort & Spa - All Inclusive",
    "nota": 4.8,
    "avaliacoes": 61544,
    "sites": [
-    "Grand Palladium Imbassaí.",
-    "Central de Reservas",
-    "Reservation Day",
-    "Booking.com"
+    "Grand Palladium Imbassaí."
    ],
-   "quando": "2026-12-30T13:23:27.021604-03:00"
-  }
+   "quando": "2026-12-30T14:14:29.643864-03:00"
+  },
+  "regra": 2
  },
  "iberostar-bahia": {
-  "tentado": "2026-12-30T13:23:28.613872-03:00",
-  "preco": {
-   "total": 8538,
-   "nome": "Iberostar Waves Bahia",
-   "nota": 4.8,
-   "avaliacoes": 26423,
-   "sites": [],
-   "quando": "2026-12-30T13:23:28.613785-03:00"
-  }
+  "tentado": "2026-12-30T14:14:29.731908-03:00",
+  "regra": 2
  },
  "ocean-palace": {
-  "tentado": "2026-12-30T13:23:30.749096-03:00",
-  "preco": {
-   "total": 10223,
-   "nome": "Ocean Palace All Inclusive",
-   "nota": 4.6,
-   "avaliacoes": 9127,
-   "sites": [],
-   "quando": "2026-12-30T13:23:30.749027-03:00"
-  }
+  "tentado": "2026-12-30T14:14:29.831817-03:00",
+  "regra": 2
  },
  "vila-gale-cumbuco": {
-  "tentado": "2026-12-30T13:23:32.548602-03:00",
-  "preco": {
-   "total": 8350,
-   "nome": "Vila galé Cumbuco",
-   "nota": 4.6,
-   "avaliacoes": 14699,
-   "sites": [],
-   "quando": "2026-12-30T13:23:32.548523-03:00"
-  }
+  "tentado": "2026-12-30T14:14:29.935444-03:00",
+  "regra": 2
  },
  "riu-cancun": {
-  "tentado": "2026-12-30T13:23:34.967598-03:00",
-  "preco": {
-   "total": 10381,
-   "nome": "Hotel Riu Cancun",
-   "nota": 4.4,
-   "avaliacoes": 11160,
-   "sites": [],
-   "quando": "2026-12-30T13:23:34.967505-03:00"
-  }
+  "tentado": "2026-12-30T14:14:30.038151-03:00",
+  "regra": 2
  },
  "iberostar-cancun": {
-  "tentado": "2026-12-30T13:23:36.446614-03:00",
-  "preco": {
-   "total": 7868,
-   "nome": "Iberostar Selection Riviera Cancún",
-   "nota": 4.8,
-   "avaliacoes": 4548,
-   "sites": [],
-   "quando": "2026-12-30T13:23:36.446537-03:00"
-  }
+  "tentado": "2026-12-30T14:14:30.155733-03:00",
+  "regra": 2
  },
  "decameron-cartagena": {
-  "tentado": "2026-12-30T13:23:38.289706-03:00",
-  "preco": {
-   "total": 5257,
-   "nome": "Decameron Cartagena",
-   "nota": 4.2,
-   "avaliacoes": 10546,
-   "sites": [],
-   "quando": "2026-12-30T13:23:38.289638-03:00"
-  }
+  "tentado": "2026-12-30T14:14:30.270836-03:00",
+  "regra": 2
  },
  "dreams-karibana": {
-  "tentado": "2026-12-30T13:23:40.900489-03:00",
-  "preco": {
-   "total": 9612,
-   "nome": "Dreams Karibana Cartagena Golf & Spa Resort",
-   "nota": 4.2,
-   "avaliacoes": 1213,
-   "sites": [],
-   "quando": "2026-12-30T13:23:40.900425-03:00"
-  }
+  "tentado": "2026-12-30T14:14:30.372875-03:00",
+  "regra": 2
  },
  "decameron-isleno": {
-  "tentado": "2026-12-30T13:23:42.485038-03:00",
-  "preco": {
-   "total": 9475,
-   "nome": "Decameron Isleño, A Trademark All Inclusive",
-   "nota": 4.2,
-   "avaliacoes": 7947,
-   "sites": [],
-   "quando": "2026-12-30T13:23:42.484971-03:00"
-  }
+  "tentado": "2026-12-30T14:14:30.487577-03:00",
+  "regra": 2
  },
  "punta-sal": {
-  "tentado": "2026-12-30T13:23:44.277021-03:00",
-  "preco": {
-   "total": 8812,
-   "nome": "Royal Decameron Punta Sal",
-   "nota": 4.6,
-   "avaliacoes": 18605,
-   "sites": [],
-   "quando": "2026-12-30T13:23:44.276961-03:00"
-  }
+  "tentado": "2026-12-30T14:14:30.594899-03:00",
+  "regra": 2
  },
  "los-pinos": {
-  "tentado": "2026-12-30T13:23:45.806971-03:00"
+  "tentado": "2026-12-30T14:14:30.708967-03:00",
+  "regra": 2
  },
  "colonia-west": {
-  "tentado": "2026-12-30T13:23:47.412658-03:00"
+  "tentado": "2026-12-30T14:14:30.832534-03:00",
+  "regra": 2
  }
 }
