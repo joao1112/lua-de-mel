@@ -15,5 +15,8 @@
  ],
  "limite_total_de_consultas": 900,
  "voos_por_janela": 1,
- "hoteis_por_janela": 1
+ "hoteis_por_janela": 1,
+ "orcamento": 5000,
+ "teto_de_envio": 7000,
+ "cidade_origem": "Taubaté"
 }

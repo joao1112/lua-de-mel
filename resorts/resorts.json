@@ -20,7 +20,23 @@
    "licenca": "domínio público"
   },
   "documentos": null,
-  "extra": 0
+  "extra": 0,
+  "regiao": "Alagoas",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "fazer": [
+   "Piscinas e praia do resort",
+   "Bares e restaurantes à vontade",
+   "Galés de Maragogi, passeio à parte"
+  ],
+  "dica": "Consulte a tábua de marés antes de marcar as piscinas naturais.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: piscinas e praia do resort. À noite, jantar no resort",
+   "Dia de bares e restaurantes à vontade",
+   "Galés de Maragogi, passeio à parte. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "salinas-maceio",
@@ -42,7 +58,23 @@
    "licenca": "CC BY 2.0"
   },
   "documentos": null,
-  "extra": 0
+  "extra": 0,
+  "regiao": "Alagoas",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "fazer": [
+   "Piscinas de frente para o mar",
+   "Praia de Ipioca",
+   "Bares e jantar no resort"
+  ],
+  "dica": "O resort fica no litoral norte, longe do centro de Maceió.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: piscinas de frente para o mar. À noite, jantar no resort",
+   "Dia de praia de Ipioca",
+   "Bares e jantar no resort. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "japaratinga",
@@ -65,7 +97,23 @@
    "licenca": "CC BY 2.0"
   },
   "documentos": null,
-  "extra": 0
+  "extra": 0,
+  "regiao": "Alagoas",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "fazer": [
+   "Piscina de correnteza",
+   "Restaurantes e bares do resort",
+   "Piscinas naturais na maré baixa"
+  ],
+  "dica": "Reserve os restaurantes à la carte logo na chegada.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: piscina de correnteza. À noite, jantar no resort",
+   "Dia de restaurantes e bares do resort",
+   "Piscinas naturais na maré baixa. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "enotel",
@@ -87,7 +135,23 @@
    "licenca": "CC BY-SA 4.0"
   },
   "documentos": null,
-  "extra": 0
+  "extra": 0,
+  "regiao": "Pernambuco",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "fazer": [
+   "Piscina de ondas",
+   "Rio lento e toboáguas",
+   "Praia do Cupe"
+  ],
+  "dica": "Confira no hotel quais áreas do parque aquático abrem em cada dia.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: piscina de ondas. À noite, jantar no resort",
+   "Dia de rio lento e toboáguas",
+   "Praia do Cupe. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "summerville",
@@ -109,7 +173,23 @@
    "licenca": "domínio público"
   },
   "documentos": null,
-  "extra": 0
+  "extra": 0,
+  "regiao": "Pernambuco",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "fazer": [
+   "Piscinas do resort",
+   "Praia de Muro Alto",
+   "Restaurantes e bares"
+  ],
+  "dica": "Na maré baixa, o mar de Muro Alto vira uma piscina.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: piscinas do resort. À noite, jantar no resort",
+   "Dia de praia de Muro Alto",
+   "Restaurantes e bares. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "la-torre",
@@ -131,7 +211,23 @@
    "licenca": "domínio público"
   },
   "documentos": null,
-  "extra": 0
+  "extra": 0,
+  "regiao": "Bahia",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "fazer": [
+   "6 piscinas",
+   "Praia do Mutá",
+   "Restaurantes e pizzaria do resort"
+  ],
+  "dica": "Coroa Vermelha e o centro histórico ficam perto, se quiserem sair.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: 6 piscinas. À noite, jantar no resort",
+   "Dia de praia do Mutá",
+   "Restaurantes e pizzaria do resort. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "porto-seguro-praia",
@@ -153,7 +249,23 @@
    "licenca": "domínio público"
   },
   "documentos": null,
-  "extra": 0
+  "extra": 0,
+  "regiao": "Bahia",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "fazer": [
+   "Piscina principal com jacuzzi",
+   "Clube de praia com bar",
+   "Jardins do resort"
+  ],
+  "dica": "Pergunte os horários do transporte até o clube de praia.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: piscina principal com jacuzzi. À noite, jantar no resort",
+   "Dia de clube de praia com bar",
+   "Jardins do resort. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "cana-brava",
@@ -175,7 +287,23 @@
    "licenca": "CC BY 2.0"
   },
   "documentos": null,
-  "extra": 0
+  "extra": 0,
+  "regiao": "Bahia",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "fazer": [
+   "Piscina do resort",
+   "Praia de coqueiros",
+   "Restaurantes e bares"
+  ],
+  "dica": "O centro histórico de Ilhéus rende uma manhã, se quiserem sair.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: piscina do resort. À noite, jantar no resort",
+   "Dia de praia de coqueiros",
+   "Restaurantes e bares. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "imbassai",
@@ -197,7 +325,23 @@
    "licenca": "CC BY-SA 4.0"
   },
   "documentos": null,
-  "extra": 0
+  "extra": 0,
+  "regiao": "Bahia",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "fazer": [
+   "Piscinas do resort",
+   "Trilha entre o rio e o mar",
+   "Restaurantes à vontade"
+  ],
+  "dica": "O resort é grande: pergunte sobre o carrinho interno.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: piscinas do resort. À noite, jantar no resort",
+   "Dia de trilha entre o rio e o mar",
+   "Restaurantes à vontade. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "iberostar-bahia",
@@ -219,7 +363,23 @@
    "licenca": "CC BY-SA 4.0"
   },
   "documentos": null,
-  "extra": 0
+  "extra": 0,
+  "regiao": "Bahia",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "fazer": [
+   "Piscinas ao ar livre",
+   "Praia em frente ao resort",
+   "Shows e bares à noite"
+  ],
+  "dica": "A vila de Praia do Forte e o Projeto Tamar ficam perto.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: piscinas ao ar livre. À noite, jantar no resort",
+   "Dia de praia em frente ao resort",
+   "Shows e bares à noite. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "ocean-palace",
@@ -241,7 +401,23 @@
    "licenca": "CC BY-SA 4.0"
   },
   "documentos": null,
-  "extra": 0
+  "extra": 0,
+  "regiao": "Rio Grande do Norte",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "fazer": [
+   "14 piscinas e parque aquático",
+   "Praia da Via Costeira",
+   "5 restaurantes e 6 bares"
+  ],
+  "dica": "O passeio de buggy em Genipabu é pago à parte.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: 14 piscinas e parque aquático. À noite, jantar no resort",
+   "Dia de praia da Via Costeira",
+   "5 restaurantes e 6 bares. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "vila-gale-cumbuco",
@@ -263,7 +439,23 @@
    "licenca": "CC BY-SA 4.0"
   },
   "documentos": null,
-  "extra": 0
+  "extra": 0,
+  "regiao": "Ceará",
+  "clima": "Maio já é época de chuva no litoral do Nordeste, com sol entre as pancadas e perto de 27 °C.",
+  "fazer": [
+   "Piscinas do resort",
+   "Praia do Cumbuco",
+   "Restaurantes e bares"
+  ],
+  "dica": "As aulas de kitesurf são pagas à parte.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: piscinas do resort. À noite, jantar no resort",
+   "Dia de praia do Cumbuco",
+   "Restaurantes e bares. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "riu-cancun",
@@ -285,7 +477,23 @@
    "licenca": "CC BY-SA 4.0"
   },
   "documentos": "Passaporte válido e visto. O México emite visto eletrônico para quem chega de avião.",
-  "extra": 110
+  "extra": 110,
+  "regiao": "Quintana Roo",
+  "clima": "Maio é quente, perto de 32 °C, com pancadas de chuva no fim do mês.",
+  "fazer": [
+   "Piscinas de frente para o mar",
+   "Praia do Caribe",
+   "Restaurantes e bares 24 horas"
+  ],
+  "dica": "O resort recebe só adultos.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: piscinas de frente para o mar. À noite, jantar no resort",
+   "Dia de praia do Caribe",
+   "Restaurantes e bares 24 horas. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "iberostar-cancun",
@@ -307,7 +515,23 @@
    "licenca": "CC BY-SA 4.0"
   },
   "documentos": "Passaporte válido e visto. O México emite visto eletrônico para quem chega de avião.",
-  "extra": 110
+  "extra": 110,
+  "regiao": "Quintana Roo",
+  "clima": "Maio é quente, perto de 32 °C, com pancadas de chuva no fim do mês.",
+  "fazer": [
+   "5 piscinas",
+   "Praia do Caribe",
+   "Restaurantes de vários países"
+  ],
+  "dica": "Reserve os restaurantes à la carte logo na chegada.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: 5 piscinas. À noite, jantar no resort",
+   "Dia de praia do Caribe",
+   "Restaurantes de vários países. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "decameron-cartagena",
@@ -329,7 +553,23 @@
    "licenca": "CC BY 2.0"
   },
   "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale. Confira também a vacina de febre amarela.",
-  "extra": 0
+  "extra": 0,
+  "regiao": "Bolívar",
+  "clima": "Maio é quente e úmido, perto de 31 °C, com chuva rápida.",
+  "fazer": [
+   "Piscina ao ar livre",
+   "Praia de Bocagrande",
+   "Restaurantes e bares"
+  ],
+  "dica": "A cidade murada fica perto e é mais bonita no fim da tarde.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: piscina ao ar livre. À noite, jantar no resort",
+   "Dia de praia de Bocagrande",
+   "Restaurantes e bares. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "dreams-karibana",
@@ -351,7 +591,23 @@
    "licenca": "CC BY-SA 4.0"
   },
   "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale. Confira também a vacina de febre amarela.",
-  "extra": 0
+  "extra": 0,
+  "regiao": "Bolívar",
+  "clima": "Maio é quente e úmido, perto de 31 °C, com chuva rápida.",
+  "fazer": [
+   "Piscinas entre palmeiras",
+   "Praia do resort",
+   "Restaurantes à la carte"
+  ],
+  "dica": "O campo de golfe pode ser cobrado à parte.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: piscinas entre palmeiras. À noite, jantar no resort",
+   "Dia de praia do resort",
+   "Restaurantes à la carte. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "decameron-isleno",
@@ -373,7 +629,23 @@
    "licenca": "CC BY 4.0"
   },
   "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale. San Andrés cobra o cartão de turista. Confira também a vacina de febre amarela.",
-  "extra": 400
+  "extra": 400,
+  "regiao": "San Andrés",
+  "clima": "Maio é quente, perto de 30 °C, com chuva passageira.",
+  "fazer": [
+   "Piscina ao ar livre",
+   "Praia Spratt Bight",
+   "Restaurantes e bares"
+  ],
+  "dica": "Compre o cartão de turista no aeroporto de conexão.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: piscina ao ar livre. À noite, jantar no resort",
+   "Dia de praia Spratt Bight",
+   "Restaurantes e bares. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "punta-sal",
@@ -395,7 +667,23 @@
    "licenca": "CC BY 3.0"
   },
   "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale.",
-  "extra": 0
+  "extra": 0,
+  "regiao": "Tumbes",
+  "clima": "Maio é seco e quente, perto de 29 °C.",
+  "fazer": [
+   "2 piscinas",
+   "Praia longa",
+   "6 bares e restaurantes"
+  ],
+  "dica": "O pôr do sol é no mar.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: 2 piscinas. À noite, jantar no resort",
+   "Dia de praia longa",
+   "6 bares e restaurantes. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "los-pinos",
@@ -418,7 +706,23 @@
    "licenca": "CC BY-SA 4.0"
   },
   "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale.",
-  "extra": 0
+  "extra": 0,
+  "regiao": "Santiago del Estero",
+  "clima": "Maio é seco, com dias amenos e noites frias.",
+  "fazer": [
+   "Piscinas termais",
+   "Spa e sauna",
+   "Refeições em bufê"
+  ],
+  "dica": "Leve roupa de frio para a noite.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã nas piscinas termais e tarde de descanso",
+   "Aproveitar: piscinas termais. À noite, jantar no resort",
+   "Dia de spa e sauna",
+   "Refeições em bufê. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  },
  {
   "slug": "colonia-west",
@@ -440,6 +744,22 @@
    "licenca": "CC BY-SA 3.0"
   },
   "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale.",
-  "extra": 0
+  "extra": 0,
+  "regiao": "Colônia",
+  "clima": "Maio é outono, com dias frescos perto de 17 °C.",
+  "fazer": [
+   "Piscina coberta",
+   "Bicicletas do hotel",
+   "Bar e restaurante"
+  ],
+  "dica": "Colonia del Sacramento fica a cerca de 1 hora, de carro.",
+  "chuva": "Piscina coberta ou spa, se o resort tiver, e tarde de bar e restaurante.",
+  "dias": [
+   "Manhã na piscina e almoço sem pressa; tarde de praia ou descanso",
+   "Aproveitar: piscina coberta. À noite, jantar no resort",
+   "Dia de bicicletas do hotel",
+   "Bar e restaurante. Fim de tarde no bar",
+   "Dia livre para repetir o lugar favorito e jantar especial de despedida"
+  ]
  }
 ]
