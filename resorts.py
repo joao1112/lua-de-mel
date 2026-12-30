@@ -60,17 +60,31 @@ def cabe_no_mes():
     return c.ler(c.USO_GOOGLE, {}).get(f"{hoje:%Y-%m}", 0) + 6 * resto < 236
 
 
+CONHECIDOS = re.compile(r"booking|hot[eé]is\.com|hotels\.com|hoteles\.com|expedia|decolar|despegar|trip\.com|agoda|cvc|azul viagens|zarpo|hurb"
+                        r"|iberostar|vila gal|palladium|decameron|salinas|enotel|summerville|japaratinga|la torre|cana brava|ocean palace|riu|hyatt"
+                        r"|porto seguro praia|los pinos|colonia west", re.I)
+
+
+def preco_confiavel(h):
+    """Menor total entre vendedores conhecidos. Google as vezes mostra revendas desconhecidas, bem mais baratas."""
+    bons = []
+    for k in (h.get("featured_prices") or []) + (h.get("prices") or []):
+        total = (k.get("total_rate") or {}).get("extracted_lowest")
+        if CONHECIDOS.search(str(k.get("source"))) and isinstance(total, (int, float)):
+            bons.append((total, str(k["source"])))
+    return min(bons) if bons else (None, None)
+
+
 def achar(resposta, r, n):
     """So aceita o resort certo, pelo nome, e com preco possivel para tudo incluso."""
     lista = list(resposta.get("properties") or [])
     if resposta.get("name"):
         lista.insert(0, resposta)
     for h in lista:
-        total = (h.get("total_rate") or {}).get("extracted_lowest")
+        total, site = preco_confiavel(h)
         if re.search(r["chave"], simples(h.get("name"))) and isinstance(total, (int, float)) and total >= 400 * n:
-            sites = [str(k.get("source")) for k in h.get("prices") or [] if k.get("source")]
-            return {"total": total, "nome": str(h["name"]), "nota": h.get("overall_rating"),
-                    "avaliacoes": h.get("reviews"), "sites": sites[:4], "quando": c.agora().isoformat()}
+            return {"total": total, "menor_no_google": (h.get("total_rate") or {}).get("extracted_lowest"), "nome": str(h["name"]), "nota": h.get("overall_rating"),
+                    "avaliacoes": h.get("reviews"), "sites": [site], "quando": c.agora().isoformat()}
     return None
 
 
@@ -81,13 +95,17 @@ def pesquisar_resorts(lista, hoteis, config):
         if not cabe_no_mes():
             raise c.Parar("Consultas gratuitas do mês reservadas para a lua de mel.")
         item = hoteis.setdefault(r["slug"], {})
-        achado = achar(c.google("google_hotels", {"q": f"{r['busca']}, {r['pais']}", "check_in_date": config["ida"],
-                                                  "check_out_date": config["volta"]}), r, noites(config))
-        item["tentado"] = c.agora().isoformat()
+        resposta = c.google("google_hotels", {"q": f"{r['busca']}, {r['pais']}", "check_in_date": config["ida"], "check_out_date": config["volta"]})
+        achado = achar(resposta, r, noites(config))
+        item["tentado"], item["regra"] = c.agora().isoformat(), 2
         if achado:
             item["preco"] = achado
         else:
-            c.registrar(f"{r['slug']}: sem preço de tudo incluso para as datas")
+            item.pop("preco", None)
+            vistos = [(str(h.get("name"))[:40], (h.get("total_rate") or {}).get("extracted_lowest"),
+                       [str(k.get("source")) for k in (h.get("featured_prices") or []) + (h.get("prices") or [])][:8])
+                      for h in ([resposta] if resposta.get("name") else []) + list(resposta.get("properties") or [])[:3]]
+            c.registrar(f"{r['slug']}: sem preço de vendedor conhecido; {vistos}")
         c.salvar(HOTEIS, hoteis)
 
 
@@ -122,20 +140,22 @@ def texto_da_proposta(r, hotel, voo, config, endereco):
     cias = list(dict.fromkeys("LATAM" if "latam" in k.lower() else "GOL" if k.lower().startswith("gol") else "Azul" if k.lower().startswith("azul") else k
                               for k in voo.get("companhias", [])))
     bandeira = "".join(chr(127397 + ord(k)) for k in c.SIGLAS[r["pais"]])
-    fonte = f", {r['foto']['autor']}, {r['foto']['licenca']}"
+    passa = total - config["orcamento"]
+    selo = f"✅ Cabe nos {c.reais(config['orcamento'])}" if passa <= 0 else f"⚠️ Passa {c.reais(passa)} dos {c.reais(config['orcamento'])}"
     linhas = [
-        f"{bandeira} *{r['nome']}*", f"📍 {r['lugar']}", f"_{r['frase']}_", "",
-        "🍹 *Tudo incluso no resort*", "Café da manhã, almoço, jantar, petiscos e bebidas", f"🏊 {r['piscina'][0].upper()}{r['piscina'][1:]}", "",
-        f"🏨 *{noites(config)} noites para o casal: {c.reais(hotel['total'])}*{nota(hotel)}",
-        f"🛏️ Reservar: {endereco}/resorts/hotel/{r['slug']}.html", "",
+        f"{bandeira} *{r['nome']}*, {r['lugar']}", f"_{r['frase']}_", "",
         "✈️ *Passagem de ida e volta*", f"Ida {ida:%d/%m}: {trecho(voo, 'ida')}", f"Volta {volta:%d/%m}: {trecho(voo, 'volta')}",
         f"{c.reais(voo['preco'])} o casal" + (", " + " e ".join(cias) if cias else ""),
         f"🎫 Comprar: {endereco}/resorts/voo/{r['slug']}.html", "",
-        f"🚗 Transfer e outros: {c.reais(transporte)}", "", f"💰 *Total do casal: {c.reais(total)}*", "",
-        *([f"🪪 {r['documentos']}", ""] if r["documentos"] else []),
-        f"📸 Ver a viagem: {endereco}/resorts/ofertas/{r['slug']}.html", "",
+        f"🏨 *Resort com tudo incluso*{nota(hotel)}", f"{c.reais(hotel['total'])} por {noites(config)} noites",
+        "🍹 Café, almoço, jantar, petiscos e bebidas", f"🏊 {r['piscina'][0].upper()}{r['piscina'][1:]}",
+        f"🛏️ Reservar: {endereco}/resorts/hotel/{r['slug']}.html", "",
+        "🌴 *O que aproveitar lá*", *["• " + k for k in r["fazer"][:3]], "",
+        "🍽️ Comida e bebida: já inclusas", f"🚗 Transfer e outros: {c.reais(transporte)}", "",
+        f"💰 *Total do casal: {c.reais(total)}*", selo, "",
+        f"📸 Fotos e roteiro: {endereco}/resorts/ofertas/{r['slug']}.html", "",
         f"_Passagem vista em {datetime.fromisoformat(voo['quando']):%d/%m/%Y} e resort em {datetime.fromisoformat(hotel['quando']):%d/%m/%Y}. "
-        f"Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região{fonte}._"]
+        f"Transfer e outros são estimativas. Confirme o \"tudo incluso\" antes de pagar. Foto da região: {r['foto']['autor']}, {r['foto']['licenca']}._"]
     return total, "\n".join(linhas)
 
 
@@ -169,20 +189,45 @@ def paginas(r, hotel, voo, rota, config, endereco):
         _, site, url = lista[0] if lista else (
             "", "Kayak", f"https://www.kayak.com.br/flights/{a}-{b}/{config['ida']}/{config['volta']}/2adults?sort=price_a")
         direto("voo", r, titulo, url, site)
-    total, transporte = conta(r, hotel, voo, config)
-    linhas = [("Resort com tudo incluso", hotel["total"]), ("Passagem de ida e volta", voo["preco"]), ("Transfer e outros (estimativa)", transporte)]
-    itens = "".join(f"<li>{e(n)}: <b>{e(c.reais(v))}</b></li>" for n, v in linhas)
-    pagina(SAIDA / "ofertas" / f"{r['slug']}.html", r["nome"],
-           f'<main class="miolo" style="padding:24px 0 60px"><img src="../fotos/{e(r["slug"])}.jpg" alt="{e(r["lugar"])}" style="width:100%;max-height:60vh;object-fit:cover;border-radius:12px">'
-           f'<h1 style="margin-top:24px">{e(r["nome"])}</h1><p>{e(r["lugar"])}, {e(r["pais"])}. {e(r["frase"])}</p>'
-           f"<p>De {datetime.fromisoformat(config['ida']):%d/%m/%Y} a {datetime.fromisoformat(config['volta']):%d/%m/%Y}, {noites(config)} noites, para o casal.</p><h2>O que está incluso</h2>"
-           f"<p>Café da manhã, almoço, jantar, petiscos e bebidas. Lazer: {e(r['piscina'])}. Confira na reserva o que o resort cobra à parte.</p>"
-           f"<h2>Quanto custa</h2><ul>{itens}</ul><p><b>Total do casal: {e(c.reais(total))}</b></p><p>Chegada: {e(r['chegada'])}.</p>"
-           + (f"<p>Documentos: {e(r['documentos'])}</p>" if r["documentos"] else "")
-           + f'<p><a class="botao" href="../hotel/{e(r["slug"])}.html">Reservar o resort</a></p><p><a class="botao" href="../voo/{e(r["slug"])}.html">Comprar a passagem</a></p>'
-           f"<p><small>Foto da região: {e(r['foto']['autor'])}, {e(r['foto']['licenca'])}.</small></p></main>",
-           f'<meta property="og:type" content="website"><meta property="og:title" content="{e(r["nome"])}: tudo incluso">'
-           f'<meta property="og:description" content="{e(r["frase"])}"><meta property="og:image" content="{e(endereco)}/resorts/fotos/{e(r["slug"])}.jpg">')
+    foto = f"{endereco}/resorts/fotos/{r['slug']}.jpg"
+    casca(SAIDA / "ofertas" / f"{r['slug']}.html", r["nome"], f"{r['nome']}: tudo incluso", r["frase"], foto, "../",
+          f' data-pagina="destino" data-id="{e(r["slug"])}"')
+
+
+def casca(caminho, titulo, chamada, frase, foto, base, corpo):
+    """Pagina vazia: quem desenha e o app.js, igual ao site de casamento."""
+    caminho.parent.mkdir(parents=True, exist_ok=True)
+    caminho.write_text(
+        f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">{f"<base href={chr(34)}{base}{chr(34)}>" if base else ""}'
+        '<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">'
+        f'<title>{e(titulo)}</title><meta property="og:type" content="website"><meta property="og:title" content="{e(chamada)}">'
+        f'<meta property="og:description" content="{e(frase)}"><meta property="og:image" content="{e(foto)}">'
+        f'<link rel="stylesheet" href="../estilo.css"></head><body{corpo}><div id="app"><p class="espera">Carregando a viagem…</p></div>'
+        '<script src="dados.js"></script><script src="app.js"></script></body></html>', encoding="utf-8")
+
+
+def dados_do_site(resorts, voos, hoteis, prontas, config, endereco):
+    historico, lista = c.ler(c.HISTORICO, {}), []
+    for r in resorts:
+        if r["slug"] not in prontas:
+            continue
+        h = hoteis[r["slug"]]["preco"]
+        lista.append({**{k: r[k] for k in ("slug", "nome", "pais", "regiao", "frase", "clima", "chuva", "dica", "fazer", "dias", "documentos",
+                                            "extra", "chegada", "foto", "piscina")},
+                      "aeroportos": [k for k in r["aeroportos"] if k in voos], "diaria": [h["total"] / noites(config)] * 2,
+                      "transporte": [2 * r["transfer"]] * 2, "texto": prontas[r["slug"]]["texto"],
+                      "hotel": {"nome": h["nome"], "nota": f"{h['nota']:.1f} de 5".replace(".", ",") if h.get("nota") else "",
+                                "avaliacoes": h.get("avaliacoes"), "total": h["total"], "fonte": "Google Hotéis",
+                                "visto": f"{datetime.fromisoformat(h['quando']):%d/%m/%Y}"}})
+    limpos = {k: {"preco": p["preco"], "quando": p["quando"], "companhias": p.get("companhias", []),
+                  "compra": [x[1] for x in c.compras(p, config)], "trajeto": p.get("trajeto") or {}, "outros": [],
+                  "antes": [x[1] for x in historico.get(k, [])][-6:-1]} for k, p in voos.items()}
+    publico = {**{k: config[k] for k in ("ida", "volta", "orcamento", "cidade_origem", "ida_ao_aeroporto")}, "endereco": endereco + "/resorts"}
+    texto = c.json.dumps({"config": publico, "destinos": lista, "precos": limpos, "atualizado": c.agora().isoformat()}, ensure_ascii=False)
+    texto = texto.replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
+    (SAIDA / "dados.js").write_text("window.DADOS = " + texto + ";\n", encoding="utf-8")
+    casca(SAIDA / "index.html", "Promo Resorts", "Promo Resorts: tudo incluso", "Fotos, roteiro, passagem, resort e o valor total de cada viagem.",
+          f"{endereco}/resorts/fotos/salinas-maragogi.jpg", "", "")
 
 
 def montar(resorts, voos, hoteis, config):
@@ -198,8 +243,10 @@ def montar(resorts, voos, hoteis, config):
         total, texto = texto_da_proposta(r, hotel, voos[rota], config, endereco)
         paginas(r, hotel, voos[rota], rota, config, endereco)
         prontas[r["slug"]] = {"nome": r["nome"], "lugar": r["lugar"], "total": round(total), "foto": f"site/resorts/fotos/{r['slug']}.jpg",
-                              "resort_visto": hotel["quando"], "voo_visto": voos[rota]["quando"], "texto": texto}
-    c.salvar(SAIDA / "propostas.json", {"atualizado": c.agora().isoformat(), "fora": fora, "propostas": prontas})
+                              "resort_visto": hotel["quando"], "voo_visto": voos[rota]["quando"], "texto": texto,
+                              "enviar": total <= config["teto_de_envio"]}
+    dados_do_site(resorts, voos, hoteis, prontas, config, endereco)
+    c.salvar(SAIDA / "propostas.json", {"teto_de_envio": config["teto_de_envio"], "atualizado": c.agora().isoformat(), "fora": fora, "propostas": prontas})
     return prontas, fora
 
 
@@ -214,7 +261,7 @@ def principal():
         rotas = list(dict.fromkeys(k for r in resorts for k in r["aeroportos"]))
         tentou = c.ler(ESTADO, {}).get("tentou", {})
         nunca_voo = [k for k in rotas if k not in voos and k not in tentou]
-        nunca_hotel = [r for r in resorts if r["slug"] not in hoteis]
+        nunca_hotel = [r for r in resorts if r["slug"] not in hoteis or hoteis[r["slug"]].get("regra") != 2]
         nova = janela and c.ler(ESTADO, {}).get("ultima_janela") != janela
         if nova or nunca_voo or nunca_hotel:
             hora = lambda k: max(tentou.get(k, ""), (voos.get(k) or {}).get("quando", ""))
