@@ -6,6 +6,7 @@
 Usa de central.py so as funcoes de consulta. Precos, estado e paginas ficam em resorts/ e em site/resorts/.
 Os contadores de consultas gratuitas (uso.json e google_uso.json) sao os mesmos, porque a chave e a mesma.
 """
+import base64
 import calendar
 import html
 import os
@@ -42,6 +43,15 @@ def idade(item):
 
 
 # ---------- resorts (Google Hoteis) ----------
+
+def periodo_google(ida, volta):
+    """Parametro de datas do Google Hoteis, para o link ja abrir no periodo certo."""
+    bloco = lambda n, b: bytes([n, len(b)]) + b
+    dia = lambda t: b"\x08" + bytes([t.year & 127 | 128, t.year >> 7]) + b"\x10" + bytes([t.month]) + b"\x18" + bytes([t.day])
+    datas = bloco(0x0A, dia(ida)) + bloco(0x12, dia(volta)) + b"\x18" + bytes([(volta - ida).days])
+    corpo = (bytes.fromhex("0801120a0a0208030a0208031000") + bloco(0x1A, bloco(0x12, bloco(0x12, datas) + b"\x32\x02\x10\x00"))
+             + bytes.fromhex("2a070a053a0342524c"))
+    return base64.urlsafe_b64encode(corpo).decode().rstrip("=")
 
 def cabe_no_mes():
     """Deixa reservadas as 6 consultas por dia do robo de lua de mel ate o fim do mes."""
@@ -109,7 +119,7 @@ def nota(hotel):
 def texto_da_proposta(r, hotel, voo, config, endereco):
     ida, volta = (datetime.fromisoformat(config[k]) for k in ("ida", "volta"))
     total, transporte = conta(r, hotel, voo, config)
-    cias = list(dict.fromkeys("LATAM" if "latam" in k.lower() else "GOL" if k.lower().startswith("gol") else k
+    cias = list(dict.fromkeys("LATAM" if "latam" in k.lower() else "GOL" if k.lower().startswith("gol") else "Azul" if k.lower().startswith("azul") else k
                               for k in voo.get("companhias", [])))
     bandeira = "".join(chr(127397 + ord(k)) for k in c.SIGLAS[r["pais"]])
     fonte = f", {r['foto']['autor']}, {r['foto']['licenca']}"
@@ -144,9 +154,10 @@ def direto(pasta, r, titulo, url, site):
 
 
 def paginas(r, hotel, voo, rota, config, endereco):
-    busca = ("https://www.booking.com/searchresults.pt-br.html?ss=" + quote(f"{hotel['nome']}, {r['lugar'].split(',')[0]}, {r['pais']}")
-             + f"&checkin={config['ida']}&checkout={config['volta']}&group_adults=2&no_rooms=1&group_children=0&selected_currency=BRL")
-    direto("hotel", r, f"{r['nome']}, {r['lugar']}", busca, "Booking.com")
+    ida, volta = (datetime.fromisoformat(config[k]) for k in ("ida", "volta"))
+    busca = ("https://www.google.com/travel/search?q=" + quote(f"{hotel['nome']}, {r['lugar'].split(',')[0]}, {r['pais']}")
+             + f"&hl=pt-BR&gl=br&curr=BRL&ts={periodo_google(ida, volta)}")
+    direto("hotel", r, f"{r['nome']}, {r['lugar']}", busca, "o preço no Google Hotéis")
     lista = c.compras(voo, config)
     titulo = f"Passagem de ida e volta para {r['nome']}"
     if len(lista) == 2:
