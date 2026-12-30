@@ -1,0 +1,476 @@
+{
+ "SAO-MCZ": {
+  "preco": 2603.0,
+  "quando": "2026-12-30T13:21:06.053756-03:00",
+  "companhias": [
+   "LATAM Chile"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "MCZ",
+    "sai": "2027-05-09T09:30",
+    "chega": "2027-05-09T12:20",
+    "paradas": 0,
+    "voos": [
+     "LA3450"
+    ]
+   },
+   "volta": {
+    "de": "MCZ",
+    "para": "VCP",
+    "sai": "2027-05-15T04:40",
+    "chega": "2027-05-15T10:40",
+    "paradas": 1,
+    "voos": [
+     "LA3763",
+     "LA3280"
+    ]
+   }
+  }
+ },
+ "SAO-REC": {
+  "preco": 1720.0,
+  "quando": "2026-12-30T13:21:12.058704-03:00",
+  "companhias": [
+   "Azul Brazilian Airlines"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "REC",
+    "sai": "2027-05-09T05:00",
+    "chega": "2027-05-09T08:00",
+    "paradas": 0,
+    "voos": [
+     "AD4232"
+    ]
+   },
+   "volta": {
+    "de": "REC",
+    "para": "CGH",
+    "sai": "2027-05-15T12:50",
+    "chega": "2027-05-15T16:10",
+    "paradas": 0,
+    "voos": [
+     "AD2450"
+    ]
+   }
+  },
+  "links": [
+   {
+    "site": "Azul",
+    "url": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=GRU&c[0].std=05/09/2027&c[0].as=REC&c[1].ds=REC&c[1].std=05/15/2027&c[1].as=CGH&p[0].t=ADT&p[0].c=2&p[0].cp=false&f.dl=3&f.dr=3&cc=BRL",
+    "exato": false,
+    "codigo": "5f3f2135c5c8a5125190351425261c5c"
+   }
+  ],
+  "link": {
+   "site": "Azul",
+   "url": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=GRU&c[0].std=05/09/2027&c[0].as=REC&c[1].ds=REC&c[1].std=05/15/2027&c[1].as=CGH&p[0].t=ADT&p[0].c=2&p[0].cp=false&f.dl=3&f.dr=3&cc=BRL",
+   "exato": false,
+   "codigo": "5f3f2135c5c8a5125190351425261c5c"
+  }
+ },
+ "SAO-BPS": {
+  "preco": 1685.0,
+  "quando": "2026-12-30T13:21:18.699213-03:00",
+  "companhias": [
+   "Azul Brazilian Airlines"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "VCP",
+    "para": "BPS",
+    "sai": "2027-05-09T06:05",
+    "chega": "2027-05-09T07:55",
+    "paradas": 0,
+    "voos": [
+     "AD2476"
+    ]
+   },
+   "volta": {
+    "de": "BPS",
+    "para": "CGH",
+    "sai": "2027-05-15T17:10",
+    "chega": "2027-05-15T19:20",
+    "paradas": 0,
+    "voos": [
+     "AD2502"
+    ]
+   }
+  },
+  "links": [
+   {
+    "site": "Azul",
+    "url": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=VCP&c[0].std=05/09/2027&c[0].as=BPS&c[1].ds=BPS&c[1].std=05/15/2027&c[1].as=CGH&p[0].t=ADT&p[0].c=2&p[0].cp=false&f.dl=3&f.dr=3&cc=BRL",
+    "exato": false,
+    "codigo": "a3698dba8765cdfc46011a58621d51f4"
+   }
+  ],
+  "link": {
+   "site": "Azul",
+   "url": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=VCP&c[0].std=05/09/2027&c[0].as=BPS&c[1].ds=BPS&c[1].std=05/15/2027&c[1].as=CGH&p[0].t=ADT&p[0].c=2&p[0].cp=false&f.dl=3&f.dr=3&cc=BRL",
+   "exato": false,
+   "codigo": "a3698dba8765cdfc46011a58621d51f4"
+  }
+ },
+ "SAO-IOS": {
+  "preco": 1916.0,
+  "quando": "2026-12-30T13:21:23.630764-03:00",
+  "companhias": [
+   "LATAM Chile"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "CGH",
+    "para": "IOS",
+    "sai": "2027-05-09T10:00",
+    "chega": "2027-05-09T12:05",
+    "paradas": 0,
+    "voos": [
+     "LA3954"
+    ]
+   },
+   "volta": {
+    "de": "IOS",
+    "para": "GRU",
+    "sai": "2027-05-15T10:35",
+    "chega": "2027-05-15T12:45",
+    "paradas": 0,
+    "voos": [
+     "LA3593"
+    ]
+   }
+  }
+ },
+ "SAO-SSA": {
+  "preco": 1159.0,
+  "quando": "2026-12-30T13:21:29.541638-03:00",
+  "companhias": [
+   "LATAM Chile"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "SSA",
+    "sai": "2027-05-09T12:25",
+    "chega": "2027-05-09T14:40",
+    "paradas": 0,
+    "voos": [
+     "LA3548"
+    ]
+   },
+   "volta": {
+    "de": "SSA",
+    "para": "GRU",
+    "sai": "2027-05-15T14:30",
+    "chega": "2027-05-15T22:15",
+    "paradas": 1,
+    "voos": [
+     "LA3817",
+     "LA4560"
+    ]
+   }
+  }
+ },
+ "SAO-NAT": {
+  "preco": 2319.0,
+  "quando": "2026-12-30T13:21:36.183735-03:00",
+  "companhias": [
+   "LATAM Chile"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "NAT",
+    "sai": "2027-05-09T22:20",
+    "chega": "2027-05-10T01:35",
+    "paradas": 0,
+    "voos": [
+     "LA3444"
+    ]
+   },
+   "volta": {
+    "de": "NAT",
+    "para": "CGH",
+    "sai": "2027-05-15T16:15",
+    "chega": "2027-05-15T22:20",
+    "paradas": 1,
+    "voos": [
+     "LA3497",
+     "LA3023"
+    ]
+   }
+  }
+ },
+ "SAO-FOR": {
+  "preco": 1901.0,
+  "quando": "2026-12-30T13:21:41.493834-03:00",
+  "companhias": [
+   "Azul Brazilian Airlines"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "VCP",
+    "para": "FOR",
+    "sai": "2027-05-09T13:20",
+    "chega": "2027-05-09T16:50",
+    "paradas": 0,
+    "voos": [
+     "AD2434"
+    ]
+   },
+   "volta": {
+    "de": "FOR",
+    "para": "VCP",
+    "sai": "2027-05-15T03:15",
+    "chega": "2027-05-15T06:45",
+    "paradas": 0,
+    "voos": [
+     "AD6091"
+    ]
+   }
+  },
+  "links": [
+   {
+    "site": "Azul",
+    "url": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=VCP&c[0].std=05/09/2027&c[0].as=FOR&c[1].ds=FOR&c[1].std=05/15/2027&c[1].as=VCP&p[0].t=ADT&p[0].c=2&p[0].cp=false&f.dl=3&f.dr=3&cc=BRL",
+    "exato": false,
+    "codigo": "f4f13b27c67d34a27072207cc5a9e14a"
+   }
+  ],
+  "link": {
+   "site": "Azul",
+   "url": "https://www.voeazul.com.br/br/pt/home/selecao-voo?c[0].ds=VCP&c[0].std=05/09/2027&c[0].as=FOR&c[1].ds=FOR&c[1].std=05/15/2027&c[1].as=VCP&p[0].t=ADT&p[0].c=2&p[0].cp=false&f.dl=3&f.dr=3&cc=BRL",
+   "exato": false,
+   "codigo": "f4f13b27c67d34a27072207cc5a9e14a"
+  }
+ },
+ "SAO-CUN": {
+  "preco": 5372.0,
+  "quando": "2026-12-30T13:21:47.940177-03:00",
+  "companhias": [
+   "Arajet"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "CUN",
+    "sai": "2027-05-09T04:10",
+    "chega": "2027-05-09T13:32",
+    "paradas": 1,
+    "voos": [
+     "DM6087",
+     "DM7006"
+    ]
+   },
+   "volta": {
+    "de": "CUN",
+    "para": "GRU",
+    "sai": "2027-05-15T12:35",
+    "chega": "2027-05-16T03:10",
+    "paradas": 1,
+    "voos": [
+     "DM7007",
+     "DM6086"
+    ]
+   }
+  }
+ },
+ "SAO-CTG": {
+  "preco": 5569.0,
+  "quando": "2026-12-30T13:21:56.592339-03:00",
+  "companhias": [
+   "Avianca"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "CTG",
+    "sai": "2027-05-09T07:35",
+    "chega": "2027-05-09T16:40",
+    "paradas": 1,
+    "voos": [
+     "AV86",
+     "AV9758"
+    ]
+   },
+   "volta": {
+    "de": "CTG",
+    "para": "GRU",
+    "sai": "2027-05-15T18:25",
+    "chega": "2027-05-16T05:25",
+    "paradas": 1,
+    "voos": [
+     "AV9743",
+     "AV85"
+    ]
+   }
+  },
+  "links": [
+   {
+    "site": "Avianca",
+    "url": "https://controller.avianca.com/api/redirectMetasearch?fi=202705090735&toFlights=AV9743%2CAV85&fr=202705151825&cco=GRU&ccd=CTG&na=2&nn=0&ni=0&nj=0&fromFlights=AV86%2CAV9758&FriendlyID=&FriendlyIDNegoF=&lan=PT&backend=PRD&Pais=BR",
+    "exato": false,
+    "codigo": "5f925727dba9d72436d7932e249cef3a"
+   }
+  ],
+  "link": {
+   "site": "Avianca",
+   "url": "https://controller.avianca.com/api/redirectMetasearch?fi=202705090735&toFlights=AV9743%2CAV85&fr=202705151825&cco=GRU&ccd=CTG&na=2&nn=0&ni=0&nj=0&fromFlights=AV86%2CAV9758&FriendlyID=&FriendlyIDNegoF=&lan=PT&backend=PRD&Pais=BR",
+   "exato": false,
+   "codigo": "5f925727dba9d72436d7932e249cef3a"
+  }
+ },
+ "SAO-ADZ": {
+  "preco": 6593.0,
+  "quando": "2026-12-30T13:22:02.936218-03:00",
+  "companhias": [
+   "Avianca"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "ADZ",
+    "sai": "2027-05-09T07:35",
+    "chega": "2027-05-09T18:00",
+    "paradas": 1,
+    "voos": [
+     "AV86",
+     "AV9776"
+    ]
+   },
+   "volta": {
+    "de": "ADZ",
+    "para": "GRU",
+    "sai": "2027-05-15T12:05",
+    "chega": "2027-05-16T01:10",
+    "paradas": 1,
+    "voos": [
+     "AV8561",
+     "AV161"
+    ]
+   }
+  },
+  "links": [
+   {
+    "site": "Avianca",
+    "url": "https://controller.avianca.com/api/redirectMetasearch?fi=202705090735&toFlights=AV8561%2CAV161&fr=202705151205&cco=GRU&ccd=ADZ&na=2&nn=0&ni=0&nj=0&fromFlights=AV86%2CAV9776&FriendlyID=&FriendlyIDNegoF=&lan=PT&backend=PRD&Pais=BR",
+    "exato": false,
+    "codigo": "9584867d41c4dfa9099ebb710efbb1e7"
+   }
+  ],
+  "link": {
+   "site": "Avianca",
+   "url": "https://controller.avianca.com/api/redirectMetasearch?fi=202705090735&toFlights=AV8561%2CAV161&fr=202705151205&cco=GRU&ccd=ADZ&na=2&nn=0&ni=0&nj=0&fromFlights=AV86%2CAV9776&FriendlyID=&FriendlyIDNegoF=&lan=PT&backend=PRD&Pais=BR",
+   "exato": false,
+   "codigo": "9584867d41c4dfa9099ebb710efbb1e7"
+  }
+ },
+ "SAO-TBP": {
+  "preco": 6547.0,
+  "quando": "2026-12-30T13:22:09.510893-03:00",
+  "companhias": [
+   "LATAM Chile"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "TBP",
+    "sai": "2027-05-09T07:30",
+    "chega": "2027-05-09T15:40",
+    "paradas": 1,
+    "voos": [
+     "LA8098",
+     "LA2084"
+    ]
+   },
+   "volta": {
+    "de": "TBP",
+    "para": "GRU",
+    "sai": "2027-05-15T12:50",
+    "chega": "2027-05-16T04:15",
+    "paradas": 1,
+    "voos": [
+     "LA2051",
+     "LA2418"
+    ]
+   }
+  }
+ },
+ "SAO-TUC": {
+  "preco": 4596.0,
+  "quando": "2026-12-30T13:22:16.803239-03:00",
+  "companhias": [
+   "Jetsmart Chile"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "TUC",
+    "sai": "2027-05-09T12:40",
+    "chega": "2027-05-10T15:30",
+    "paradas": 1,
+    "voos": [
+     "JA790",
+     "JA3236"
+    ]
+   },
+   "volta": {
+    "de": "TUC",
+    "para": "GRU",
+    "sai": "2027-05-15T08:45",
+    "chega": "2027-05-16T11:40",
+    "paradas": 1,
+    "voos": [
+     "JA3231",
+     "JA791"
+    ]
+   }
+  },
+  "links": [
+   {
+    "site": "JetSMART",
+    "url": "https://booking.jetsmart.com/Flight/InternalSelect?o1=GRU&d1=TUC&dd1=2027-05-09&ADT=2&CHD=0&inl=0&culture=pt-br&rc=BR&s=true&mon=true&r=true&dd2=2027-05-15&cur=BRL",
+    "exato": false,
+    "codigo": "98263e2760846aafa8b23ae3e53dfd20"
+   }
+  ],
+  "link": {
+   "site": "JetSMART",
+   "url": "https://booking.jetsmart.com/Flight/InternalSelect?o1=GRU&d1=TUC&dd1=2027-05-09&ADT=2&CHD=0&inl=0&culture=pt-br&rc=BR&s=true&mon=true&r=true&dd2=2027-05-15&cur=BRL",
+   "exato": false,
+   "codigo": "98263e2760846aafa8b23ae3e53dfd20"
+  }
+ },
+ "SAO-MVD": {
+  "preco": 4393.0,
+  "quando": "2026-12-30T13:22:50.312587-03:00",
+  "companhias": [
+   "LATAM Chile"
+  ],
+  "trajeto": {
+   "ida": {
+    "de": "GRU",
+    "para": "MVD",
+    "sai": "2027-05-09T08:20",
+    "chega": "2027-05-09T11:05",
+    "paradas": 0,
+    "voos": [
+     "LA8118"
+    ]
+   },
+   "volta": {
+    "de": "MVD",
+    "para": "GRU",
+    "sai": "2027-05-15T02:35",
+    "chega": "2027-05-15T05:20",
+    "paradas": 0,
+    "voos": [
+     "LA8119"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "atualizado": "2026-12-30T13:24:20.174837-03:00",
+ "fora": {
+  "los-pinos": "sem preço de resort",
+  "colonia-west": "sem preço de resort"
+ },
+ "propostas": {
+  "salinas-maragogi": {
+   "nome": "Salinas Maragogi",
+   "lugar": "Maragogi, Alagoas",
+   "total": 18623,
+   "foto": "site/resorts/fotos/salinas-maragogi.jpg",
+   "resort_visto": "2026-12-30T13:23:09.190607-03:00",
+   "voo_visto": "2026-12-30T13:21:12.058704-03:00",
+   "texto": "🇧🇷 *Salinas Maragogi*\n📍 Maragogi, Alagoas\n_À beira-mar, na terra das piscinas naturais._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 10 piscinas\n\n🏨 *6 noites para o casal: R$ 15.573* (nota 4,7 de 5, 9.241 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/salinas-maragogi.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 05:00 → REC 08:00, direto\nVolta 15/05: REC 12:50 → CGH 16:10, direto\nR$ 1.720 o casal, Azul Brazilian Airlines\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/salinas-maragogi.html\n\n🚗 Transfer e outros: R$ 1.330\n\n💰 *Total do casal: R$ 18.623*\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/salinas-maragogi.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, MTur Destinos, domínio público._"
+  },
+  "salinas-maceio": {
+   "nome": "Salinas Maceió",
+   "lugar": "Maceió, Alagoas",
+   "total": 16164,
+   "foto": "site/resorts/fotos/salinas-maceio.jpg",
+   "resort_visto": "2026-12-30T13:23:10.824811-03:00",
+   "voo_visto": "2026-12-30T13:21:06.053756-03:00",
+   "texto": "🇧🇷 *Salinas Maceió*\n📍 Maceió, Alagoas\n_Na Praia de Ipioca, no litoral norte de Maceió._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 Piscinas no resort\n\n🏨 *6 noites para o casal: R$ 12.731* (nota 4,7 de 5, 6.101 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/salinas-maceio.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 09:30 → MCZ 12:20, direto\nVolta 15/05: MCZ 04:40 → VCP 10:40, 1 parada\nR$ 2.603 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/salinas-maceio.html\n\n🚗 Transfer e outros: R$ 830\n\n💰 *Total do casal: R$ 16.164*\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/salinas-maceio.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, Marinelson Almeida, CC BY 2.0._"
+  },
+  "japaratinga": {
+   "nome": "Japaratinga Lounge Resort",
+   "lugar": "Japaratinga, Alagoas",
+   "total": 16623,
+   "foto": "site/resorts/fotos/japaratinga.jpg",
+   "resort_visto": "2026-12-30T13:23:12.909824-03:00",
+   "voo_visto": "2026-12-30T13:21:12.058704-03:00",
+   "texto": "🇧🇷 *Japaratinga Lounge Resort*\n📍 Japaratinga, Alagoas\n_Eleito o melhor resort do Brasil no Prêmio Melhores Destinos 2025/2026._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 Várias piscinas, uma delas de correnteza\n\n🏨 *6 noites para o casal: R$ 13.573* (nota 4,8 de 5, 5.462 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/japaratinga.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 05:00 → REC 08:00, direto\nVolta 15/05: REC 12:50 → CGH 16:10, direto\nR$ 1.720 o casal, Azul Brazilian Airlines\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/japaratinga.html\n\n🚗 Transfer e outros: R$ 1.330\n\n💰 *Total do casal: R$ 16.623*\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/japaratinga.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, Otávio Nogueira, CC BY 2.0._"
+  },
+  "enotel": {
+   "nome": "Enotel Porto de Galinhas",
+   "lugar": "Porto de Galinhas, Pernambuco",
+   "total": 13206,
+   "foto": "site/resorts/fotos/enotel.jpg",
+   "resort_visto": "2026-12-30T13:23:14.883692-03:00",
+   "voo_visto": "2026-12-30T13:21:12.058704-03:00",
+   "texto": "🇧🇷 *Enotel Porto de Galinhas*\n📍 Porto de Galinhas, Pernambuco\n_Resort com parque aquático na Praia do Cupe._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 Piscina de ondas e rio lento\n\n🏨 *6 noites para o casal: R$ 10.556* (nota 4,6 de 5, 27.243 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/enotel.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 05:00 → REC 08:00, direto\nVolta 15/05: REC 12:50 → CGH 16:10, direto\nR$ 1.720 o casal, Azul Brazilian Airlines\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/enotel.html\n\n🚗 Transfer e outros: R$ 930\n\n💰 *Total do casal: R$ 13.206*\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/enotel.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, Jobosco, CC BY-SA 4.0._"
+  },
+  "summerville": {
+   "nome": "Summerville Resort",
+   "lugar": "Muro Alto, Pernambuco",
+   "total": 17016,
+   "foto": "site/resorts/fotos/summerville.jpg",
+   "resort_visto": "2026-12-30T13:23:16.779402-03:00",
+   "voo_visto": "2026-12-30T13:21:12.058704-03:00",
+   "texto": "🇧🇷 *Summerville Resort*\n📍 Muro Alto, Pernambuco\n_Pé na areia em uma praia de águas calmas._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 Conjunto de piscinas\n\n🏨 *6 noites para o casal: R$ 14.366* (nota 4,8 de 5, 6.430 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/summerville.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 05:00 → REC 08:00, direto\nVolta 15/05: REC 12:50 → CGH 16:10, direto\nR$ 1.720 o casal, Azul Brazilian Airlines\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/summerville.html\n\n🚗 Transfer e outros: R$ 930\n\n💰 *Total do casal: R$ 17.016*\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/summerville.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, MTur Destinos, domínio público._"
+  },
+  "la-torre": {
+   "nome": "La Torre Resort",
+   "lugar": "Porto Seguro, Bahia",
+   "total": 12722,
+   "foto": "site/resorts/fotos/la-torre.jpg",
+   "resort_visto": "2026-12-30T13:23:18.295648-03:00",
+   "voo_visto": "2026-12-30T13:21:18.699213-03:00",
+   "texto": "🇧🇷 *La Torre Resort*\n📍 Porto Seguro, Bahia\n_Perto do aeroporto e de frente para a Praia do Mutá._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 6 piscinas\n\n🏨 *6 noites para o casal: R$ 10.467* (nota 4,7 de 5, 10.936 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/la-torre.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: VCP 06:05 → BPS 07:55, direto\nVolta 15/05: BPS 17:10 → CGH 19:20, direto\nR$ 1.685 o casal, Azul Brazilian Airlines\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/la-torre.html\n\n🚗 Transfer e outros: R$ 570\n\n💰 *Total do casal: R$ 12.722*\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/la-torre.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, MTur Destinos, domínio público._"
+  },
+  "porto-seguro-praia": {
+   "nome": "Porto Seguro Praia Resort",
+   "lugar": "Porto Seguro, Bahia",
+   "total": 9884,
+   "foto": "site/resorts/fotos/porto-seguro-praia.jpg",
+   "resort_visto": "2026-12-30T13:23:23.761753-03:00",
+   "voo_visto": "2026-12-30T13:21:18.699213-03:00",
+   "texto": "🇧🇷 *Porto Seguro Praia Resort*\n📍 Porto Seguro, Bahia\n_Muito verde e clube de praia próprio._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 Piscina principal grande com jacuzzi\n\n🏨 *6 noites para o casal: R$ 7.629* (nota 4,4 de 5, 5.827 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/porto-seguro-praia.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: VCP 06:05 → BPS 07:55, direto\nVolta 15/05: BPS 17:10 → CGH 19:20, direto\nR$ 1.685 o casal, Azul Brazilian Airlines\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/porto-seguro-praia.html\n\n🚗 Transfer e outros: R$ 570\n\n💰 *Total do casal: R$ 9.884*\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/porto-seguro-praia.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, MTur Destinos, domínio público._"
+  },
+  "cana-brava": {
+   "nome": "Cana Brava Resort",
+   "lugar": "Ilhéus, Bahia",
+   "total": 13609,
+   "foto": "site/resorts/fotos/cana-brava.jpg",
+   "resort_visto": "2026-12-30T13:23:25.532579-03:00",
+   "voo_visto": "2026-12-30T13:21:23.630764-03:00",
+   "texto": "🇧🇷 *Cana Brava Resort*\n📍 Ilhéus, Bahia\n_Coqueiros e praia longa ao sul de Ilhéus._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 Piscina no resort\n\n🏨 *6 noites para o casal: R$ 10.963* (nota 4,7 de 5, 18.440 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/cana-brava.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: CGH 10:00 → IOS 12:05, direto\nVolta 15/05: IOS 10:35 → GRU 12:45, direto\nR$ 1.916 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/cana-brava.html\n\n🚗 Transfer e outros: R$ 730\n\n💰 *Total do casal: R$ 13.609*\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/cana-brava.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, Denise Mayumi, CC BY 2.0._"
+  },
+  "imbassai": {
+   "nome": "Grand Palladium Imbassaí",
+   "lugar": "Imbassaí, Bahia",
+   "total": 11765,
+   "foto": "site/resorts/fotos/imbassai.jpg",
+   "resort_visto": "2026-12-30T13:23:27.021604-03:00",
+   "voo_visto": "2026-12-30T13:21:29.541638-03:00",
+   "texto": "🇧🇷 *Grand Palladium Imbassaí*\n📍 Imbassaí, Bahia\n_Vários restaurantes entre a mata, o rio e o mar._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 Piscinas no resort\n\n🏨 *6 noites para o casal: R$ 9.476* (nota 4,8 de 5, 61.544 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/imbassai.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 12:25 → SSA 14:40, direto\nVolta 15/05: SSA 14:30 → GRU 22:15, 1 parada\nR$ 1.159 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/imbassai.html\n\n🚗 Transfer e outros: R$ 1.130\n\n💰 *Total do casal: R$ 11.765*\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/imbassai.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, Samory Pereira Santos, CC BY-SA 4.0._"
+  },
+  "iberostar-bahia": {
+   "nome": "Iberostar Waves Bahia",
+   "lugar": "Praia do Forte, Bahia",
+   "total": 10827,
+   "foto": "site/resorts/fotos/iberostar-bahia.jpg",
+   "resort_visto": "2026-12-30T13:23:28.613785-03:00",
+   "voo_visto": "2026-12-30T13:21:29.541638-03:00",
+   "texto": "🇧🇷 *Iberostar Waves Bahia*\n📍 Praia do Forte, Bahia\n_Resort de praia perto da vila de Praia do Forte._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 Piscinas ao ar livre\n\n🏨 *6 noites para o casal: R$ 8.538* (nota 4,8 de 5, 26.423 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/iberostar-bahia.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 12:25 → SSA 14:40, direto\nVolta 15/05: SSA 14:30 → GRU 22:15, 1 parada\nR$ 1.159 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/iberostar-bahia.html\n\n🚗 Transfer e outros: R$ 1.130\n\n💰 *Total do casal: R$ 10.827*\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/iberostar-bahia.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, Roberta Mendes de Sá, CC BY-SA 4.0._"
+  },
+  "ocean-palace": {
+   "nome": "Ocean Palace",
+   "lugar": "Natal, Rio Grande do Norte",
+   "total": 13372,
+   "foto": "site/resorts/fotos/ocean-palace.jpg",
+   "resort_visto": "2026-12-30T13:23:30.749027-03:00",
+   "voo_visto": "2026-12-30T13:21:36.183735-03:00",
+   "texto": "🇧🇷 *Ocean Palace*\n📍 Natal, Rio Grande do Norte\n_Na Via Costeira, de frente para o mar._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 14 piscinas, com parque aquático\n\n🏨 *6 noites para o casal: R$ 10.223* (nota 4,6 de 5, 9.127 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/ocean-palace.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 22:20 → NAT 01:35 (dia seguinte), direto\nVolta 15/05: NAT 16:15 → CGH 22:20, 1 parada\nR$ 2.319 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/ocean-palace.html\n\n🚗 Transfer e outros: R$ 830\n\n💰 *Total do casal: R$ 13.372*\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/ocean-palace.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, Matti Blume, CC BY-SA 4.0._"
+  },
+  "vila-gale-cumbuco": {
+   "nome": "Vila Galé Cumbuco",
+   "lugar": "Cumbuco, Ceará",
+   "total": 11081,
+   "foto": "site/resorts/fotos/vila-gale-cumbuco.jpg",
+   "resort_visto": "2026-12-30T13:23:32.548523-03:00",
+   "voo_visto": "2026-12-30T13:21:41.493834-03:00",
+   "texto": "🇧🇷 *Vila Galé Cumbuco*\n📍 Cumbuco, Ceará\n_Praia de vento, dunas e kitesurf._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 Piscinas no resort\n\n🏨 *6 noites para o casal: R$ 8.350* (nota 4,6 de 5, 14.699 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/vila-gale-cumbuco.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: VCP 13:20 → FOR 16:50, direto\nVolta 15/05: FOR 03:15 → VCP 06:45, direto\nR$ 1.901 o casal, Azul Brazilian Airlines\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/vila-gale-cumbuco.html\n\n🚗 Transfer e outros: R$ 830\n\n💰 *Total do casal: R$ 11.081*\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/vila-gale-cumbuco.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, Fabiobarros, CC BY-SA 4.0._"
+  },
+  "riu-cancun": {
+   "nome": "Riu Cancún",
+   "lugar": "Cancún, zona hoteleira",
+   "total": 16923,
+   "foto": "site/resorts/fotos/riu-cancun.jpg",
+   "resort_visto": "2026-12-30T13:23:34.967505-03:00",
+   "voo_visto": "2026-12-30T13:21:47.940177-03:00",
+   "texto": "🇲🇽 *Riu Cancún*\n📍 Cancún, zona hoteleira\n_Só para adultos, na areia do Caribe._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 Piscinas de frente para o mar\n\n🏨 *6 noites para o casal: R$ 10.381* (nota 4,4 de 5, 11.160 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/riu-cancun.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 04:10 → CUN 13:32, 1 parada\nVolta 15/05: CUN 12:35 → GRU 03:10 (dia seguinte), 1 parada\nR$ 5.372 o casal, Arajet\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/riu-cancun.html\n\n🚗 Transfer e outros: R$ 1.170\n\n💰 *Total do casal: R$ 16.923*\n\n🪪 Passaporte válido e visto. O México emite visto eletrônico para quem chega de avião.\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/riu-cancun.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, Wikimedia Commons, CC BY-SA 4.0._"
+  },
+  "iberostar-cancun": {
+   "nome": "Iberostar Selection Riviera Cancún",
+   "lugar": "Puerto Morelos, Riviera Maya",
+   "total": 14410,
+   "foto": "site/resorts/fotos/iberostar-cancun.jpg",
+   "resort_visto": "2026-12-30T13:23:36.446537-03:00",
+   "voo_visto": "2026-12-30T13:21:47.940177-03:00",
+   "texto": "🇲🇽 *Iberostar Selection Riviera Cancún*\n📍 Puerto Morelos, Riviera Maya\n_Praia e cozinha de vários países._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 5 piscinas\n\n🏨 *6 noites para o casal: R$ 7.868* (nota 4,8 de 5, 4.548 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/iberostar-cancun.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 04:10 → CUN 13:32, 1 parada\nVolta 15/05: CUN 12:35 → GRU 03:10 (dia seguinte), 1 parada\nR$ 5.372 o casal, Arajet\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/iberostar-cancun.html\n\n🚗 Transfer e outros: R$ 1.170\n\n💰 *Total do casal: R$ 14.410*\n\n🪪 Passaporte válido e visto. O México emite visto eletrônico para quem chega de avião.\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/iberostar-cancun.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, Scott S Bateman, CC BY-SA 4.0._"
+  },
+  "decameron-cartagena": {
+   "nome": "Decameron Cartagena",
+   "lugar": "Cartagena, Bocagrande",
+   "total": 11526,
+   "foto": "site/resorts/fotos/decameron-cartagena.jpg",
+   "resort_visto": "2026-12-30T13:23:38.289638-03:00",
+   "voo_visto": "2026-12-30T13:21:56.592339-03:00",
+   "texto": "🇨🇴 *Decameron Cartagena*\n📍 Cartagena, Bocagrande\n_Na praia de Bocagrande, perto da cidade murada._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 Piscina ao ar livre\n\n🏨 *6 noites para o casal: R$ 5.257* (nota 4,2 de 5, 10.546 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/decameron-cartagena.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 07:35 → CTG 16:40, 1 parada\nVolta 15/05: CTG 18:25 → GRU 05:25 (dia seguinte), 1 parada\nR$ 5.569 o casal, Avianca\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/decameron-cartagena.html\n\n🚗 Transfer e outros: R$ 700\n\n💰 *Total do casal: R$ 11.526*\n\n🪪 RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale. Confira também a vacina de febre amarela.\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/decameron-cartagena.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, poirpom, CC BY 2.0._"
+  },
+  "dreams-karibana": {
+   "nome": "Dreams Karibana Cartagena",
+   "lugar": "Cartagena, zona norte",
+   "total": 15961,
+   "foto": "site/resorts/fotos/dreams-karibana.jpg",
+   "resort_visto": "2026-12-30T13:23:40.900425-03:00",
+   "voo_visto": "2026-12-30T13:21:56.592339-03:00",
+   "texto": "🇨🇴 *Dreams Karibana Cartagena*\n📍 Cartagena, zona norte\n_Resort grande na praia, longe do barulho._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 Piscinas com palmeiras em volta\n\n🏨 *6 noites para o casal: R$ 9.612* (nota 4,2 de 5, 1.213 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/dreams-karibana.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 07:35 → CTG 16:40, 1 parada\nVolta 15/05: CTG 18:25 → GRU 05:25 (dia seguinte), 1 parada\nR$ 5.569 o casal, Avianca\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/dreams-karibana.html\n\n🚗 Transfer e outros: R$ 780\n\n💰 *Total do casal: R$ 15.961*\n\n🪪 RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale. Confira também a vacina de febre amarela.\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/dreams-karibana.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, Dr. Thomas Liptak, CC BY-SA 4.0._"
+  },
+  "decameron-isleno": {
+   "nome": "Decameron Isleño",
+   "lugar": "Ilha de San Andrés",
+   "total": 17088,
+   "foto": "site/resorts/fotos/decameron-isleno.jpg",
+   "resort_visto": "2026-12-30T13:23:42.484971-03:00",
+   "voo_visto": "2026-12-30T13:22:02.936218-03:00",
+   "texto": "🇨🇴 *Decameron Isleño*\n📍 Ilha de San Andrés\n_De frente para a Spratt Bight, no mar de sete cores._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 Piscina ao ar livre\n\n🏨 *6 noites para o casal: R$ 9.475* (nota 4,2 de 5, 7.947 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/decameron-isleno.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 07:35 → ADZ 18:00, 1 parada\nVolta 15/05: ADZ 12:05 → GRU 01:10 (dia seguinte), 1 parada\nR$ 6.593 o casal, Avianca\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/decameron-isleno.html\n\n🚗 Transfer e outros: R$ 1.020\n\n💰 *Total do casal: R$ 17.088*\n\n🪪 RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale. San Andrés cobra o cartão de turista. Confira também a vacina de febre amarela.\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/decameron-isleno.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, C3r098, CC BY 4.0._"
+  },
+  "punta-sal": {
+   "nome": "Royal Decameron Punta Sal",
+   "lugar": "Punta Sal, Tumbes",
+   "total": 16519,
+   "foto": "site/resorts/fotos/punta-sal.jpg",
+   "resort_visto": "2026-12-30T13:23:44.276961-03:00",
+   "voo_visto": "2026-12-30T13:22:09.510893-03:00",
+   "texto": "🇵🇪 *Royal Decameron Punta Sal*\n📍 Punta Sal, Tumbes\n_Praia longa e sol no norte do Peru._\n\n🍹 *Tudo incluso no resort*\nCafé da manhã, almoço, jantar, petiscos e bebidas\n🏊 2 piscinas\n\n🏨 *6 noites para o casal: R$ 8.812* (nota 4,6 de 5, 18.605 avaliações)\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/punta-sal.html\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 07:30 → TBP 15:40, 1 parada\nVolta 15/05: TBP 12:50 → GRU 04:15 (dia seguinte), 1 parada\nR$ 6.547 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/punta-sal.html\n\n🚗 Transfer e outros: R$ 1.160\n\n💰 *Total do casal: R$ 16.519*\n\n🪪 RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale.\n\n📸 Ver a viagem: https://joao1112.github.io/lua-de-mel/resorts/ofertas/punta-sal.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026. Transfer e outros são estimativa. Confira se a diária diz \"tudo incluso\" antes de pagar. Foto da região, DIOHER_PAVAL, CC BY 3.0._"
+  }
+ }
+}
