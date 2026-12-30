@@ -3,3 +3,4 @@
 30/12/2026 13:23 colonia-west: sem preço de tudo incluso para as datas
 30/12/2026 13:24 18 resorts prontos; fora: {'los-pinos': 'sem preço de resort', 'colonia-west': 'sem preço de resort'}
 30/12/2026 13:27 18 resorts prontos; fora: {'los-pinos': 'sem preço de resort', 'colonia-west': 'sem preço de resort'}
+30/12/2026 13:30 18 resorts prontos; fora: {'los-pinos': 'sem preço de resort', 'colonia-west': 'sem preço de resort'}
