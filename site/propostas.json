@@ -1,11 +1,6 @@
 {
- "atualizado": "2026-12-29T21:48:57.544037-03:00",
+ "atualizado": "2026-12-30T10:49:48.253530-03:00",
  "agenda": [
-  {
-   "dia": "29/12/2026",
-   "hora": "17:30",
-   "slug": "joao-pessoa"
-  },
   {
    "dia": "30/12/2026",
    "hora": "11:30",
@@ -35,6 +30,16 @@
    "dia": "01/01/2027",
    "hora": "17:30",
    "slug": "buenos-aires"
+  },
+  {
+   "dia": "02/01/2027",
+   "hora": "11:30",
+   "slug": "santiago"
+  },
+  {
+   "dia": "02/01/2027",
+   "hora": "17:30",
+   "slug": "lima"
   }
  ],
  "propostas": {
@@ -48,7 +53,7 @@
    "nome": "São Miguel dos Milagres",
    "total": 6693,
    "foto": "site/fotos/sao-miguel-dos-milagres.jpg",
-   "texto": "🇧🇷 *São Miguel dos Milagres*\n_Rota Ecológica: praias quase vazias, coqueiros e pousadas pequenas para casal._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: VCP 11:15 → MCZ 15:45, 1 parada\nVolta 30/10: MCZ 10:25 → CGH 13:30, direto\nR$ 2.773 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/sao-miguel-dos-milagres.html\n\n🏨 *Pousada Flats Três Milagres* (nota 4,9 de 5, 190 avaliações)\nR$ 1.440 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/sao-miguel-dos-milagres.html\n\n🌴 *O que fazer lá*\n• Praia do Toque e Porto da Rua\n• Piscinas naturais de jangada\n• Santuário do peixe-boi em Porto de Pedras\n\n🍽️ Comida: R$ 1.260\n🎟️ Passeios: R$ 200\n🚗 Transporte e outros: R$ 1.020\n\n💰 *Total do casal: R$ 6.693*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/sao-miguel-dos-milagres.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Sitenl, CC BY-SA 4.0._"
+   "texto": "🇧🇷 *São Miguel dos Milagres*\n_Rota Ecológica: praias quase vazias, coqueiros e pousadas pequenas para casal._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: VCP 11:15 → MCZ 15:45, 1 parada\nVolta 30/10: MCZ 10:25 → CGH 13:30, direto\nR$ 2.773 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/sao-miguel-dos-milagres.html\n\n🏨 *Pousada Flats Três Milagres* (nota 4,9 de 5, 190 avaliações)\nR$ 1.440 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/sao-miguel-dos-milagres.html\n\n🌴 *O que fazer lá*\n• Praia do Toque e Porto da Rua\n• Piscinas naturais de jangada\n• Santuário do peixe-boi em Porto de Pedras\n\n🍽️ Comida: R$ 1.260\n🎟️ Passeios: R$ 200\n🚗 Transporte e outros: R$ 1.020\n\n💰 *Total do casal: R$ 6.693*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/sao-miguel-dos-milagres.html\n\n_Passagem vista em 29/12/2026 e hotel em 30/12/2026. Comida, passeios e transporte são estimativas. Foto: Sitenl, CC BY-SA 4.0._"
   },
   "maragogi": {
    "nome": "Maragogi",
