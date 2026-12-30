@@ -1,0 +1,445 @@
+[
+ {
+  "slug": "salinas-maragogi",
+  "nome": "Salinas Maragogi",
+  "busca": "Salinas Maragogi All Inclusive Resort",
+  "chave": "salinas.*maragogi",
+  "lugar": "Maragogi, Alagoas",
+  "pais": "Brasil",
+  "aeroportos": [
+   "SAO-MCZ",
+   "SAO-REC"
+  ],
+  "frase": "À beira-mar, na terra das piscinas naturais.",
+  "piscina": "10 piscinas",
+  "transfer": 500,
+  "chegada": "2h a 2h30 de Maceió ou Recife",
+  "foto": {
+   "arquivo": "Marco Ankosqui Praia de Maragogi Maragogi-AL (40850123031).jpg",
+   "autor": "MTur Destinos",
+   "licenca": "domínio público"
+  },
+  "documentos": null,
+  "extra": 0
+ },
+ {
+  "slug": "salinas-maceio",
+  "nome": "Salinas Maceió",
+  "busca": "Salinas Maceió All Inclusive Resort Ipioca",
+  "chave": "salinas.*maceio",
+  "lugar": "Maceió, Alagoas",
+  "pais": "Brasil",
+  "aeroportos": [
+   "SAO-MCZ"
+  ],
+  "frase": "Na Praia de Ipioca, no litoral norte de Maceió.",
+  "piscina": "piscinas no resort",
+  "transfer": 250,
+  "chegada": "cerca de 40 min do aeroporto",
+  "foto": {
+   "arquivo": "Praia de Pajuçara - Maceió - Alagoas (13125463894).jpg",
+   "autor": "Marinelson Almeida",
+   "licenca": "CC BY 2.0"
+  },
+  "documentos": null,
+  "extra": 0
+ },
+ {
+  "slug": "japaratinga",
+  "nome": "Japaratinga Lounge Resort",
+  "busca": "Japaratinga Lounge Resort All Inclusive",
+  "chave": "japaratinga.*(lounge|resort)",
+  "lugar": "Japaratinga, Alagoas",
+  "pais": "Brasil",
+  "aeroportos": [
+   "SAO-MCZ",
+   "SAO-REC"
+  ],
+  "frase": "Eleito o melhor resort do Brasil no Prêmio Melhores Destinos 2025/2026.",
+  "piscina": "várias piscinas, uma delas de correnteza",
+  "transfer": 500,
+  "chegada": "cerca de 2h30 de Maceió ou Recife",
+  "foto": {
+   "arquivo": "Praia do Salgado - Japaratinga-10 (51714826812).jpg",
+   "autor": "Otávio Nogueira",
+   "licenca": "CC BY 2.0"
+  },
+  "documentos": null,
+  "extra": 0
+ },
+ {
+  "slug": "enotel",
+  "nome": "Enotel Porto de Galinhas",
+  "busca": "Enotel Porto de Galinhas All Inclusive",
+  "chave": "enotel",
+  "lugar": "Porto de Galinhas, Pernambuco",
+  "pais": "Brasil",
+  "aeroportos": [
+   "SAO-REC"
+  ],
+  "frase": "Resort com parque aquático na Praia do Cupe.",
+  "piscina": "piscina de ondas e rio lento",
+  "transfer": 300,
+  "chegada": "cerca de 1h do Recife",
+  "foto": {
+   "arquivo": "Porto de Galinhas piscinas naturais.jpg",
+   "autor": "Jobosco",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "documentos": null,
+  "extra": 0
+ },
+ {
+  "slug": "summerville",
+  "nome": "Summerville Resort",
+  "busca": "Summerville All Inclusive Resort Muro Alto",
+  "chave": "summerville",
+  "lugar": "Muro Alto, Pernambuco",
+  "pais": "Brasil",
+  "aeroportos": [
+   "SAO-REC"
+  ],
+  "frase": "Pé na areia em uma praia de águas calmas.",
+  "piscina": "conjunto de piscinas",
+  "transfer": 300,
+  "chegada": "cerca de 1h do Recife",
+  "foto": {
+   "arquivo": "BRUNO LIMA PRAIA DE MURO ALTO IPOJUCA PE (39098829100).jpg",
+   "autor": "MTur Destinos",
+   "licenca": "domínio público"
+  },
+  "documentos": null,
+  "extra": 0
+ },
+ {
+  "slug": "la-torre",
+  "nome": "La Torre Resort",
+  "busca": "La Torre Resort All Inclusive Porto Seguro",
+  "chave": "la torre",
+  "lugar": "Porto Seguro, Bahia",
+  "pais": "Brasil",
+  "aeroportos": [
+   "SAO-BPS"
+  ],
+  "frase": "Perto do aeroporto e de frente para a Praia do Mutá.",
+  "piscina": "6 piscinas",
+  "transfer": 120,
+  "chegada": "cerca de 20 min do aeroporto",
+  "foto": {
+   "arquivo": "MARCIO FILHO PRAIA MUNDAI PORTO SEGURO BAHIA (40084162605).jpg",
+   "autor": "MTur Destinos",
+   "licenca": "domínio público"
+  },
+  "documentos": null,
+  "extra": 0
+ },
+ {
+  "slug": "porto-seguro-praia",
+  "nome": "Porto Seguro Praia Resort",
+  "busca": "Porto Seguro Praia Resort All Inclusive",
+  "chave": "porto seguro praia",
+  "lugar": "Porto Seguro, Bahia",
+  "pais": "Brasil",
+  "aeroportos": [
+   "SAO-BPS"
+  ],
+  "frase": "Muito verde e clube de praia próprio.",
+  "piscina": "piscina principal grande com jacuzzi",
+  "transfer": 120,
+  "chegada": "cerca de 15 min do aeroporto",
+  "foto": {
+   "arquivo": "MARCIO FILHO PRAIA ITACIMIRIM PORTO SEGURO BAHIA (40977238011).jpg",
+   "autor": "MTur Destinos",
+   "licenca": "domínio público"
+  },
+  "documentos": null,
+  "extra": 0
+ },
+ {
+  "slug": "cana-brava",
+  "nome": "Cana Brava Resort",
+  "busca": "Cana Brava All Inclusive Resort Ilhéus",
+  "chave": "cana ?brava",
+  "lugar": "Ilhéus, Bahia",
+  "pais": "Brasil",
+  "aeroportos": [
+   "SAO-IOS"
+  ],
+  "frase": "Coqueiros e praia longa ao sul de Ilhéus.",
+  "piscina": "piscina no resort",
+  "transfer": 200,
+  "chegada": "cerca de 30 min do aeroporto",
+  "foto": {
+   "arquivo": "Praia de Olivenca.jpg",
+   "autor": "Denise Mayumi",
+   "licenca": "CC BY 2.0"
+  },
+  "documentos": null,
+  "extra": 0
+ },
+ {
+  "slug": "imbassai",
+  "nome": "Grand Palladium Imbassaí",
+  "busca": "Grand Palladium Imbassaí Resort & Spa",
+  "chave": "palladium.*imbassai",
+  "lugar": "Imbassaí, Bahia",
+  "pais": "Brasil",
+  "aeroportos": [
+   "SAO-SSA"
+  ],
+  "frase": "Vários restaurantes entre a mata, o rio e o mar.",
+  "piscina": "piscinas no resort",
+  "transfer": 400,
+  "chegada": "cerca de 1h de Salvador",
+  "foto": {
+   "arquivo": "PraiaImbassaí.jpg",
+   "autor": "Samory Pereira Santos",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "documentos": null,
+  "extra": 0
+ },
+ {
+  "slug": "iberostar-bahia",
+  "nome": "Iberostar Waves Bahia",
+  "busca": "Iberostar Waves Bahia All Inclusive Praia do Forte",
+  "chave": "iberostar.*bahia",
+  "lugar": "Praia do Forte, Bahia",
+  "pais": "Brasil",
+  "aeroportos": [
+   "SAO-SSA"
+  ],
+  "frase": "Resort de praia perto da vila de Praia do Forte.",
+  "piscina": "piscinas ao ar livre",
+  "transfer": 400,
+  "chegada": "cerca de 1h de Salvador",
+  "foto": {
+   "arquivo": "Praia do Forte - Roberta Mendes de Sá(3).jpg",
+   "autor": "Roberta Mendes de Sá",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "documentos": null,
+  "extra": 0
+ },
+ {
+  "slug": "ocean-palace",
+  "nome": "Ocean Palace",
+  "busca": "Ocean Palace All Inclusive Premium Natal",
+  "chave": "ocean palace",
+  "lugar": "Natal, Rio Grande do Norte",
+  "pais": "Brasil",
+  "aeroportos": [
+   "SAO-NAT"
+  ],
+  "frase": "Na Via Costeira, de frente para o mar.",
+  "piscina": "14 piscinas, com parque aquático",
+  "transfer": 250,
+  "chegada": "cerca de 45 min do aeroporto",
+  "foto": {
+   "arquivo": "Praia da Ponta Negra 20150814-DSC05653.JPG",
+   "autor": "Matti Blume",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "documentos": null,
+  "extra": 0
+ },
+ {
+  "slug": "vila-gale-cumbuco",
+  "nome": "Vila Galé Cumbuco",
+  "busca": "Vila Galé Resort Cumbuco All Inclusive",
+  "chave": "vila gale.*cumbuco",
+  "lugar": "Cumbuco, Ceará",
+  "pais": "Brasil",
+  "aeroportos": [
+   "SAO-FOR"
+  ],
+  "frase": "Praia de vento, dunas e kitesurf.",
+  "piscina": "piscinas no resort",
+  "transfer": 250,
+  "chegada": "cerca de 45 min de Fortaleza",
+  "foto": {
+   "arquivo": "Praia do cumbuco.jpg",
+   "autor": "Fabiobarros",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "documentos": null,
+  "extra": 0
+ },
+ {
+  "slug": "riu-cancun",
+  "nome": "Riu Cancún",
+  "busca": "Riu Cancun All Inclusive Hotel",
+  "chave": "riu cancun",
+  "lugar": "Cancún, zona hoteleira",
+  "pais": "México",
+  "aeroportos": [
+   "SAO-CUN"
+  ],
+  "frase": "Só para adultos, na areia do Caribe.",
+  "piscina": "piscinas de frente para o mar",
+  "transfer": 300,
+  "chegada": "20 a 30 min do aeroporto",
+  "foto": {
+   "arquivo": "Cancún - Playa Gaviota Azul - 05.jpg",
+   "autor": "Wikimedia Commons",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "documentos": "Passaporte válido e visto. O México emite visto eletrônico para quem chega de avião.",
+  "extra": 110
+ },
+ {
+  "slug": "iberostar-cancun",
+  "nome": "Iberostar Selection Riviera Cancún",
+  "busca": "Iberostar Selection Riviera Cancún All Inclusive Puerto Morelos",
+  "chave": "iberostar selection riviera cancun",
+  "lugar": "Puerto Morelos, Riviera Maya",
+  "pais": "México",
+  "aeroportos": [
+   "SAO-CUN"
+  ],
+  "frase": "Praia e cozinha de vários países.",
+  "piscina": "5 piscinas",
+  "transfer": 300,
+  "chegada": "cerca de 30 min do aeroporto",
+  "foto": {
+   "arquivo": "Playa-del-carmen-beach.jpg",
+   "autor": "Scott S Bateman",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "documentos": "Passaporte válido e visto. O México emite visto eletrônico para quem chega de avião.",
+  "extra": 110
+ },
+ {
+  "slug": "decameron-cartagena",
+  "nome": "Decameron Cartagena",
+  "busca": "Decameron Cartagena All Inclusive Resort",
+  "chave": "decameron cartagena",
+  "lugar": "Cartagena, Bocagrande",
+  "pais": "Colômbia",
+  "aeroportos": [
+   "SAO-CTG"
+  ],
+  "frase": "Na praia de Bocagrande, perto da cidade murada.",
+  "piscina": "piscina ao ar livre",
+  "transfer": 120,
+  "chegada": "cerca de 20 min do aeroporto",
+  "foto": {
+   "arquivo": "Cartagena skyline, Colombia.jpg",
+   "autor": "poirpom",
+   "licenca": "CC BY 2.0"
+  },
+  "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale. Confira também a vacina de febre amarela.",
+  "extra": 0
+ },
+ {
+  "slug": "dreams-karibana",
+  "nome": "Dreams Karibana Cartagena",
+  "busca": "Dreams Karibana Cartagena Golf & Spa Resort All Inclusive",
+  "chave": "dreams karibana",
+  "lugar": "Cartagena, zona norte",
+  "pais": "Colômbia",
+  "aeroportos": [
+   "SAO-CTG"
+  ],
+  "frase": "Resort grande na praia, longe do barulho.",
+  "piscina": "piscinas com palmeiras em volta",
+  "transfer": 160,
+  "chegada": "cerca de 25 min do aeroporto",
+  "foto": {
+   "arquivo": "Colombia, Cartagena, Castillogrande Lighthouse and Bocagrande's Skyline.jpg",
+   "autor": "Dr. Thomas Liptak",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale. Confira também a vacina de febre amarela.",
+  "extra": 0
+ },
+ {
+  "slug": "decameron-isleno",
+  "nome": "Decameron Isleño",
+  "busca": "Decameron Isleño All Inclusive San Andrés",
+  "chave": "decameron isle",
+  "lugar": "Ilha de San Andrés",
+  "pais": "Colômbia",
+  "aeroportos": [
+   "SAO-ADZ"
+  ],
+  "frase": "De frente para a Spratt Bight, no mar de sete cores.",
+  "piscina": "piscina ao ar livre",
+  "transfer": 80,
+  "chegada": "poucos minutos do aeroporto",
+  "foto": {
+   "arquivo": "San Andrés, Colombia.jpg",
+   "autor": "C3r098",
+   "licenca": "CC BY 4.0"
+  },
+  "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale. San Andrés cobra o cartão de turista. Confira também a vacina de febre amarela.",
+  "extra": 400
+ },
+ {
+  "slug": "punta-sal",
+  "nome": "Royal Decameron Punta Sal",
+  "busca": "Royal Decameron Punta Sal All Inclusive",
+  "chave": "decameron punta sal",
+  "lugar": "Punta Sal, Tumbes",
+  "pais": "Peru",
+  "aeroportos": [
+   "SAO-TBP"
+  ],
+  "frase": "Praia longa e sol no norte do Peru.",
+  "piscina": "2 piscinas",
+  "transfer": 350,
+  "chegada": "cerca de 1h15 de Tumbes",
+  "foto": {
+   "arquivo": "PUNTA SAL - panoramio.jpg",
+   "autor": "DIOHER_PAVAL",
+   "licenca": "CC BY 3.0"
+  },
+  "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale.",
+  "extra": 0
+ },
+ {
+  "slug": "los-pinos",
+  "nome": "Los Pinos Resort Termal",
+  "busca": "Los Pinos Resort & Spa Termal All Inclusive Termas de Río Hondo",
+  "chave": "los pinos",
+  "lugar": "Termas de Río Hondo",
+  "pais": "Argentina",
+  "aeroportos": [
+   "SAO-TUC",
+   "SAO-RHD"
+  ],
+  "frase": "Águas termais e descanso no norte da Argentina.",
+  "piscina": "piscinas termais, cobertas e ao ar livre",
+  "transfer": 0,
+  "chegada": "o hotel informa transfer grátis do aeroporto; confirme",
+  "foto": {
+   "arquivo": "Costanera de Termas de Río Hondo 1.jpg",
+   "autor": "Dario Alpern",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale.",
+  "extra": 0
+ },
+ {
+  "slug": "colonia-west",
+  "nome": "Colonia West Hotel",
+  "busca": "Colonia West Hotel All Inclusive Conchillas",
+  "chave": "colonia west",
+  "lugar": "Conchillas, perto de Colônia",
+  "pais": "Uruguai",
+  "aeroportos": [
+   "SAO-MVD"
+  ],
+  "frase": "Sossego à beira do Rio da Prata.",
+  "piscina": "1 piscina coberta e 1 ao ar livre",
+  "transfer": 900,
+  "chegada": "cerca de 3h30 de Montevidéu, de carro",
+  "foto": {
+   "arquivo": "Faro de Colonia del Sacramento, Uruguay2.JPG",
+   "autor": "Diego Delso",
+   "licenca": "CC BY-SA 3.0"
+  },
+  "documentos": "RG com menos de 10 anos ou a nova carteira de identidade costuma bastar. CNH não vale.",
+  "extra": 0
+ }
+]

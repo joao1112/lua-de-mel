@@ -1,0 +1,19 @@
+{
+ "ida": "2027-05-09",
+ "volta": "2027-05-15",
+ "adultos": 2,
+ "ida_ao_aeroporto": 260,
+ "janelas": [
+  [
+   "10:00",
+   "11:00"
+  ],
+  [
+   "16:00",
+   "17:00"
+  ]
+ ],
+ "limite_total_de_consultas": 900,
+ "voos_por_janela": 1,
+ "hoteis_por_janela": 1
+}
