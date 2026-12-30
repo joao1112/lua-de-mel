@@ -9,13 +9,18 @@
   var AERO = { SAO: "São Paulo", GRU: "Guarulhos", VCP: "Viracopos", CGH: "Congonhas", SJK: "São José dos Campos" };
   var MES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
   var SEM = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
-  var C = D.config, ida = data(C.ida), noitesVoo = Math.round((data(C.volta) - ida) / 864e5);
+  var C = D.config, PG = D.destinos.filter(function (k) { return k.slug === document.body.dataset.id; })[0];
+  if (PG) C.volta = PG.volta;
+  var ida = data(C.ida), noitesVoo = Math.round((data(C.volta) - ida) / 864e5);
   var est = { noites: noitesVoo, estilo: 0, onde: "todos" };
   try { est = Object.assign(est, JSON.parse(localStorage.getItem("ajustes-resorts") || "{}")); } catch (e) { }
+  est.noites = noitesVoo;
+  function nt(d) { return PG ? est.noites : d.noites; }
+  function comida(d) { return d.regime === "tudo" ? "café da manhã, almoço, jantar, petiscos e bebidas" : "café da manhã, almoço e jantar. Bebidas à parte"; }
   var q = new URLSearchParams(location.search);
   if (q.has("n")) est.noites = +q.get("n");
   
-  if ([4, 5, 6, 7].indexOf(est.noites) < 0) est.noites = noitesVoo;
+  if ([3, 4, 5, 6, 7].indexOf(est.noites) < 0) est.noites = noitesVoo;
   est.estilo = 0;
   if (["todos", "brasil", "exterior"].indexOf(est.onde) < 0) est.onde = "todos";
 
@@ -35,9 +40,9 @@
     return m;
   }
   function conta(d) {
-    var n = est.noites, s = est.estilo, v = voo(d);
-    var i = { voo: v ? v.preco : null, hotel: d.diaria[0] * n, comida: 0, passeios: 0, transporte: d.transporte[0], aeroporto: C.ida_ao_aeroporto, seguro: nac(d) ? 70 : 200, documentos: d.extra };
-    i.terra = i.hotel + i.transporte + i.aeroporto + i.seguro + i.documentos; i.total = v ? i.terra + v.preco : null;
+    var n = nt(d), v = d.carro ? null : voo(d);
+    var i = { voo: v ? v.preco : null, hotel: d.diaria[0] * n, comida: 0, passeios: 0, transporte: d.carro || d.transporte[0], aeroporto: d.carro ? 0 : C.ida_ao_aeroporto, seguro: d.carro ? 0 : 70, documentos: d.extra };
+    i.terra = i.hotel + i.transporte + i.aeroporto + i.seguro + i.documentos; i.total = d.carro ? i.terra : v ? i.terra + v.preco : null;
     return { itens: i, voo: v };
   }
   function selo(t) {
@@ -46,7 +51,7 @@
     return f <= 0 ? '<span class="selo cabe">Cabe nos ' + rs(C.orcamento) + '</span>' : '<span class="selo passa">Passa ' + rs(f) + ' do orçamento</span>';
   }
   function barra(i) {
-    var g = [["v", "Passagens", i.voo || 0], ["h", "Resort com tudo", i.hotel], ["o", "Outros", i.terra - i.hotel - i.comida - i.passeios]];
+    var g = [["v", "Passagens", i.voo || 0], ["h", "Hotel com refeições", i.hotel], ["o", "Outros", i.terra - i.hotel - i.comida - i.passeios]];
     var t = g.reduce(function (a, b) { return a + b[2]; }, 0);
     return '<div class="barra" aria-hidden="true">' + g.map(function (k) { return '<i class="' + k[0] + '" style="width:' + (k[2] / t * 100) + '%"></i>'; }).join("") + '</div><div class="legenda">' +
       g.map(function (k) { return k[2] ? '<span><i class="' + k[0] + '"></i>' + k[1] + ' <b>' + rs(k[2]) + '</b></span>' : ""; }).join("") + "</div>";
@@ -58,11 +63,11 @@
   function lugar(d) { return '<div class="lugar">' + band(d) + "<span>" + x(nac(d) ? d.regiao + ", Brasil" : d.pais) + "</span></div>"; }
   function op(nome, lista) { return '<div class="op" role="group" aria-label="' + nome + '">' + lista.map(function (o) { return '<button type="button" data-k="' + nome + '" data-v="' + o[0] + '" aria-pressed="' + (String(est[nome]) === String(o[0])) + '">' + o[1] + "</button>"; }).join("") + "</div>"; }
   function ajustes(lista) {
-    return '<div class="ajustes"><div class="miolo"><div class="grupo"><span>Noites</span>' + op("noites", [[4, 4], [5, 5], [6, 6], [7, 7]]) + '</div>' +
+    return '<div class="ajustes"><div class="miolo">' + (lista ? "" : '<div class="grupo"><span>Noites</span>' + op("noites", [[3, 3], [4, 4], [5, 5], [6, 6], [7, 7]]) + '</div>') +
       (lista ? '<div class="grupo"><span>Onde</span>' + op("onde", [["todos", "Todos"], ["brasil", "Brasil"], ["exterior", "Exterior"]]) + "</div>" : "") + "</div></div>";
   }
   function rodape() {
-    return '<footer><div class="miolo"><p><b>Como ler os valores.</b> Tudo é para 2 pessoas. A passagem é o preço informado pela fonte de pesquisa, de ' + dia(ida) + " a " + dia(data(C.volta)) + " de " + ida.getUTCFullYear() + ". Se você mudar as noites, a passagem continua sendo a dessas datas.</p><p>O resort é o preço visto no Google Hotéis para essas datas, com refeições e bebidas. Transfer, seguro e deslocamento são estimativas nossas. Mala despachada não está incluída.</p><p>Confirme o valor e se a diária diz \"tudo incluso\" antes de pagar. Atualizado em " + hora(D.atualizado) + ".</p></div></footer>";
+    return '<footer><div class="miolo"><p><b>Como ler os valores.</b> Tudo é para 2 pessoas. A viagem começa em ' + dia(ida) + " de " + ida.getUTCFullYear() + ". Se você mudar as noites, a passagem e o preço por noite continuam os das datas pesquisadas.</p><p>O hotel é o preço visto na Booking para essas datas, já com as refeições. Combustível, pedágio, transfer e seguro são estimativas nossas. Mala despachada não está incluída.</p><p>Confirme o valor e as refeições incluídas antes de pagar. Atualizado em " + hora(D.atualizado) + ".</p></div></footer>";
   }
 
   function lista() {
@@ -72,12 +77,12 @@
     var com = itens.filter(function (k) { return k.c.itens.total != null; }), t = com[0] || itens[0], cabem = com.filter(function (k) { return k.c.itens.total <= C.orcamento; }).length;
     var titulo = !com.length ? "Qual resort combina com vocês?" : cabem ? x(t.d.nome) + " cabe no orçamento" : x(t.d.nome) + " é o resort mais perto do orçamento";
     var html = '<header class="capa">' + foto(t.d) + credito(t.d) + '<div class="miolo">' + lugar(t.d) + "<h1>" + titulo + "</h1>" +
-      (com.length ? "<p>" + rs(t.c.itens.total) + " para os dois, com passagem e resort com tudo incluso. São " + est.noites + " noites, a partir de " + dia(ida) + " de " + ida.getUTCFullYear() + ".</p>" : "<p>Rode a pesquisa para ver os preços das passagens.</p>") +
+      (com.length ? "<p>" + rs(t.c.itens.total) + " para os dois, com transporte, hotel e refeições. São " + t.d.noites + " noites, a partir de " + dia(ida) + " de " + ida.getUTCFullYear() + ".</p>" : "<p>Rode a pesquisa para ver os preços das passagens.</p>") +
       '<a class="botao" href="' + pagina(t.d) + '">Ver a viagem completa</a></div></header>' + ajustes(true) + '<main class="miolo">';
-    if (com.length && !cabem) html += '<p class="aviso">Com ' + est.noites + " noites, nenhum resort cabe nos " + rs(C.orcamento) + ". Teste menos noites para ver quanto muda.</p>";
+    if (com.length && !cabem) html += '<p class="aviso">Nenhum cabe nos ' + rs(C.orcamento) + " agora.</p>";
     html += '<div class="lista">' + itens.map(function (k) {
       var i = k.c.itens;
-      return '<a class="linha" href="' + pagina(k.d) + '"><div class="foto">' + foto(k.d, true) + "</div><div>" + lugar(k.d) + "<h2>" + x(k.d.nome) + "</h2><p>" + x(k.d.frase) + "</p>" + barra(i) + '</div><div class="total"><strong>' + (i.total == null ? "–" : rs(i.total)) + "</strong><small>" + (i.total == null ? "sem passagem: " + rs(i.terra) : "total do casal") + "</small>" + selo(i.total) + "</div></a>";
+      return '<a class="linha" href="' + pagina(k.d) + '"><div class="foto">' + foto(k.d, true) + "</div><div>" + lugar(k.d) + "<h2>" + x(k.d.nome) + "</h2><p>" + k.d.noites + " noites, " + (k.d.regime === "tudo" ? "tudo incluso com bebida" : "café, almoço e jantar") + (k.d.carro ? ", de carro" : ", de avião") + ". " + x(k.d.frase) + "</p>" + barra(i) + '</div><div class="total"><strong>' + (i.total == null ? "–" : rs(i.total)) + "</strong><small>" + (i.total == null ? "sem passagem: " + rs(i.terra) : "total do casal") + "</small>" + selo(i.total) + "</div></a>";
     }).join("") + "</div></main>" + rodape();
     app.innerHTML = html;
   }
@@ -88,6 +93,7 @@
   function linkHotel(d) { return "hotel/" + d.slug + ".html"; }
   function lado(t) { return t.de + " " + hm(t.sai) + " → " + t.para + " " + hm(t.chega) + (t.chega.slice(0, 10) > t.sai.slice(0, 10) ? " (dia seguinte)" : "") + (t.paradas ? ", " + t.paradas + (t.paradas > 1 ? " paradas" : " parada") : ", direto"); }
   function passagem(d, v) {
+    if (d.carro) return '<section id="passagem"><h2>Como chegar</h2><div class="hotel"><table class="voo"><tr><th>Ida</th><td>' + dia(ida) + ", " + SEM[ida.getUTCDay()] + "<small>" + x(d.chegada) + "</small></td></tr><tr><th>Volta</th><td>" + dia(mais(est.noites)) + ", " + SEM[mais(est.noites).getUTCDay()] + "<small>depois do café da manhã</small></td></tr></table><p><b>" + rs(d.carro) + ' de combustível e pedágio</b>, ida e volta, estimado.</p><a class="botao" target="_blank" rel="noopener noreferrer" href="' + x(d.mapa) + '">Ver o caminho no mapa</a></div></section>';
     var t = v && v.trajeto || {}, rota = (v ? v.rota : d.aeroportos[0]).split("-");
     var outros = v && v.outros.length ? "<p>Comparação: " + v.outros.map(function (o) { return (o.url ? '<a target="_blank" rel="noopener noreferrer" href="' + x(o.url) + '">' + x(o.site) + "</a>" : x(o.site)) + ", " + rs(o.preco); }).join("; ") + ".</p>" : "";
     function linha(nome, quando, k) { return "<tr><th>" + nome + "</th><td>" + dia(quando) + ", " + SEM[quando.getUTCDay()] + "<small>" + (k ? x(lado(k)) + (k.voos.length ? ". Voo " + x(k.voos.join(" e ")) : "") : x(nome === "Ida" ? rota[0] + " → " + rota[1] : rota[1] + " → " + rota[0])) + "</small></td></tr>"; }
@@ -100,30 +106,30 @@
     if (!d) { app.innerHTML = '<p class="espera">Viagem não encontrada. <a href="index.html">Ver todas</a></p>'; return; }
     var c = conta(d), i = c.itens, v = c.voo, n = est.noites, fim = mais(n);
     document.title = d.nome + " | Promo Resorts";
-    var rota = (v ? v.rota : d.aeroportos[0]).split("-");
+    var rota = (v ? v.rota : d.aeroportos[0] || "SAO-SAO").split("-");
     var kv = "https://www.kayak.com.br/flights/" + rota[0] + "-" + rota[1] + "/" + C.ida + "/" + C.volta + "/2adults?sort=price_a";
     var bk = "https://www.booking.com/searchresults.pt-br.html?ss=" + encodeURIComponent(d.nome.split(" e ")[0] + ", " + d.pais) + "&checkin=" + iso(ida) + "&checkout=" + iso(fim) + "&group_adults=2&no_rooms=1&group_children=0&nflt=review_score%3D80&order=price&selected_currency=BRL";
     var antes = v && v.antes.length ? v.antes[v.antes.length - 1] : null;
     var mov = antes && Math.abs(antes - v.preco) >= 1 ? (v.preco < antes ? " Caiu " + rs(antes - v.preco) : " Subiu " + rs(v.preco - antes)) + " desde a consulta anterior." : "";
-    var dias = "<li><b>" + dia(ida) + "<br>" + SEM[ida.getUTCDay()] + "</b><span>Chegada ao " + x(d.nome) + " (" + x(d.chegada) + "). Tarde na piscina e jantar no resort.</span></li>";
+    var dias = "<li><b>" + dia(ida) + "<br>" + SEM[ida.getUTCDay()] + "</b><span>Chegada ao " + x(d.nome) + " (" + x(d.chegada) + "). Tarde na piscina e jantar no hotel.</span></li>";
     for (var k = 1; k < n; k++) { var q = mais(k); dias += "<li><b>" + dia(q) + "<br>" + SEM[q.getUTCDay()] + "</b><span>" + x(d.dias[k - 1] || "Dia livre para descansar ou repetir o lugar favorito.") + "</span></li>"; }
     dias += "<li><b>" + dia(fim) + "<br>" + SEM[fim.getUTCDay()] + "</b><span>Café da manhã sem pressa e volta para casa.</span></li>";
     function tr(a, b, val) { return "<tr><td>" + a + "<small>" + b + "</small></td><td>" + (val == null ? "sem preço" : rs(val)) + "</td></tr>"; }
     app.innerHTML = '<header class="capa"><a class="voltar" href="index.html">Todas as viagens</a>' + foto(d) + credito(d) + '<div class="miolo">' + lugar(d) + "<h1>" + x(d.nome) + "</h1><p>" + x(d.frase) + "</p></div></header>" + ajustes(false) +
       '<main class="miolo corpo"><div>' + passagem(d, v) + '<section><h2>O que aproveitar por lá</h2><ul class="tres">' + d.fazer.map(function (f) { return "<li>" + x(f) + "</li>"; }).join("") + "</ul></section>" +
-      '<section><h2>O resort, com tudo incluso</h2><div class="hotel"><h3>' + x(d.hotel.nome) + (d.hotel.nota ? '<span class="nota">' + x(d.hotel.nota) + "</span>" : "") + "</h3><p>" + (d.hotel.avaliacoes ? d.hotel.avaliacoes.toLocaleString("pt-BR") + " avaliações. " : "") +
-      (d.hotel.total ? (d.hotel.quarto ? x(d.hotel.quarto) + ". " : "") + "<b>" + rs(d.hotel.total) + " por " + noitesVoo + " noites para os dois</b>, visto em " + x(d.hotel.fonte) + " no dia " + x(d.hotel.visto) + " para " + dia(ida) + " a " + dia(data(C.volta)) + "." : (d.hotel.preco ? "Diária de referência: cerca de " + rs(d.hotel.preco) + ", vista em " + x(d.hotel.fonte) + " para outra data." : "Sugestão de " + x(d.hotel.fonte) + ".")) + "</p><p><b>Já incluso:</b> café da manhã, almoço, jantar, petiscos e bebidas. <b>Piscina:</b> " + x(d.piscina) + '.</p><a class="botao" target="_blank" rel="noopener noreferrer" href="' + linkHotel(d) + '">' + (d.hotel.total ? "Ver preços e reservar" : "Ver este hotel na Booking.com") + "</a></div></section>" +
+      '<section><h2>Onde ficar, com refeições</h2><div class="hotel"><h3>' + x(d.hotel.nome) + (d.hotel.nota ? '<span class="nota">' + x(d.hotel.nota) + "</span>" : "") + "</h3><p>" + (d.hotel.avaliacoes ? d.hotel.avaliacoes.toLocaleString("pt-BR") + " avaliações. " : "") +
+      (d.hotel.total ? (d.hotel.quarto ? x(d.hotel.quarto) + ". " : "") + "<b>" + rs(d.hotel.total) + " por " + noitesVoo + " noites para os dois</b>, visto em " + x(d.hotel.fonte) + " no dia " + x(d.hotel.visto) + " para " + dia(ida) + " a " + dia(data(C.volta)) + "." : (d.hotel.preco ? "Diária de referência: cerca de " + rs(d.hotel.preco) + ", vista em " + x(d.hotel.fonte) + " para outra data." : "Sugestão de " + x(d.hotel.fonte) + ".")) + "</p><p><b>Já incluso:</b> " + comida(d) + ". Tem piscina." + '</p><a class="botao" target="_blank" rel="noopener noreferrer" href="' + linkHotel(d) + '">' + (d.hotel.total ? "Ver preços e reservar" : "Ver este hotel na Booking.com") + "</a></div></section>" +
       '<section><h2>Roteiro dia a dia</h2><ol class="dias">' + dias + "</ol></section><section><h2>Bom saber</h2><dl><dt>Clima</dt><dd>" + x(d.clima) + "</dd><dt>Se chover</dt><dd>" + x(d.chuva) + "</dd><dt>Dica</dt><dd>" + x(d.dica) + "</dd><dt>Documentos</dt><dd>" +
       (nac(d) ? "Documento oficial com foto." : x(d.documentos) + ' Confirme antes de comprar no <a target="_blank" rel="noopener noreferrer" href="https://www.gov.br/mre/pt-br/assuntos/portal-consular">Portal Consular</a>' + (d.pais === "México" ? ' e no <a target="_blank" rel="noopener noreferrer" href="https://visaelectronica.sre.gob.mx/">site oficial do visto mexicano</a>' : "") + ".") + "</dd></dl></section></div>" +
       '<aside class="conta"><span>Total estimado para os dois</span><div class="grande">' + (i.total == null ? "Falta a passagem" : rs(i.total)) + "</div>" + (i.total == null ? "" : "<div>" + rs(i.total / 2) + " por pessoa</div>") + selo(i.total) + '<div style="margin-top:16px">' + barra(i) + "</div><table>" +
-      tr("Passagens", v ? "Ida e volta de " + x(AERO[rota[0]] || rota[0]) + (v.companhias.length ? ", " + x(cias(v)) : "") + ". Consultado em " + hora(v.quando) + "." + mov + (v.velho ? " <b>Preço antigo: precisa ser revalidado.</b>" : "") + (n !== noitesVoo ? " Cotado para " + dia(ida) + " a " + dia(data(C.volta)) + "." : "") : "Ainda não encontrado", i.voo) +
-      tr("Resort", n + " noites" + (d.hotel.total && !est.estilo && n === noitesVoo ? ", " + x(d.hotel.nome) : ", estimado"), i.hotel) + tr("Comida e bebida", "Já inclusas no resort", 0) + tr("Transfer do aeroporto", "Estimado", i.transporte) + tr(x(C.cidade_origem) + " ao aeroporto", "Ida e volta, estimado", i.aeroporto) + tr("Seguro-viagem", "Estimado", i.seguro) + (i.documentos ? tr("Visto ou taxa de turista", "Estimado", i.documentos) : "") + "</table>" +
-      '<a class="botao" target="_blank" rel="noopener noreferrer" href="' + linkVoo(d) + '">Comprar passagem</a><a class="botao" target="_blank" rel="noopener noreferrer" href="' + linkHotel(d) + '">Reservar resort</a><a class="botao claro" target="_blank" rel="noopener noreferrer" href="' + x(kv) + '">Comparar voos em vários sites</a><a class="botao zap" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text=' + encodeURIComponent(mensagem(d, c)) + '">Enviar no WhatsApp</a></aside></main>' + rodape();
+      (d.carro ? "" : tr("Passagens", v ? "Ida e volta de " + x(AERO[rota[0]] || rota[0]) + (v.companhias.length ? ", " + x(cias(v)) : "") + ". Consultado em " + hora(v.quando) + "." + mov + (v.velho ? " <b>Preço antigo: precisa ser revalidado.</b>" : "") + (n !== noitesVoo ? " Cotado para " + dia(ida) + " a " + dia(data(C.volta)) + "." : "") : "Ainda não encontrado", i.voo)) +
+      tr("Hotel com refeições", n + " noites" + (d.hotel.total && !est.estilo && n === noitesVoo ? ", " + x(d.hotel.nome) : ", estimado"), i.hotel) + tr(d.regime === "tudo" ? "Comida e bebida" : "Comida", d.regime === "tudo" ? "Já inclusas" : "Já inclusa. Bebidas à parte", 0) + (d.carro ? tr("Carro", "Combustível e pedágio, ida e volta, estimado", i.transporte) : tr("Transfer do aeroporto", "Estimado", i.transporte) + tr(x(C.cidade_origem) + " ao aeroporto", "Ida e volta, estimado", i.aeroporto) + tr("Seguro-viagem", "Estimado", i.seguro)) + (i.documentos ? tr("Visto ou taxa de turista", "Estimado", i.documentos) : "") + "</table>" +
+      '<a class="botao" target="_blank" rel="noopener noreferrer" href="' + (d.carro ? x(d.mapa) : linkVoo(d)) + '">' + (d.carro ? "Ver o caminho" : "Comprar passagem") + '</a><a class="botao" target="_blank" rel="noopener noreferrer" href="' + linkHotel(d) + '">Reservar hotel</a>' + (d.carro ? "" : '<a class="botao claro" target="_blank" rel="noopener noreferrer" href="' + x(kv) + '">Comparar voos em vários sites</a>') + '<a class="botao zap" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text=' + encodeURIComponent(mensagem(d, c)) + '">Enviar no WhatsApp</a></aside></main>' + rodape();
   }
 
   function mensagem(d, c) {
     if (est.noites === noitesVoo && d.texto) return d.texto;
-    return emoji(d) + " *" + d.nome + "*\n_" + d.frase + "_\n\n" + est.noites + " noites com tudo incluso, " + (c.itens.total == null ? "falta a passagem" : rs(c.itens.total) + " o casal (estimado)") + (C.endereco ? "\n\n📸 Fotos e roteiro: " + completo(d) : "");
+    return emoji(d) + " *" + d.nome + "*\n_" + d.frase + "_\n\n" + est.noites + " noites com refeições, " + (c.itens.total == null ? "falta a passagem" : rs(c.itens.total) + " o casal (estimado)") + (C.endereco ? "\n\n📸 Fotos e roteiro: " + completo(d) : "");
   }
 
   function melhores() {
