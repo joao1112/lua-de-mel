@@ -346,8 +346,8 @@
   ]
  },
  "SAO-MCZ": {
-  "preco": 2773.0,
-  "quando": "2026-12-29T15:43:52.809258-03:00",
+  "preco": 2791.0,
+  "quando": "2026-12-30T16:49:36.395305-03:00",
   "companhias": [
    "Gol Transportes Aéreos"
   ],
@@ -365,23 +365,16 @@
    },
    "volta": {
     "de": "MCZ",
-    "para": "CGH",
-    "sai": "2027-10-30T10:25",
-    "chega": "2027-10-30T13:30",
-    "paradas": 0,
+    "para": "VCP",
+    "sai": "2027-10-30T12:20",
+    "chega": "2027-10-30T17:05",
+    "paradas": 1,
     "voos": [
-     "G31547"
+     "G31917",
+     "G31934"
     ]
    }
-  },
-  "outros": [
-   {
-    "site": "Google Voos",
-    "preco": 2791,
-    "quando": "2026-12-30T10:49:48.229908-03:00",
-    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDTUNaGjASCjIwMjctMTAtMzBqBwgBEgNNQ1pyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
-   }
-  ]
+  }
  },
  "SAO-POA": {
   "preco": 1422.0,
@@ -511,32 +504,32 @@
   ]
  },
  "SAO-REC": {
-  "preco": 2227.0,
-  "quando": "2026-12-29T15:44:03.045313-03:00",
+  "preco": 2692.0,
+  "quando": "2026-12-30T16:49:46.988851-03:00",
   "companhias": [
-   "Gol Transportes Aéreos"
+   "LATAM Chile"
   ],
   "trajeto": {
    "ida": {
-    "de": "CGH",
+    "de": "VCP",
     "para": "REC",
-    "sai": "2027-10-24T06:00",
-    "chega": "2027-10-24T16:00",
+    "sai": "2027-10-24T04:40",
+    "chega": "2027-10-24T19:20",
     "paradas": 1,
     "voos": [
-     "G31444",
-     "G31880"
+     "LA3237",
+     "LA3234"
     ]
    },
    "volta": {
     "de": "REC",
-    "para": "CGH",
-    "sai": "2027-10-30T12:10",
-    "chega": "2027-10-30T19:00",
+    "para": "VCP",
+    "sai": "2027-10-30T11:00",
+    "chega": "2027-10-30T17:15",
     "paradas": 1,
     "voos": [
-     "G31923",
-     "G31637"
+     "LA3348",
+     "LA3322"
     ]
    }
   },
@@ -544,7 +537,7 @@
    {
     "site": "Google Voos",
     "preco": 2167,
-    "quando": "2026-12-29T16:34:08.530933-03:00",
+    "quando": "2026-12-30T16:49:58.789591-03:00",
     "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDUkVDGjASCjIwMjctMTAtMzBqBwgBEgNSRUNyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
    }
   ]
@@ -729,7 +722,7 @@
  },
  "SAO-JPA": {
   "preco": 2065.0,
-  "quando": "2026-12-29T15:44:10.015643-03:00",
+  "quando": "2026-12-30T16:49:52.795354-03:00",
   "companhias": [
    "Gol Transportes Aéreos"
   ],
@@ -760,14 +753,6 @@
    "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=GRU&para=JPA&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G31646%7C206428BRL&vooSelecionado2=G31643%7C206428BRL",
    "exato": false,
    "codigo": "3fe8f193fc42de99d3bffbdaf666d3b5"
-  },
-  "outros": [
-   {
-    "site": "Google Voos",
-    "preco": 2065,
-    "quando": "2026-12-29T16:34:13.632064-03:00",
-    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDSlBBGjASCjIwMjctMTAtMzBqBwgBEgNKUEFyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
-   }
-  ]
+  }
  }
 }
