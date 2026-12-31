@@ -1,7 +1,7 @@
 {
  "SAO-NAT": {
-  "preco": 2213.0,
-  "quando": "2026-12-29T15:44:19.382805-03:00",
+  "preco": 2218.0,
+  "quando": "2026-12-31T10:49:22.887702-03:00",
   "companhias": [
    "Gol Transportes Aéreos"
   ],
@@ -29,14 +29,7 @@
     ]
    }
   },
-  "outros": [
-   {
-    "site": "Google Voos",
-    "preco": 2213,
-    "quando": "2026-12-29T16:34:26.491063-03:00",
-    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDTkFUGjASCjIwMjctMTAtMzBqBwgBEgNOQVRyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
-   }
-  ]
+  "link": null
  },
  "SAO-ASU": {
   "preco": 3875.0,
@@ -377,8 +370,8 @@
   }
  },
  "SAO-POA": {
-  "preco": 1422.0,
-  "quando": "2026-12-29T15:44:41.256302-03:00",
+  "preco": 1138.0,
+  "quando": "2026-12-31T10:49:38.569181-03:00",
   "companhias": [
    "Gol Transportes Aéreos"
   ],
@@ -410,15 +403,7 @@
    "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CGH&para=POA&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G31272%7C142148BRL&vooSelecionado2=G32132-G31123%7C142148BRL",
    "exato": false,
    "codigo": "8fd5dd38f115aa44237dc8f57b5aba04"
-  },
-  "outros": [
-   {
-    "site": "Google Voos",
-    "preco": 1281,
-    "quando": "2026-12-29T16:34:38.420610-03:00",
-    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDUE9BGjASCjIwMjctMTAtMzBqBwgBEgNQT0FyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
-   }
-  ]
+  }
  },
  "SAO-MDZ": {
   "preco": 5188.0,
@@ -641,7 +626,7 @@
  },
  "SAO-BPS": {
   "preco": 1362.0,
-  "quando": "2026-12-29T15:44:30.191312-03:00",
+  "quando": "2026-12-31T10:49:31.619686-03:00",
   "companhias": [
    "Gol Transportes Aéreos"
   ],
@@ -667,14 +652,7 @@
     ]
    }
   },
-  "outros": [
-   {
-    "site": "Google Voos",
-    "preco": 1362,
-    "quando": "2026-12-29T16:34:35.784632-03:00",
-    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDQlBTGjASCjIwMjctMTAtMzBqBwgBEgNCUFNyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
-   }
-  ]
+  "link": null
  },
  "SAO-LIM": {
   "preco": 5395.0,
@@ -753,6 +731,14 @@
    "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=GRU&para=JPA&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G31646%7C206428BRL&vooSelecionado2=G31643%7C206428BRL",
    "exato": false,
    "codigo": "3fe8f193fc42de99d3bffbdaf666d3b5"
-  }
+  },
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 2065,
+    "quando": "2026-12-31T10:49:51.333987-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDSlBBGjASCjIwMjctMTAtMzBqBwgBEgNKUEFyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  }
 }

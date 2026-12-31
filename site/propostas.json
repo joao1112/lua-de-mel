@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-12-30T17:10:31.777271-03:00",
+ "atualizado": "2026-12-31T10:49:51.357143-03:00",
  "agenda": [
-  {
-   "dia": "30/12/2026",
-   "hora": "11:30",
-   "slug": "pipa"
-  },
-  {
-   "dia": "30/12/2026",
-   "hora": "17:30",
-   "slug": "gramado"
-  },
   {
    "dia": "31/12/2026",
    "hora": "11:30",
@@ -40,6 +30,16 @@
    "dia": "02/01/2027",
    "hora": "17:30",
    "slug": "lima"
+  },
+  {
+   "dia": "03/01/2027",
+   "hora": "11:30",
+   "slug": "cartagena"
+  },
+  {
+   "dia": "03/01/2027",
+   "hora": "17:30",
+   "slug": "medellin"
   }
  ],
  "propostas": {
@@ -75,21 +75,21 @@
   },
   "pipa": {
    "nome": "Praia da Pipa",
-   "total": 6235,
+   "total": 6240,
    "foto": "site/fotos/pipa.jpg",
-   "texto": "🇧🇷 *Praia da Pipa*\n_Falésias, golfinhos e uma vila charmosa cheia de restaurantes._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: CGH 06:50 → NAT 16:05, 1 parada\nVolta 30/10: NAT 12:05 → CGH 19:00, 1 parada\nR$ 2.213 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/pipa.html\n\n🏨 *Chalé Centro, Praia Pipa* (nota 9,3, 258 avaliações)\nR$ 1.622 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/pipa.html\n\n🌴 *O que fazer lá*\n• Baía dos Golfinhos\n• Chapadão e Praia do Amor\n• Pôr do sol em Tibau do Sul\n\n🍽️ Comida: R$ 1.330\n🎟️ Passeios: R$ 200\n🚗 Transporte e outros: R$ 870\n\n💰 *Total do casal: R$ 6.235*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/pipa.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Bjørn Christian Tørrissen, CC BY-SA 4.0._"
+   "texto": "🇧🇷 *Praia da Pipa*\n_Falésias, golfinhos e uma vila charmosa cheia de restaurantes._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: CGH 06:50 → NAT 16:05, 1 parada\nVolta 30/10: NAT 12:05 → CGH 19:00, 1 parada\nR$ 2.218 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/pipa.html\n\n🏨 *Chalé Centro, Praia Pipa* (nota 9,3, 258 avaliações)\nR$ 1.622 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/pipa.html\n\n🌴 *O que fazer lá*\n• Baía dos Golfinhos\n• Chapadão e Praia do Amor\n• Pôr do sol em Tibau do Sul\n\n🍽️ Comida: R$ 1.330\n🎟️ Passeios: R$ 200\n🚗 Transporte e outros: R$ 870\n\n💰 *Total do casal: R$ 6.240*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/pipa.html\n\n_Passagem vista em 31/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Bjørn Christian Tørrissen, CC BY-SA 4.0._"
   },
   "porto-seguro-trancoso": {
    "nome": "Porto Seguro e Trancoso",
    "total": 5019,
    "foto": "site/fotos/porto-seguro-trancoso.jpg",
-   "texto": "🇧🇷 *Porto Seguro e Trancoso*\n_Quadrado de Trancoso à luz de velas, falésias e praias largas._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: CGH 15:55 → BPS 17:50, direto\nVolta 30/10: BPS 11:45 → CGH 13:55, direto\nR$ 1.362 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/porto-seguro-trancoso.html\n\n🏨 *Terra do Sol Pousada - Passarela* (nota 9,6, 68 avaliações)\nR$ 1.447 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/porto-seguro-trancoso.html\n\n🌴 *O que fazer lá*\n• Quadrado de Trancoso à noite\n• Praia do Espelho\n• Rua do Mucugê, em Arraial d'Ajuda\n\n🍽️ Comida: R$ 1.260\n🎟️ Passeios: R$ 200\n🚗 Transporte e outros: R$ 750\n\n💰 *Total do casal: R$ 5.019*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/porto-seguro-trancoso.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: MTur Destinos, domínio público._"
+   "texto": "🇧🇷 *Porto Seguro e Trancoso*\n_Quadrado de Trancoso à luz de velas, falésias e praias largas._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: CGH 15:55 → BPS 17:50, direto\nVolta 30/10: BPS 11:45 → CGH 13:55, direto\nR$ 1.362 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/porto-seguro-trancoso.html\n\n🏨 *Terra do Sol Pousada - Passarela* (nota 9,6, 68 avaliações)\nR$ 1.447 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/porto-seguro-trancoso.html\n\n🌴 *O que fazer lá*\n• Quadrado de Trancoso à noite\n• Praia do Espelho\n• Rua do Mucugê, em Arraial d'Ajuda\n\n🍽️ Comida: R$ 1.260\n🎟️ Passeios: R$ 200\n🚗 Transporte e outros: R$ 750\n\n💰 *Total do casal: R$ 5.019*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/porto-seguro-trancoso.html\n\n_Passagem vista em 31/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: MTur Destinos, domínio público._"
   },
   "gramado": {
    "nome": "Gramado e Canela",
-   "total": 5359,
+   "total": 5075,
    "foto": "site/fotos/gramado.jpg",
-   "texto": "🇧🇷 *Gramado e Canela*\n_Serra romântica, fondue e jardins floridos na primavera._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: CGH 08:05 → POA 09:45, direto\nVolta 30/10: POA 10:20 → CGH 16:35, 1 parada\nR$ 1.422 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/gramado.html\n🔎 No Google Voos vimos por R$ 1.281 (link na página da viagem)\n\n🏨 *Pousada Serra Valle* (nota 4,6 de 5, 445 avaliações)\nR$ 1.077 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/gramado.html\n\n🌴 *O que fazer lá*\n• Lago Negro\n• Cascata do Caracol, em Canela\n• Rua Coberta e Natal Luz\n\n🍽️ Comida: R$ 1.540\n🎟️ Passeios: R$ 450\n🚗 Transporte e outros: R$ 870\n\n💰 *Total do casal: R$ 5.359*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/gramado.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Tiago Fioreze, CC BY-SA 3.0._"
+   "texto": "🇧🇷 *Gramado e Canela*\n_Serra romântica, fondue e jardins floridos na primavera._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: CGH 08:05 → POA 09:45, direto\nVolta 30/10: POA 10:20 → CGH 16:35, 1 parada\nR$ 1.138 o casal, GOL\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/gramado.html\n\n🏨 *Pousada Serra Valle* (nota 4,6 de 5, 445 avaliações)\nR$ 1.077 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/gramado.html\n\n🌴 *O que fazer lá*\n• Lago Negro\n• Cascata do Caracol, em Canela\n• Rua Coberta e Natal Luz\n\n🍽️ Comida: R$ 1.540\n🎟️ Passeios: R$ 450\n🚗 Transporte e outros: R$ 870\n\n💰 *Total do casal: R$ 5.075*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/gramado.html\n\n_Passagem vista em 31/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Tiago Fioreze, CC BY-SA 3.0._"
   },
   "buenos-aires": {
    "nome": "Buenos Aires",
