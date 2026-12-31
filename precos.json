@@ -29,7 +29,15 @@
     ]
    }
   },
-  "link": null
+  "link": null,
+  "outros": [
+   {
+    "site": "Google Voos",
+    "preco": 2218,
+    "quando": "2026-12-31T16:49:54.937818-03:00",
+    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDTkFUGjASCjIwMjctMTAtMzBqBwgBEgNOQVRyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+   }
+  ]
  },
  "SAO-ASU": {
   "preco": 3875.0,
@@ -130,10 +138,10 @@
   ]
  },
  "SAO-BUE": {
-  "preco": 4439.0,
-  "quando": "2026-12-29T15:44:46.989571-03:00",
+  "preco": 4445.0,
+  "quando": "2026-12-31T16:49:19.785883-03:00",
   "companhias": [
-   "Gol Transportes Aéreos"
+   "Aerolíneas Argentinas"
   ],
   "trajeto": {
    "ida": {
@@ -143,32 +151,44 @@
     "chega": "2027-10-24T13:40",
     "paradas": 0,
     "voos": [
-     "G33005"
+     "AR1243"
     ]
    },
    "volta": {
     "de": "AEP",
     "para": "GRU",
-    "sai": "2027-10-30T17:55",
-    "chega": "2027-10-30T20:40",
+    "sai": "2027-10-30T19:40",
+    "chega": "2027-10-30T22:25",
     "paradas": 0,
     "voos": [
-     "G37685"
+     "AR1240"
     ]
    }
   },
-  "outros": [
+  "links": [
    {
-    "site": "Google Voos",
-    "preco": 4439,
-    "quando": "2026-12-29T16:34:40.201212-03:00",
-    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAho5EgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDQUVQcgcIARIDRVpFGjkSCjIwMjctMTAtMzBqBwgBEgNBRVBqBwgBEgNFWkVyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+    "site": "Aerolíneas Argentinas",
+    "url": "https://www.aerolineas.com.ar/pt-br/flights-offers?adt=2&chd=0&inf=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=GRU-AEP-20271024&leg=AEP-GRU-20271030",
+    "exato": false,
+    "codigo": "35e86d9efcb472ba56833e90ec7ba3f3"
+   },
+   {
+    "site": "GOL",
+    "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=GRU&para=AEP&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G33005%7C444472BRL&vooSelecionado2=G33002%7C444472BRL",
+    "exato": false,
+    "codigo": "35e86d9efcb472ba56833e90ec7ba3f3"
    }
-  ]
+  ],
+  "link": {
+   "site": "Aerolíneas Argentinas",
+   "url": "https://www.aerolineas.com.ar/pt-br/flights-offers?adt=2&chd=0&inf=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=GRU-AEP-20271024&leg=AEP-GRU-20271030",
+   "exato": false,
+   "codigo": "35e86d9efcb472ba56833e90ec7ba3f3"
+  }
  },
  "SAO-IGU": {
   "preco": 1635.0,
-  "quando": "2026-12-29T15:45:00.632479-03:00",
+  "quando": "2026-12-31T16:49:35.524293-03:00",
   "companhias": [
    "Gol Transportes Aéreos"
   ],
@@ -194,14 +214,7 @@
     ]
    }
   },
-  "outros": [
-   {
-    "site": "Google Voos",
-    "preco": 1635,
-    "quando": "2026-12-29T16:34:49.122010-03:00",
-    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDSUdVGjASCjIwMjctMTAtMzBqBwgBEgNJR1VyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
-   }
-  ]
+  "link": null
  },
  "SAO-CTG": {
   "preco": 5448.0,
@@ -406,21 +419,21 @@
   }
  },
  "SAO-MDZ": {
-  "preco": 5188.0,
-  "quando": "2026-12-29T15:44:53.291160-03:00",
+  "preco": 5377.0,
+  "quando": "2026-12-31T16:49:27.304926-03:00",
   "companhias": [
-   "Aerolíneas Argentinas",
-   "Gol Transportes Aéreos"
+   "Aerolíneas Argentinas"
   ],
   "trajeto": {
    "ida": {
     "de": "GRU",
     "para": "MDZ",
-    "sai": "2027-10-24T09:05",
-    "chega": "2027-10-24T13:05",
-    "paradas": 0,
+    "sai": "2027-10-24T23:45",
+    "chega": "2027-10-25T08:00",
+    "paradas": 1,
     "voos": [
-     "G37486"
+     "AR1241",
+     "AR1402"
     ]
    },
    "volta": {
@@ -435,20 +448,26 @@
     ]
    }
   },
-  "link": {
-   "site": "GOL",
-   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=GRU&para=MDZ&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G37486%7C518768BRL&vooSelecionado2=G33171-G33002%7C518768BRL",
-   "exato": false,
-   "codigo": "6c323f7addc7dcd0ea0c2830f7696d2a"
-  },
-  "outros": [
+  "links": [
    {
-    "site": "Google Voos",
-    "preco": 5188,
-    "quando": "2026-12-29T16:34:46.787149-03:00",
-    "url": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhowEgoyMDI3LTEwLTI0agcIARIDR1JVagcIARIDQ0dIagcIARIDVkNQcgcIARIDTURaGjASCjIwMjctMTAtMzBqBwgBEgNNRFpyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABSAFwAZgBAQ&tfu=EgIIAg"
+    "site": "Aerolíneas Argentinas",
+    "url": "https://www.aerolineas.com.ar/pt-br/flights-offers?adt=2&chd=0&inf=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=GRU-MDZ-20271024&leg=MDZ-GRU-20271030",
+    "exato": false,
+    "codigo": "b26422d7f65299e8eddd5c08e9fc92a7"
+   },
+   {
+    "site": "GOL",
+    "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=GRU&para=MDZ&ida=24-10-2027&ADT=2&CHD=0&INF=0&volta=30-10-2027&tarifaSelecionada=&vooSelecionado1=G33001-G33164%7C555830BRL&vooSelecionado2=G33171-G33002%7C555830BRL",
+    "exato": false,
+    "codigo": "b26422d7f65299e8eddd5c08e9fc92a7"
    }
-  ]
+  ],
+  "link": {
+   "site": "Aerolíneas Argentinas",
+   "url": "https://www.aerolineas.com.ar/pt-br/flights-offers?adt=2&chd=0&inf=0&flexDates=false&cabinClass=Economy&flightType=ROUND_TRIP&leg=GRU-MDZ-20271024&leg=MDZ-GRU-20271030",
+   "exato": false,
+   "codigo": "b26422d7f65299e8eddd5c08e9fc92a7"
+  }
  },
  "SAO-SCL": {
   "preco": 4439.0,
