@@ -31,20 +31,21 @@
   }
  },
  "SAO-NAT": {
-  "preco": 2243.0,
-  "quando": "2026-12-30T14:45:45.647552-03:00",
+  "preco": 2118.0,
+  "quando": "2026-12-31T10:53:34.240077-03:00",
   "companhias": [
    "LATAM Chile"
   ],
   "trajeto": {
    "ida": {
-    "de": "GRU",
+    "de": "CGH",
     "para": "NAT",
-    "sai": "2027-05-09T22:20",
-    "chega": "2027-05-10T01:35",
-    "paradas": 0,
+    "sai": "2027-05-09T10:40",
+    "chega": "2027-05-09T23:55",
+    "paradas": 1,
     "voos": [
-     "LA3444"
+     "LA3008",
+     "LA3992"
     ]
    },
    "volta": {

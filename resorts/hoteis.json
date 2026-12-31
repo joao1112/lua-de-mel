@@ -137,5 +137,13 @@
  "big-valley": {
   "tentado": "2026-12-30T16:53:22.176123-03:00",
   "token": "ChkI64nZ9JSx3OJgGg0vZy8xMWM1NHM2MWhxEAE"
+ },
+ "terra-dos-sonhos": {
+  "tentado": "2026-12-31T10:53:35.241408-03:00",
+  "token": "ChkI5sr024e-5M9NGg0vZy8xMWc3cDJuNV9xEAE",
+  "preco": {
+   "total": 4223,
+   "quando": "2026-12-31T10:53:36.338669-03:00"
+  }
  }
 }

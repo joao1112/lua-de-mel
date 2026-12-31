@@ -24,3 +24,4 @@
 30/12/2026 16:53 big-valley: sem preço novo (2680)
 30/12/2026 16:53 19 resorts prontos; fora: {}
 30/12/2026 21:26 19 resorts prontos; fora: {}
+31/12/2026 10:53 19 resorts prontos; fora: {}

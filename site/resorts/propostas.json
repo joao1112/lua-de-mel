@@ -1,6 +1,6 @@
 {
  "teto_de_envio": 7000,
- "atualizado": "2026-12-30T21:26:28.711701-03:00",
+ "atualizado": "2026-12-31T10:53:36.351084-03:00",
  "fora": {},
  "propostas": {
   "big-valley": {
@@ -16,11 +16,11 @@
   "terra-dos-sonhos": {
    "nome": "Hotel Fazenda Terra dos Sonhos",
    "lugar": "Bueno Brandão, MG",
-   "total": 4201,
+   "total": 4623,
    "foto": "site/resorts/fotos/terra-dos-sonhos.jpg",
-   "resort_visto": "2026-12-30T14:35:00-03:00",
+   "resort_visto": "2026-12-31T10:53:36.338669-03:00",
    "voo_visto": null,
-   "texto": "🇧🇷 *Hotel Fazenda Terra dos Sonhos*\n_Fazenda na terra das cachoeiras, no sul de Minas._\n📍 Bueno Brandão, MG\n\n🚗 *Indo de carro, sem passagem*\nIda 09/05 e volta 15/05, cerca de 3h30 de Taubaté\nR$ 400 de combustível e pedágio, estimado\n\n🏨 *Café, almoço e jantar inclusos* (nota 8,4, 357 avaliações)\nR$ 3.801 por 6 noites, com piscina\n🥤 Bebidas à parte\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/terra-dos-sonhos.html\n\n🌴 *O que aproveitar lá*\n• Piscina do hotel\n• Cachoeiras de Bueno Brandão\n• Comida mineira no almoço e no jantar\n\n💰 *Total do casal: R$ 4.201*\n✅ Cabe nos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/terra-dos-sonhos.html\n\n_Hotel visto em 30/12/2026, na Booking. Confirme as refeições ao reservar. Foto da região: Joao Carlos Medau, CC BY 2.0._",
+   "texto": "🇧🇷 *Hotel Fazenda Terra dos Sonhos*\n_Fazenda na terra das cachoeiras, no sul de Minas._\n📍 Bueno Brandão, MG\n\n🚗 *Indo de carro, sem passagem*\nIda 09/05 e volta 15/05, cerca de 3h30 de Taubaté\nR$ 400 de combustível e pedágio, estimado\n\n🏨 *Café, almoço e jantar inclusos* (nota 8,4, 357 avaliações)\nR$ 4.223 por 6 noites, com piscina\n🥤 Bebidas à parte\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/terra-dos-sonhos.html\n\n🌴 *O que aproveitar lá*\n• Piscina do hotel\n• Cachoeiras de Bueno Brandão\n• Comida mineira no almoço e no jantar\n\n💰 *Total do casal: R$ 4.623*\n✅ Cabe nos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/terra-dos-sonhos.html\n\n_Hotel visto em 31/12/2026, na Booking. Confirme as refeições ao reservar. Foto da região: Joao Carlos Medau, CC BY 2.0._",
    "enviar": true
   },
   "portal-dos-sonhos": {
@@ -146,31 +146,31 @@
   "vila-do-mar": {
    "nome": "GoldMen Vila do Mar",
    "lugar": "Natal, RN",
-   "total": 6052,
+   "total": 5927,
    "foto": "site/resorts/fotos/vila-do-mar.jpg",
    "resort_visto": "2026-12-30T14:35:00-03:00",
-   "voo_visto": "2026-12-30T14:45:45.647552-03:00",
-   "texto": "🇧🇷 *GoldMen Vila do Mar*\n_De frente para o mar, na Via Costeira._\n📍 Natal, RN\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 22:20 → NAT 01:35 (dia seguinte), direto\nVolta 12/05: NAT 12:25 → CGH 17:50, 1 parada\nR$ 2.243 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/vila-do-mar.html\n\n🏨 *Tudo incluso, com bebida* (nota 8,1, 665 avaliações)\nR$ 3.219 por 3 noites, com piscina\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/vila-do-mar.html\n\n🌴 *O que aproveitar lá*\n• Piscina do hotel\n• Bar e refeições à vontade\n• Praia da Via Costeira\n\n🚗 Transfer e outros: R$ 590\n\n💰 *Total do casal: R$ 6.052*\n⚠️ Passa R$ 1.052 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/vila-do-mar.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026, na Booking. Transfer é estimativa. Confirme as refeições ao reservar. Foto da região: Aléx Régis, MTur Destinos, uso com crédito._",
+   "voo_visto": "2026-12-31T10:53:34.240077-03:00",
+   "texto": "🇧🇷 *GoldMen Vila do Mar*\n_De frente para o mar, na Via Costeira._\n📍 Natal, RN\n\n✈️ *Passagem de ida e volta*\nIda 09/05: CGH 10:40 → NAT 23:55, 1 parada\nVolta 12/05: NAT 12:25 → CGH 17:50, 1 parada\nR$ 2.118 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/vila-do-mar.html\n\n🏨 *Tudo incluso, com bebida* (nota 8,1, 665 avaliações)\nR$ 3.219 por 3 noites, com piscina\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/vila-do-mar.html\n\n🌴 *O que aproveitar lá*\n• Piscina do hotel\n• Bar e refeições à vontade\n• Praia da Via Costeira\n\n🚗 Transfer e outros: R$ 590\n\n💰 *Total do casal: R$ 5.927*\n⚠️ Passa R$ 927 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/vila-do-mar.html\n\n_Passagem vista em 31/12/2026 e resort em 30/12/2026, na Booking. Transfer é estimativa. Confirme as refeições ao reservar. Foto da região: Aléx Régis, MTur Destinos, uso com crédito._",
    "enviar": true
   },
   "marsol": {
    "nome": "Marsol Beach Resort",
    "lugar": "Natal, RN",
-   "total": 6169,
+   "total": 6044,
    "foto": "site/resorts/fotos/marsol.jpg",
    "resort_visto": "2026-12-30T14:35:00-03:00",
-   "voo_visto": "2026-12-30T14:45:45.647552-03:00",
-   "texto": "🇧🇷 *Marsol Beach Resort*\n_Resort pé na areia em Natal._\n📍 Natal, RN\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 22:20 → NAT 01:35 (dia seguinte), direto\nVolta 12/05: NAT 12:25 → CGH 17:50, 1 parada\nR$ 2.243 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/marsol.html\n\n🏨 *Tudo incluso, com bebida* (nota 8,0, 736 avaliações)\nR$ 3.336 por 3 noites, com piscina\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/marsol.html\n\n🌴 *O que aproveitar lá*\n• Piscina do resort\n• Bar e refeições à vontade\n• Morro do Careca, em Ponta Negra\n\n🚗 Transfer e outros: R$ 590\n\n💰 *Total do casal: R$ 6.169*\n⚠️ Passa R$ 1.169 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/marsol.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026, na Booking. Transfer é estimativa. Confirme as refeições ao reservar. Foto da região: MTur Destinos, domínio público._",
+   "voo_visto": "2026-12-31T10:53:34.240077-03:00",
+   "texto": "🇧🇷 *Marsol Beach Resort*\n_Resort pé na areia em Natal._\n📍 Natal, RN\n\n✈️ *Passagem de ida e volta*\nIda 09/05: CGH 10:40 → NAT 23:55, 1 parada\nVolta 12/05: NAT 12:25 → CGH 17:50, 1 parada\nR$ 2.118 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/marsol.html\n\n🏨 *Tudo incluso, com bebida* (nota 8,0, 736 avaliações)\nR$ 3.336 por 3 noites, com piscina\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/marsol.html\n\n🌴 *O que aproveitar lá*\n• Piscina do resort\n• Bar e refeições à vontade\n• Morro do Careca, em Ponta Negra\n\n🚗 Transfer e outros: R$ 590\n\n💰 *Total do casal: R$ 6.044*\n⚠️ Passa R$ 1.044 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/marsol.html\n\n_Passagem vista em 31/12/2026 e resort em 30/12/2026, na Booking. Transfer é estimativa. Confirme as refeições ao reservar. Foto da região: MTur Destinos, domínio público._",
    "enviar": true
   },
   "imira": {
    "nome": "El Aram Imirá Beach Resort",
    "lugar": "Natal, RN",
-   "total": 6582,
+   "total": 6457,
    "foto": "site/resorts/fotos/imira.jpg",
    "resort_visto": "2026-12-30T14:35:00-03:00",
-   "voo_visto": "2026-12-30T14:45:45.647552-03:00",
-   "texto": "🇧🇷 *El Aram Imirá Beach Resort*\n_Um dos mais conhecidos da Via Costeira._\n📍 Natal, RN\n\n✈️ *Passagem de ida e volta*\nIda 09/05: GRU 22:20 → NAT 01:35 (dia seguinte), direto\nVolta 12/05: NAT 12:25 → CGH 17:50, 1 parada\nR$ 2.243 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/imira.html\n\n🏨 *Tudo incluso, com bebida* (nota 8,1, 1.589 avaliações)\nR$ 3.749 por 3 noites, com piscina\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/imira.html\n\n🌴 *O que aproveitar lá*\n• Piscina do resort\n• Bar e refeições à vontade\n• Dunas de Genipabu, à parte\n\n🚗 Transfer e outros: R$ 590\n\n💰 *Total do casal: R$ 6.582*\n⚠️ Passa R$ 1.582 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/imira.html\n\n_Passagem vista em 30/12/2026 e resort em 30/12/2026, na Booking. Transfer é estimativa. Confirme as refeições ao reservar. Foto da região: Jjunoo, CC BY-SA 4.0._",
+   "voo_visto": "2026-12-31T10:53:34.240077-03:00",
+   "texto": "🇧🇷 *El Aram Imirá Beach Resort*\n_Um dos mais conhecidos da Via Costeira._\n📍 Natal, RN\n\n✈️ *Passagem de ida e volta*\nIda 09/05: CGH 10:40 → NAT 23:55, 1 parada\nVolta 12/05: NAT 12:25 → CGH 17:50, 1 parada\nR$ 2.118 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/resorts/voo/imira.html\n\n🏨 *Tudo incluso, com bebida* (nota 8,1, 1.589 avaliações)\nR$ 3.749 por 3 noites, com piscina\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/resorts/hotel/imira.html\n\n🌴 *O que aproveitar lá*\n• Piscina do resort\n• Bar e refeições à vontade\n• Dunas de Genipabu, à parte\n\n🚗 Transfer e outros: R$ 590\n\n💰 *Total do casal: R$ 6.457*\n⚠️ Passa R$ 1.457 dos R$ 5.000\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/resorts/ofertas/imira.html\n\n_Passagem vista em 31/12/2026 e resort em 30/12/2026, na Booking. Transfer é estimativa. Confirme as refeições ao reservar. Foto da região: Jjunoo, CC BY-SA 4.0._",
    "enviar": true
   },
   "coroa-vermelha": {
