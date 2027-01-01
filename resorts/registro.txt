@@ -28,3 +28,4 @@
 31/12/2026 16:53 portal-dos-sonhos: sem preço novo (None)
 31/12/2026 16:53 19 resorts prontos; fora: {}
 31/12/2026 17:30 19 resorts prontos; fora: {}
+01/01/2027 17:50 19 resorts prontos; fora: {}
