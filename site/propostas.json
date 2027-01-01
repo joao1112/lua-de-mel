@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-12-31T17:29:07.342399-03:00",
+ "atualizado": "2027-01-01T17:47:46.435148-03:00",
  "agenda": [
-  {
-   "dia": "31/12/2026",
-   "hora": "11:30",
-   "slug": "assuncao"
-  },
-  {
-   "dia": "31/12/2026",
-   "hora": "17:30",
-   "slug": "sao-miguel-dos-milagres"
-  },
   {
    "dia": "01/01/2027",
    "hora": "11:30",
@@ -40,6 +30,16 @@
    "dia": "03/01/2027",
    "hora": "17:30",
    "slug": "medellin"
+  },
+  {
+   "dia": "04/01/2027",
+   "hora": "11:30",
+   "slug": "cusco"
+  },
+  {
+   "dia": "04/01/2027",
+   "hora": "17:30",
+   "slug": "mendoza"
   }
  ],
  "propostas": {
@@ -113,7 +113,7 @@
    "nome": "Santiago",
    "total": 9140,
    "foto": "site/fotos/santiago.jpg",
-   "texto": "🇨🇱 *Santiago*\n_Cidade moderna com os Andes ao fundo, vinícolas e o Pacífico por perto._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 13:00 → SCL 21:36, 1 parada\nVolta 30/10: SCL 17:00 → GRU 20:55, direto\nR$ 4.439 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/santiago.html\n🔎 No Google Voos vimos por R$ 3.854 (link na página da viagem)\n\n🏨 *Hotel Angamos* (nota 8,4, 565 avaliações)\nR$ 1.361 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/santiago.html\n\n🌴 *O que fazer lá*\n• Sky Costanera ao entardecer\n• Valparaíso e Viña del Mar\n• Cajón del Maipo\n\n🍽️ Comida: R$ 1.960\n🎟️ Passeios: R$ 400\n🚗 Transporte e outros: R$ 980\n\n💰 *Total do casal: R$ 9.140*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/santiago.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Hector Garcia, CC BY-SA 2.0._"
+   "texto": "🇨🇱 *Santiago*\n_Cidade moderna com os Andes ao fundo, vinícolas e o Pacífico por perto._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 13:00 → SCL 21:36, 1 parada\nVolta 30/10: SCL 17:00 → GRU 20:55, direto\nR$ 4.439 o casal, LATAM\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/santiago.html\n\n🏨 *Hotel Angamos* (nota 8,4, 565 avaliações)\nR$ 1.361 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/santiago.html\n\n🌴 *O que fazer lá*\n• Sky Costanera ao entardecer\n• Valparaíso e Viña del Mar\n• Cajón del Maipo\n\n🍽️ Comida: R$ 1.960\n🎟️ Passeios: R$ 400\n🚗 Transporte e outros: R$ 980\n\n💰 *Total do casal: R$ 9.140*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/santiago.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Hector Garcia, CC BY-SA 2.0._"
   },
   "lima": {
    "nome": "Lima",
@@ -131,7 +131,7 @@
    "nome": "Bogotá",
    "total": 12864,
    "foto": "site/fotos/bogota.jpg",
-   "texto": "🇨🇴 *Bogotá*\n_Museus, cafés especiais e centro histórico colorido._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 13:45 → BOG 21:05, 1 parada\nVolta 30/10: BOG 21:45 → GRU 05:25 (dia seguinte), direto\nR$ 9.338 o casal, Avianca\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/bogota.html\n🔎 No Google Voos vimos por R$ 7.426 (link na página da viagem)\n\n🏨 *Hotel Boutique San Sebastián Chapinero* (nota 8,5, 343 avaliações)\nR$ 996 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/bogota.html\n\n🌴 *O que fazer lá*\n• La Candelaria e Museu do Ouro\n• Cerro Monserrate\n• Catedral de Sal de Zipaquirá\n\n🍽️ Comida: R$ 1.400\n🎟️ Passeios: R$ 250\n🚗 Transporte e outros: R$ 880\n\n💰 *Total do casal: R$ 12.864*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/bogota.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Pedro Szekely, CC BY-SA 2.0._"
+   "texto": "🇨🇴 *Bogotá*\n_Museus, cafés especiais e centro histórico colorido._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 13:45 → BOG 21:05, 1 parada\nVolta 30/10: BOG 21:45 → GRU 05:25 (dia seguinte), direto\nR$ 9.338 o casal, Avianca\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/bogota.html\n\n🏨 *Hotel Boutique San Sebastián Chapinero* (nota 8,5, 343 avaliações)\nR$ 996 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/bogota.html\n\n🌴 *O que fazer lá*\n• La Candelaria e Museu do Ouro\n• Cerro Monserrate\n• Catedral de Sal de Zipaquirá\n\n🍽️ Comida: R$ 1.400\n🎟️ Passeios: R$ 250\n🚗 Transporte e outros: R$ 880\n\n💰 *Total do casal: R$ 12.864*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/bogota.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Pedro Szekely, CC BY-SA 2.0._"
   },
   "cartagena": {
    "nome": "Cartagena",
@@ -155,7 +155,7 @@
    "nome": "Montevidéu e Colônia",
    "total": 9605,
    "foto": "site/fotos/montevideu.jpg",
-   "texto": "🇺🇾 *Montevidéu e Colônia*\n_Ritmo tranquilo, vinho tannat e as ruas de pedra de Colônia._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 20:20 → MVD 12:30 (dia seguinte), 1 parada\nVolta 30/10: MVD 21:25 → GRU 14:40 (dia seguinte), 1 parada\nR$ 4.734 o casal, Aerolíneas Argentinas\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/montevideu.html\n🔎 No Google Voos vimos por R$ 3.929 (link na página da viagem)\n\n🏨 *Hotel Palacio* (nota 8,8, 2.099 avaliações)\nR$ 1.701 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/montevideu.html\n\n🌴 *O que fazer lá*\n• Colônia do Sacramento\n• Rambla ao pôr do sol\n• Mercado del Puerto\n\n🍽️ Comida: R$ 2.030\n🎟️ Passeios: R$ 200\n🚗 Transporte e outros: R$ 940\n\n💰 *Total do casal: R$ 9.605*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/montevideu.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Eduardo Ruggieri, CC BY-SA 3.0._"
+   "texto": "🇺🇾 *Montevidéu e Colônia*\n_Ritmo tranquilo, vinho tannat e as ruas de pedra de Colônia._\n\n✈️ *Passagem de ida e volta*\nIda 24/10: GRU 20:20 → MVD 12:30 (dia seguinte), 1 parada\nVolta 30/10: MVD 21:25 → GRU 14:40 (dia seguinte), 1 parada\nR$ 4.734 o casal, Aerolíneas Argentinas\n🎫 Comprar: https://joao1112.github.io/lua-de-mel/voo/montevideu.html\n\n🏨 *Hotel Palacio* (nota 8,8, 2.099 avaliações)\nR$ 1.701 por 6 noites\n🛏️ Reservar: https://joao1112.github.io/lua-de-mel/hotel/montevideu.html\n\n🌴 *O que fazer lá*\n• Colônia do Sacramento\n• Rambla ao pôr do sol\n• Mercado del Puerto\n\n🍽️ Comida: R$ 2.030\n🎟️ Passeios: R$ 200\n🚗 Transporte e outros: R$ 940\n\n💰 *Total do casal: R$ 9.605*\n\n📸 Fotos e roteiro: https://joao1112.github.io/lua-de-mel/ofertas/montevideu.html\n\n_Passagem vista em 29/12/2026 e hotel em 29/12/2026. Comida, passeios e transporte são estimativas. Foto: Eduardo Ruggieri, CC BY-SA 3.0._"
   },
   "cancun": {
    "nome": "Cancún",
